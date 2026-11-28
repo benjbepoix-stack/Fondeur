@@ -4,18 +4,7 @@
   "1854": {
    "name": "Arc sous Cicon",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": "2026-01-12",
-   "quality": "",
-   "updated": "2026-02-22",
-   "tempMorning": 1.0,
-   "tempAfternoon": 6.0,
-   "kmOpen": 0.0,
-   "kmTotal": 88.6,
-   "xcOpen": 0,
-   "xcTotal": 8,
-   "comments": []
+   "error": true
   },
   "2161": {
    "name": "Bellefontaine",
@@ -1067,15 +1056,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
-  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -1120,6 +1100,15 @@
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
+  },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
@@ -1284,5 +1273,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2026-11-28T12:54:25+00:00"
+ "fetchedAt": "2026-11-28T20:53:05+00:00"
 }
