@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-11-29T13:15:54.055Z",
+ "generatedAt": "2026-11-29T21:27:44.603Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-11-29T13:15:51+00:00",
+ "bulletinsAt": "2026-11-29T21:27:42+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -10,7 +10,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 38,
+   "score": 37,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 12,
@@ -329,7 +329,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -2,
-   "tMax": 7,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 46,
@@ -875,7 +875,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -3,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 92,
