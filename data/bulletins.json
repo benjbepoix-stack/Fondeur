@@ -1016,8 +1016,8 @@
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
-   "summary": "7.5/13.0 km Classique, bonnes à praticables · 7.5/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 7.5,
+   "summary": "0.0/13.0 km Classique, pas de données · 0.0/13.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
    "kmTotal": 13.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
@@ -1284,5 +1284,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
   }
  },
- "fetchedAt": "2026-12-02T02:08:51+00:00"
+ "fetchedAt": "2026-12-03T03:42:55+00:00"
 }
