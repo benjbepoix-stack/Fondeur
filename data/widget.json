@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-04T14:06:36.370Z",
+ "generatedAt": "2026-12-04T21:59:36.637Z",
  "origin": "Ville-du-Pont",
  "summary": "Pas encore de neige skiable dans le massif.",
- "bulletinsAt": "2026-12-04T14:06:34+00:00",
+ "bulletinsAt": "2026-12-04T21:59:34+00:00",
  "stations": [
   {
    "id": "fr-20380",
@@ -849,7 +849,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -2,
-   "tMax": 8,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 90,
