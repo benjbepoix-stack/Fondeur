@@ -185,12 +185,49 @@
   "4774": {
    "name": "Chapelle des Bois",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 40.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "",
+   "updated": "2026-03-08",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 231.2,
+   "xcOpen": 0,
+   "xcTotal": 17,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Chalet Pin",
+     "sector": "Chapelle des Bois",
+     "text": "Prudence, on nous annonce un  manque de neige sur le retour de la piste du Chalet Pin. Renseignez vous aux chalets des redevances au départ des pistes.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Greffier",
+     "sector": "Chapelle des Bois",
+     "text": "Prudence, on nous annonce un  manque de neige sur la piste du Greffier. Renseignez vous aux chalets des redevances au départ des pistes.",
+     "open": false
+    }
+   ]
   },
   "4491": {
    "name": "Chaux Neuve - Le Pré Poncet",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "",
+   "updated": "2026-03-20",
+   "tempMorning": 1.0,
+   "tempAfternoon": 1.0,
+   "kmOpen": 0.0,
+   "kmTotal": 117.5,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": []
   },
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
@@ -290,12 +327,41 @@
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "error": true
+   "snowMin": 15.0,
+   "snowMax": 20.0,
+   "lastGrooming": "2026-02-01",
+   "quality": "Douce",
+   "updated": "2026-02-02",
+   "tempMorning": -1.0,
+   "tempAfternoon": 3.0,
+   "kmOpen": 0.0,
+   "kmTotal": 0.0,
+   "xcOpen": 0,
+   "xcTotal": 0,
+   "comments": []
   },
   "1990": {
    "name": "Haute Joux",
    "open": false,
-   "error": true
+   "snowMin": 5.0,
+   "snowMax": 20.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-02-25",
+   "tempMorning": 1.0,
+   "tempAfternoon": 1.0,
+   "kmOpen": 0.0,
+   "kmTotal": 232.6,
+   "xcOpen": 0,
+   "xcTotal": 25,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Haute-Joux - Arsure-Arsurette",
+     "text": "Site Trappeur, multiactivités, damé partiellement",
+     "groomed": null
+    }
+   ]
   },
   "2066": {
    "name": "Hautes Combes du Jura",
@@ -422,7 +488,26 @@
   "1974": {
    "name": "Longchaumois / le Rosset",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 25.0,
+   "lastGrooming": "2026-02-01",
+   "quality": "Humide",
+   "updated": "2026-04-16",
+   "tempMorning": -2.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 30.0,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Boucle de Rosset",
+     "sector": "Rosset",
+     "text": "Petite boucle de ski pour débuter et s'amuser. des variantes, des zones techniques et faciles.",
+     "open": false
+    }
+   ]
   },
   "1808": {
    "name": "Monts Jura",
@@ -508,7 +593,18 @@
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-09",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 136.7,
+   "xcOpen": 0,
+   "xcTotal": 18,
+   "comments": []
   },
   "1837": {
    "name": "Plateau d'Hauteville",
@@ -944,15 +1040,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Leysin": {
-   "place": "Leysin – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 5.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
-  },
   "Glacier 3000": {
    "place": "Les Diablerets – Canton de Vaud",
    "noSeason": false,
@@ -961,15 +1048,6 @@
    "kmTotal": 7.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
-  },
-  "Les Mosses - La Lécherette": {
-   "place": "Les Mosses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
@@ -998,14 +1076,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
+  "Vichères - Bavon": {
+   "place": "Liddes – Valais",
    "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
+   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 8.6,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
@@ -1025,14 +1103,32 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
   },
-  "Vichères - Bavon": {
-   "place": "Liddes – Valais",
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
    "noSeason": false,
-   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 8.6,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
+  "Leysin": {
+   "place": "Leysin – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 5.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
+  },
+  "Les Mosses - La Lécherette": {
+   "place": "Les Mosses – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Val-de-Travers/La Robella": {
    "place": "Buttes La Robella – Jura & Trois-Lacs",
@@ -1097,24 +1193,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
-  },
-  "Vallée de La Sagne": {
-   "place": "La Sagne – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
-  },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
    "noSeason": false,
@@ -1142,6 +1220,42 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+  },
+  "Vallée de La Sagne": {
+   "place": "La Sagne – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+  },
+  "St-Cergue": {
+   "place": "St-Cergue – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
+  },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
    "noSeason": false,
@@ -1168,25 +1282,7 @@
    "kmTotal": null,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
-  },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   }
  },
- "fetchedAt": "2026-12-06T13:17:44+00:00"
+ "fetchedAt": "2026-12-06T21:29:41+00:00"
 }
