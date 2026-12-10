@@ -366,53 +366,7 @@
   "2066": {
    "name": "Hautes Combes du Jura",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 130.0,
-   "lastGrooming": "2026-04-05",
-   "quality": "Dure",
-   "updated": "2026-04-07",
-   "tempMorning": -2.0,
-   "tempAfternoon": 18.0,
-   "kmOpen": 0.0,
-   "kmTotal": 364.7,
-   "xcOpen": 0,
-   "xcTotal": 42,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "Les Forêts Monts",
-     "sector": "Lajoux",
-     "text": "En partant depuis Lajoux, il faut monter à pied jusqu'à la sermengindre. La route reste fermée à la circulation par arrêté .",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "GTJ ski : Carrefour du Massacre - La Baumette (Lajoux)",
-     "sector": "Lajoux",
-     "text": "Il faudra déchausser entre la Baumette et la Sermengindre",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Combe à la Chèvre",
-     "sector": "Lajoux",
-     "text": "En partant depuis Lajoux, il faut monter à pied jusqu'à la sermengindre. La route reste fermée à la circulation par arrêté .",
-     "open": false
-    },
-    {
-     "scope": "secteur",
-     "name": "La Pesse / Les Bouchoux",
-     "text": "Damage antérieur",
-     "groomed": "2026-03-28"
-    },
-    {
-     "scope": "piste",
-     "name": "La Combe Froide",
-     "sector": "La Pesse / Les Bouchoux",
-     "text": "Aller-retour",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "1846": {
    "name": "La Chaux de Gilley - La Cernay Blanche",
@@ -449,7 +403,25 @@
   "2185": {
    "name": "Les Crozets - Terre d'Emeraude",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-02-03",
+   "tempMorning": 13.0,
+   "tempAfternoon": 13.0,
+   "kmOpen": 0.0,
+   "kmTotal": 22.9,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Les Crozets",
+     "text": "Humidité, peu de neige, passages de véhicules : traçage impossible",
+     "groomed": "2026-01-11"
+    }
+   ]
   },
   "4405": {
    "name": "Les Fourgs - L'Herba",
@@ -575,7 +547,18 @@
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-09",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 136.7,
+   "xcOpen": 0,
+   "xcTotal": 18,
+   "comments": []
   },
   "1837": {
    "name": "Plateau d'Hauteville",
@@ -656,12 +639,91 @@
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-01-12",
+   "quality": "Humide / Printemps",
+   "updated": "2026-02-24",
+   "tempMorning": 6.0,
+   "tempAfternoon": 10.0,
+   "kmOpen": 0.0,
+   "kmTotal": 171.9,
+   "xcOpen": 0,
+   "xcTotal": 26,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "GTJ : Les Verrières - Le Tillau",
+     "sector": "Les Verrières-de-Joux",
+     "text": "Côtière non damée",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Piste éclairée",
+     "sector": "La Malmaison",
+     "text": "La piste est éclairée les mardis et jeudis de 18h30 à 21h.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Ronde des Fermes",
+     "sector": "La Malmaison",
+     "text": "Liaison La Perdrix",
+     "open": false
+    }
+   ]
   },
   "2779": {
    "name": "Prénovel / Les Piards / Chaux-des-Prés NANCHEZ",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 15.0,
+   "lastGrooming": "2026-02-09",
+   "quality": "Glacée",
+   "updated": "2026-02-11",
+   "tempMorning": 2.0,
+   "tempAfternoon": 5.0,
+   "kmOpen": 0.0,
+   "kmTotal": 114.1,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Le domaine est ouvert partiellement.",
+     "groomed": "2026-01-27"
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe Romanet",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ depuis Les Piards.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Landoz",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Douillons",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe Dijon",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    }
+   ]
   },
   "2778": {
    "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
@@ -1097,8 +1159,8 @@
   "Vue des Alpes/Tête de Ran": {
    "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "12.0/48.5 km Classique, praticables à bonnes · 12.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 12.0,
+   "summary": "0.0/48.5 km Classique, fermées · 0.0/48.5 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
    "kmTotal": 48.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
@@ -1176,5 +1238,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
   }
  },
- "fetchedAt": "2026-12-09T17:50:59+00:00"
+ "fetchedAt": "2026-12-10T07:33:51+00:00"
 }
