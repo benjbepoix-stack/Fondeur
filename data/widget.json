@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-11T00:37:36.144Z",
+ "generatedAt": "2026-12-11T20:45:30.136Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-11T00:37:33+00:00",
+ "bulletinsAt": "2026-12-11T20:45:27+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -10,12 +10,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 21,
+   "score": 31,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 13,
+   "depth": 16,
    "measured": false,
-   "fresh72": 17,
+   "fresh72": 23,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -31,6 +31,32 @@
    }
   },
   {
+   "id": "ch-la-givrine-saint-cergue",
+   "name": "La Givrine · Saint-Cergue",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1210,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Conditions médiocres",
+   "depth": 6,
+   "measured": false,
+   "fresh72": 12,
+   "tMin": 1,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "minutes": 104,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-20380",
    "name": "Haut Saugeais Blanc",
    "country": "FR",
@@ -42,7 +68,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 3,
-   "tMin": 3,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -94,7 +120,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -119,8 +145,8 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 2,
+   "fresh72": 5,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -145,7 +171,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -249,15 +275,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 6,
+   "fresh72": 7,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 39,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -275,15 +301,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 9,
+   "fresh72": 12,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 42,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -343,32 +369,6 @@
    }
   },
   {
-   "id": "ch-val-de-travers-la-robella",
-   "name": "Val-de-Travers · La Robella",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1200,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 2,
-   "measured": false,
-   "fresh72": 10,
-   "tMin": 1,
-   "tMax": 3,
-   "kmOpen": 0,
-   "kmTotal": 45,
-   "minutes": 47,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "ch-vallée-de-la-sagne",
    "name": "Vallée de La Sagne",
    "country": "CH",
@@ -421,32 +421,6 @@
    }
   },
   {
-   "id": "ch-sainte-croix-les-rasses",
-   "name": "Sainte-Croix · Les Rasses",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1180,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Pas assez de neige",
-   "depth": 1,
-   "measured": false,
-   "fresh72": 10,
-   "tMin": 1,
-   "tMax": 3,
-   "kmOpen": null,
-   "kmTotal": null,
-   "minutes": 55,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "ch-vue-des-alpes-tête-de-ran",
    "name": "Vue des Alpes · Tête de Ran",
    "country": "CH",
@@ -457,9 +431,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 6,
+   "fresh72": 7,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 1,
    "kmOpen": 0,
    "kmTotal": 49,
    "minutes": 59,
@@ -535,7 +509,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 3,
    "tMax": 5,
    "kmOpen": null,
@@ -587,7 +561,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 4,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": 0,
@@ -672,8 +646,8 @@
    "kmTotal": 27,
    "minutes": 78,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -691,7 +665,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 7,
+   "fresh72": 9,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -717,7 +691,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 8,
+   "fresh72": 9,
    "tMin": 1,
    "tMax": 4,
    "kmOpen": null,
@@ -744,7 +718,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -899,38 +873,12 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 101,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-la-givrine-saint-cergue",
-   "name": "La Givrine · Saint-Cergue",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1210,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Pas assez de neige",
-   "depth": 3,
-   "measured": false,
-   "fresh72": 9,
-   "tMin": 1,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "minutes": 104,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -975,11 +923,11 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 3,
+   "depth": 4,
    "measured": false,
-   "fresh72": 9,
+   "fresh72": 13,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 112,
@@ -1003,7 +951,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -1029,8 +977,8 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 8,
-   "tMin": 1,
+   "fresh72": 11,
+   "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
@@ -1056,7 +1004,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 3,
+   "tMin": 4,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
@@ -1159,7 +1107,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 2,
    "tMax": 3,
    "kmOpen": null,
@@ -1220,6 +1168,58 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-sainte-croix-les-rasses",
+   "name": "Sainte-Croix · Les Rasses",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1180,
+   "score": 8,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 20,
+   "tMin": 1,
+   "tMax": 3,
+   "kmOpen": null,
+   "kmTotal": null,
+   "minutes": 55,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-val-de-travers-la-robella",
+   "name": "Val-de-Travers · La Robella",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1200,
+   "score": 6,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 19,
+   "tMin": 0,
+   "tMax": 3,
+   "kmOpen": 0,
+   "kmTotal": 45,
+   "minutes": 47,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
