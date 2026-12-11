@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-10T07:33:53.132Z",
+ "generatedAt": "2026-12-11T00:37:36.144Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-10T07:33:51+00:00",
+ "bulletinsAt": "2026-12-11T00:37:33+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -10,14 +10,14 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 35,
-   "level": "mid",
-   "verdict": "Conditions moyennes",
+   "score": 21,
+   "level": "bad",
+   "verdict": "Conditions médiocres",
    "depth": 13,
    "measured": false,
-   "fresh72": 4,
-   "tMin": -1,
-   "tMax": 2,
+   "fresh72": 17,
+   "tMin": 0,
+   "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 88,
@@ -26,8 +26,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -42,14 +42,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 3,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 18,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -68,14 +68,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 5,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 21,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -94,14 +94,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 23,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -120,14 +120,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 4,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 24,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -145,15 +145,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 5,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 25,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -171,15 +171,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
-   "tMin": 1,
-   "tMax": 4,
+   "fresh72": 2,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 32,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -198,14 +198,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 32,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -224,14 +224,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 3,
-   "tMin": 0,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 33,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -250,14 +250,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 6,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 39,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -275,15 +275,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 6,
+   "fresh72": 9,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 42,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -302,14 +302,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 4,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 44,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -328,14 +328,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 46,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -351,9 +351,9 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 0,
+   "depth": 2,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 10,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": 0,
@@ -379,15 +379,15 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 66,
    "minutes": 47,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -407,13 +407,13 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 1,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 50,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -429,11 +429,11 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 10,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 55,
@@ -457,9 +457,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 2,
-   "tMin": -1,
-   "tMax": 3,
+   "fresh72": 6,
+   "tMin": 0,
+   "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 49,
    "minutes": 59,
@@ -484,14 +484,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 63,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -511,7 +511,7 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 1,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 63,
@@ -536,7 +536,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
@@ -562,14 +562,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 73,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -587,9 +587,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 2,
+   "fresh72": 3,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 32,
    "minutes": 73,
@@ -614,14 +614,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 44,
    "minutes": 75,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -640,14 +640,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 78,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -666,8 +666,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 27,
    "minutes": 78,
@@ -691,15 +691,15 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 7,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 80,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -717,7 +717,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 8,
    "tMin": 1,
    "tMax": 4,
    "kmOpen": null,
@@ -744,14 +744,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 81,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -770,14 +770,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 83,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -795,9 +795,9 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
-   "tMax": 4,
+   "fresh72": 5,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 85,
@@ -822,14 +822,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 4,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 89,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -848,14 +848,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 90,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -874,14 +874,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 19,
    "minutes": 92,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -897,10 +897,10 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
+   "fresh72": 5,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -923,11 +923,11 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 4,
+   "depth": 3,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
-   "tMax": 3,
+   "fresh72": 9,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 104,
@@ -952,14 +952,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 106,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -975,10 +975,10 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 4,
+   "depth": 3,
    "measured": false,
-   "fresh72": 3,
-   "tMin": -1,
+   "fresh72": 9,
+   "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
@@ -1003,8 +1003,8 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
+   "fresh72": 5,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -1027,11 +1027,11 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
-   "tMax": 3,
+   "fresh72": 8,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 116,
@@ -1053,17 +1053,17 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": -1,
+   "tMin": 3,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 117,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1083,7 +1083,7 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 49,
    "minutes": 134,
@@ -1108,14 +1108,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 144,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1134,14 +1134,14 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 146,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1160,8 +1160,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 158,
@@ -1185,9 +1185,9 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 171,
@@ -1213,7 +1213,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 183,
