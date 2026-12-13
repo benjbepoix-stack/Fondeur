@@ -153,7 +153,18 @@
   "1766": {
    "name": "Belleydoux",
    "open": false,
-   "error": true
+   "snowMin": 5.0,
+   "snowMax": 15.0,
+   "lastGrooming": "2026-12-03",
+   "quality": "Fraîche",
+   "updated": "2026-01-18",
+   "tempMorning": 12.0,
+   "tempAfternoon": 12.0,
+   "kmOpen": 0.0,
+   "kmTotal": 19.0,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": []
   },
   "1753": {
    "name": "Centre Montagnard de Lachat",
@@ -261,7 +272,25 @@
   "1850": {
    "name": "Frasne",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-01-12",
+   "quality": "",
+   "updated": "2026-01-19",
+   "tempMorning": 2.0,
+   "tempAfternoon": 8.0,
+   "kmOpen": 0.0,
+   "kmTotal": 21.0,
+   "xcOpen": 0,
+   "xcTotal": 3,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Frasne",
+     "text": "Aux portes du village de Frasne, accessible directement depuis la gare TGV, un site familial dans l'esprit du Haut Doubs.",
+     "groomed": "2026-01-15"
+    }
+   ]
   },
   "1900": {
    "name": "Gilley-Les Combes",
@@ -298,18 +327,7 @@
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "snowMin": 15.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-01",
-   "quality": "Douce",
-   "updated": "2026-02-02",
-   "tempMorning": -1.0,
-   "tempAfternoon": 3.0,
-   "kmOpen": 0.0,
-   "kmTotal": 0.0,
-   "xcOpen": 0,
-   "xcTotal": 0,
-   "comments": []
+   "error": true
   },
   "1990": {
    "name": "Haute Joux",
@@ -443,18 +461,7 @@
   "4405": {
    "name": "Les Fourgs - L'Herba",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 30.0,
-   "lastGrooming": "2026-02-25",
-   "quality": "Humide / Printemps",
-   "updated": "2026-03-10",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 140.9,
-   "xcOpen": 0,
-   "xcTotal": 19,
-   "comments": []
+   "error": true
   },
   "1974": {
    "name": "Longchaumois / le Rosset",
@@ -564,94 +571,22 @@
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-02-25",
-   "quality": "Humide / Printemps",
-   "updated": "2026-03-09",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 136.7,
-   "xcOpen": 0,
-   "xcTotal": 18,
-   "comments": []
+   "error": true
   },
   "1837": {
    "name": "Plateau d'Hauteville",
    "open": false,
-   "snowMin": 10.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-22",
-   "quality": "Humide",
-   "updated": "2026-07-08",
-   "tempMorning": 13.0,
-   "tempAfternoon": 13.0,
-   "kmOpen": 0.0,
-   "kmTotal": 86.2,
-   "xcOpen": 0,
-   "xcTotal": 9,
-   "comments": []
+   "error": true
   },
   "1878": {
    "name": "Plateau de Maîche / Combe Saint-Pierre",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-03-12",
-   "tempMorning": 6.0,
-   "tempAfternoon": 6.0,
-   "kmOpen": 0.0,
-   "kmTotal": 96.4,
-   "xcOpen": 0,
-   "xcTotal": 8,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "Combe Saint-Pierre",
-     "text": "Patinoire ouverte les après-midi, les mercredi, samedi et dimanche.",
-     "groomed": null
-    },
-    {
-     "scope": "piste",
-     "name": "LOCATION MATÉRIEL : COMBE SAINT-PIERRE",
-     "sector": "Combe Saint-Pierre",
-     "text": "ouverte de 9h30 à 17h",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "SKI NORDIQUE : LIAISON COMBE SAINT-PIERRE - LA MONTEE",
-     "sector": "Combe Saint-Pierre",
-     "text": "Tracée au rouleau, privilégier les skis cailloux",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "1897": {
    "name": "Plateau du Russey",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-02-20",
-   "tempMorning": 0.0,
-   "tempAfternoon": 5.0,
-   "kmOpen": 0.0,
-   "kmTotal": 49.1,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "La Bosse",
-     "text": "Quelques pistes ont été damées.",
-     "groomed": "2026-11-27"
-    }
-   ]
+   "error": true
   },
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
@@ -1077,8 +1012,8 @@
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
-   "summary": "7.5/10.3 km Classique, bonnes · 7.5/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 7.5,
+   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 9.9,
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
@@ -1167,7 +1102,7 @@
   "Vue des Alpes/Tête de Ran": {
    "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "16.0/48.5 km Classique, bonnes à praticables · 16.0/48.5 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "16.0/48.5 km Classique, praticables à bonnes · 16.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 16.0,
    "kmTotal": 48.5,
    "snow": null,
@@ -1255,5 +1190,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2026-12-12T19:30:49+00:00"
+ "fetchedAt": "2026-12-13T08:10:05+00:00"
 }
