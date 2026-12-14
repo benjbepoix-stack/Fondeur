@@ -153,18 +153,7 @@
   "1766": {
    "name": "Belleydoux",
    "open": false,
-   "snowMin": 5.0,
-   "snowMax": 15.0,
-   "lastGrooming": "2026-12-03",
-   "quality": "Fraîche",
-   "updated": "2026-01-18",
-   "tempMorning": 12.0,
-   "tempAfternoon": 12.0,
-   "kmOpen": 0.0,
-   "kmTotal": 19.0,
-   "xcOpen": 0,
-   "xcTotal": 4,
-   "comments": []
+   "error": true
   },
   "1753": {
    "name": "Centre Montagnard de Lachat",
@@ -216,58 +205,17 @@
   "4491": {
    "name": "Chaux Neuve - Le Pré Poncet",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": "2026-02-25",
-   "quality": "",
-   "updated": "2026-03-20",
-   "tempMorning": 1.0,
-   "tempAfternoon": 1.0,
-   "kmOpen": 0.0,
-   "kmTotal": 117.5,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "comments": []
+   "error": true
   },
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "snowMin": 10.0,
-   "snowMax": 25.0,
-   "lastGrooming": "2026-03-04",
-   "quality": "Dure",
-   "updated": "2026-03-10",
-   "tempMorning": 6.0,
-   "tempAfternoon": 9.0,
-   "kmOpen": 0.0,
-   "kmTotal": 57.4,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "Espace Ludique",
-     "sector": "Pistes de ski de fond",
-     "text": "Espace ludique pour débutant",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "2195": {
    "name": "Foncine-le-Haut",
    "open": false,
-   "snowMin": 5.0,
-   "snowMax": 0.0,
-   "lastGrooming": "2026-01-31",
-   "quality": "",
-   "updated": "2026-03-07",
-   "tempMorning": 8.0,
-   "tempAfternoon": 15.0,
-   "kmOpen": 0.0,
-   "kmTotal": 144.5,
-   "xcOpen": 0,
-   "xcTotal": 15,
-   "comments": []
+   "error": true
   },
   "1850": {
    "name": "Frasne",
@@ -327,7 +275,18 @@
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "error": true
+   "snowMin": 15.0,
+   "snowMax": 20.0,
+   "lastGrooming": "2026-02-01",
+   "quality": "Douce",
+   "updated": "2026-02-02",
+   "tempMorning": -1.0,
+   "tempAfternoon": 3.0,
+   "kmOpen": 0.0,
+   "kmTotal": 0.0,
+   "xcOpen": 0,
+   "xcTotal": 0,
+   "comments": []
   },
   "1990": {
    "name": "Haute Joux",
@@ -461,7 +420,18 @@
   "4405": {
    "name": "Les Fourgs - L'Herba",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 30.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-10",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 140.9,
+   "xcOpen": 0,
+   "xcTotal": 19,
+   "comments": []
   },
   "1974": {
    "name": "Longchaumois / le Rosset",
@@ -571,22 +541,94 @@
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-09",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 136.7,
+   "xcOpen": 0,
+   "xcTotal": 18,
+   "comments": []
   },
   "1837": {
    "name": "Plateau d'Hauteville",
    "open": false,
-   "error": true
+   "snowMin": 10.0,
+   "snowMax": 20.0,
+   "lastGrooming": "2026-02-22",
+   "quality": "Humide",
+   "updated": "2026-07-08",
+   "tempMorning": 13.0,
+   "tempAfternoon": 13.0,
+   "kmOpen": 0.0,
+   "kmTotal": 86.2,
+   "xcOpen": 0,
+   "xcTotal": 9,
+   "comments": []
   },
   "1878": {
    "name": "Plateau de Maîche / Combe Saint-Pierre",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-03-12",
+   "tempMorning": 6.0,
+   "tempAfternoon": 6.0,
+   "kmOpen": 0.0,
+   "kmTotal": 96.4,
+   "xcOpen": 0,
+   "xcTotal": 8,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Combe Saint-Pierre",
+     "text": "Patinoire ouverte les après-midi, les mercredi, samedi et dimanche.",
+     "groomed": null
+    },
+    {
+     "scope": "piste",
+     "name": "LOCATION MATÉRIEL : COMBE SAINT-PIERRE",
+     "sector": "Combe Saint-Pierre",
+     "text": "ouverte de 9h30 à 17h",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "SKI NORDIQUE : LIAISON COMBE SAINT-PIERRE - LA MONTEE",
+     "sector": "Combe Saint-Pierre",
+     "text": "Tracée au rouleau, privilégier les skis cailloux",
+     "open": false
+    }
+   ]
   },
   "1897": {
    "name": "Plateau du Russey",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-02-20",
+   "tempMorning": 0.0,
+   "tempAfternoon": 5.0,
+   "kmOpen": 0.0,
+   "kmTotal": 49.1,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "La Bosse",
+     "text": "Quelques pistes ont été damées.",
+     "groomed": "2026-11-27"
+    }
+   ]
   },
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
@@ -904,18 +946,7 @@
   "1874": {
    "name": "Val de Vennes",
    "open": false,
-   "snowMin": null,
-   "snowMax": null,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-01-24",
-   "tempMorning": 12.0,
-   "tempAfternoon": 12.0,
-   "kmOpen": 0.0,
-   "kmTotal": 29.7,
-   "xcOpen": 0,
-   "xcTotal": 4,
-   "comments": []
+   "error": true
   }
  },
  "suisse": {
@@ -946,33 +977,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Leysin": {
-   "place": "Leysin – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 5.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
-  },
-  "Les Mosses - La Lécherette": {
-   "place": "Les Mosses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
-  },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -990,6 +994,33 @@
    "kmTotal": 7.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
+  },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
+  },
+  "Leysin": {
+   "place": "Leysin – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 5.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
+  },
+  "Les Mosses - La Lécherette": {
+   "place": "Les Mosses – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -1009,15 +1040,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "La Fouly": {
-   "place": "La Fouly – Valais",
-   "noSeason": false,
-   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 9.9,
-   "kmTotal": 10.3,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
-  },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
    "noSeason": false,
@@ -1036,60 +1058,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
-  },
-  "Les Paccots - La Veveyse": {
-   "place": "Les Paccots – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 24.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
-  },
-  "Les Pléiades": {
-   "place": "Blonay – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-pleiades-187/"
-  },
-  "Les Breuleux": {
-   "place": "Les Breuleux – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/44.2 km Classique, fermées · 0.0/44.2 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 44.2,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
-  },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
-  },
-  "Vallée de La Sagne": {
-   "place": "La Sagne – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/66.0 km Classique, fermées · 0.0/66.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 66.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
-  },
   "Prés-d'Orvin-Chasseral": {
    "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
    "noSeason": false,
@@ -1098,15 +1066,6 @@
    "kmTotal": 49.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
-  },
-  "Vue des Alpes/Tête de Ran": {
-   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "16.0/48.5 km Classique, praticables à bonnes · 16.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 16.0,
-   "kmTotal": 48.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
   },
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
@@ -1153,32 +1112,77 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
   },
-  "Nordic Région Gibloux": {
-   "place": "Les Monts de Riaz – Région de Fribourg",
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
    "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
-  },
-  "La Chaux-de-Fonds": {
-   "place": "La Chaux-de-Fonds – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 45.0,
+   "kmTotal": 3.6,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
+  "La Fouly": {
+   "place": "La Fouly – Valais",
+   "noSeason": false,
+   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 9.9,
+   "kmTotal": 10.3,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
+  "Vue des Alpes/Tête de Ran": {
+   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "16.0/48.5 km Classique, praticables à bonnes · 16.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 16.0,
+   "kmTotal": 48.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
+  },
+  "Vallée de La Sagne": {
+   "place": "La Sagne – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/66.0 km Classique, fermées · 0.0/66.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 66.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
+  },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
    "noSeason": false,
    "summary": "",
    "kmOpen": null,
    "kmTotal": null,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
+  "Les Paccots - La Veveyse": {
+   "place": "Les Paccots – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 24.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
+  },
+  "Les Pléiades": {
+   "place": "Blonay – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-pleiades-187/"
+  },
+  "Les Breuleux": {
+   "place": "Les Breuleux – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/44.2 km Classique, fermées · 0.0/44.2 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 44.2,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
@@ -1188,7 +1192,34 @@
    "kmTotal": 49.2,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
+  },
+  "Vallée de La Brévine": {
+   "place": "La Brévine – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/103.0 km Classique, fermées · 0.0/103.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 103.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
+  },
+  "Sainte-Croix / Les Rasses": {
+   "place": "Sainte-Croix Les Rasses – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
+  },
+  "St-Cergue": {
+   "place": "St-Cergue – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   }
  },
- "fetchedAt": "2026-12-13T08:10:05+00:00"
+ "fetchedAt": "2026-12-14T00:07:52+00:00"
 }
