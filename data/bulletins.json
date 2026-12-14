@@ -153,7 +153,18 @@
   "1766": {
    "name": "Belleydoux",
    "open": false,
-   "error": true
+   "snowMin": 5.0,
+   "snowMax": 15.0,
+   "lastGrooming": "2026-12-03",
+   "quality": "Fraîche",
+   "updated": "2026-01-18",
+   "tempMorning": 12.0,
+   "tempAfternoon": 12.0,
+   "kmOpen": 0.0,
+   "kmTotal": 19.0,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": []
   },
   "1753": {
    "name": "Centre Montagnard de Lachat",
@@ -205,17 +216,58 @@
   "4491": {
    "name": "Chaux Neuve - Le Pré Poncet",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "",
+   "updated": "2026-03-20",
+   "tempMorning": 1.0,
+   "tempAfternoon": 1.0,
+   "kmOpen": 0.0,
+   "kmTotal": 117.5,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": []
   },
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "error": true
+   "snowMin": 10.0,
+   "snowMax": 25.0,
+   "lastGrooming": "2026-03-04",
+   "quality": "Dure",
+   "updated": "2026-03-10",
+   "tempMorning": 6.0,
+   "tempAfternoon": 9.0,
+   "kmOpen": 0.0,
+   "kmTotal": 57.4,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Espace Ludique",
+     "sector": "Pistes de ski de fond",
+     "text": "Espace ludique pour débutant",
+     "open": false
+    }
+   ]
   },
   "2195": {
    "name": "Foncine-le-Haut",
    "open": false,
-   "error": true
+   "snowMin": 5.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-01-31",
+   "quality": "",
+   "updated": "2026-03-07",
+   "tempMorning": 8.0,
+   "tempAfternoon": 15.0,
+   "kmOpen": 0.0,
+   "kmTotal": 144.5,
+   "xcOpen": 0,
+   "xcTotal": 15,
+   "comments": []
   },
   "1850": {
    "name": "Frasne",
@@ -946,7 +998,18 @@
   "1874": {
    "name": "Val de Vennes",
    "open": false,
-   "error": true
+   "snowMin": null,
+   "snowMax": null,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-01-24",
+   "tempMorning": 12.0,
+   "tempAfternoon": 12.0,
+   "kmOpen": 0.0,
+   "kmTotal": 29.7,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": []
   }
  },
  "suisse": {
@@ -968,6 +1031,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
   },
+  "Glacier 3000": {
+   "place": "Les Diablerets – Canton de Vaud",
+   "noSeason": false,
+   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 7.0,
+   "kmTotal": 7.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
+  },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
@@ -985,15 +1057,6 @@
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
-  },
-  "Glacier 3000": {
-   "place": "Les Diablerets – Canton de Vaud",
-   "noSeason": false,
-   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 7.0,
-   "kmTotal": 7.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
@@ -1049,69 +1112,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
-  "Vichères - Bavon": {
-   "place": "Liddes – Valais",
-   "noSeason": false,
-   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 8.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
-  },
-  "Prés-d'Orvin-Chasseral": {
-   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 49.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
-  },
-  "Champex-Lac": {
-   "place": "Champex-Lac – Valais",
-   "noSeason": false,
-   "summary": "0.0/12.0 km Classique, pas de données · 0.0/12.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 12.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
-  },
-  "Bugnenets - Savagnières": {
-   "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/26.5 km Classique, fermées · 0.0/26.5 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 26.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/bugnenets-savagnieres-197/"
-  },
-  "Les Genevez": {
-   "place": "Saignelégier – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/19.1 km Classique, fermées · 0.0/19.1 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 19.1,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-genevez-208/"
-  },
-  "Mont-Soleil - Mont-Crosin": {
-   "place": "Tramelan – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/32.4 km Classique, fermées · 0.0/32.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 32.4,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/mont-soleil-mont-crosin-335/"
-  },
-  "Val-de-Travers/La Robella": {
-   "place": "Buttes La Robella – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 45.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
-  },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
    "noSeason": false,
@@ -1133,8 +1133,8 @@
   "Vue des Alpes/Tête de Ran": {
    "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "16.0/48.5 km Classique, praticables à bonnes · 16.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 16.0,
+   "summary": "12.0/48.5 km Classique, praticables · 12.0/48.5 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 12.0,
    "kmTotal": 48.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
@@ -1184,6 +1184,87 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
+  "Mont-Soleil - Mont-Crosin": {
+   "place": "Tramelan – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/32.4 km Classique, fermées · 0.0/32.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 32.4,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/mont-soleil-mont-crosin-335/"
+  },
+  "Val-de-Travers/La Robella": {
+   "place": "Buttes La Robella – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 45.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
+  },
+  "Champex-Lac": {
+   "place": "Champex-Lac – Valais",
+   "noSeason": false,
+   "summary": "0.0/12.0 km Classique, pas de données · 0.0/12.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 12.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
+  },
+  "Bugnenets - Savagnières": {
+   "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/26.5 km Classique, fermées · 0.0/26.5 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 26.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/bugnenets-savagnieres-197/"
+  },
+  "Les Genevez": {
+   "place": "Saignelégier – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/19.1 km Classique, fermées · 0.0/19.1 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 19.1,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-genevez-208/"
+  },
+  "Vichères - Bavon": {
+   "place": "Liddes – Valais",
+   "noSeason": false,
+   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 8.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
+  },
+  "Prés-d'Orvin-Chasseral": {
+   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 49.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
+  },
+  "Nordic Région Gibloux": {
+   "place": "Les Monts de Riaz – Région de Fribourg",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
+  },
+  "La Chaux-de-Fonds": {
+   "place": "La Chaux-de-Fonds – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 45.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
+  },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
    "noSeason": false,
@@ -1201,25 +1282,7 @@
    "kmTotal": 103.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
-  },
-  "Sainte-Croix / Les Rasses": {
-   "place": "Sainte-Croix Les Rasses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
-  },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   }
  },
- "fetchedAt": "2026-12-14T00:07:52+00:00"
+ "fetchedAt": "2026-12-14T20:43:24+00:00"
 }
