@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-16T15:19:06.330Z",
+ "generatedAt": "2026-12-16T22:46:21.382Z",
  "origin": "Ville-du-Pont",
  "summary": "Pas encore de neige skiable dans le massif.",
- "bulletinsAt": "2026-12-16T15:19:04+00:00",
+ "bulletinsAt": "2026-12-16T22:46:19+00:00",
  "stations": [
   {
    "id": "fr-20380",
@@ -428,13 +428,13 @@
    "alt": 1300,
    "score": 10,
    "level": "bad",
-   "verdict": "Pas assez de neige",
+   "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
    "fresh72": 0,
    "tMin": 3,
    "tMax": 9,
-   "kmOpen": 10,
+   "kmOpen": 0,
    "kmTotal": 49,
    "minutes": 59,
    "waxAm": {
