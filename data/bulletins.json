@@ -433,18 +433,7 @@
   "1902": {
    "name": "Lac des Rouges Truites - Domaine du Bugnon",
    "open": false,
-   "snowMin": 25.0,
-   "snowMax": 40.0,
-   "lastGrooming": "2026-12-30",
-   "quality": "",
-   "updated": "2026-02-03",
-   "tempMorning": 12.0,
-   "tempAfternoon": 12.0,
-   "kmOpen": 0.0,
-   "kmTotal": 63.6,
-   "xcOpen": 0,
-   "xcTotal": 9,
-   "comments": []
+   "error": true
   },
   "2185": {
    "name": "Les Crozets - Terre d'Emeraude",
@@ -685,45 +674,58 @@
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-01-12",
-   "quality": "Humide / Printemps",
-   "updated": "2026-02-24",
-   "tempMorning": 6.0,
-   "tempAfternoon": 10.0,
-   "kmOpen": 0.0,
-   "kmTotal": 171.9,
-   "xcOpen": 0,
-   "xcTotal": 26,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "GTJ : Les Verrières - Le Tillau",
-     "sector": "Les Verrières-de-Joux",
-     "text": "Côtière non damée",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Piste éclairée",
-     "sector": "La Malmaison",
-     "text": "La piste est éclairée les mardis et jeudis de 18h30 à 21h.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Ronde des Fermes",
-     "sector": "La Malmaison",
-     "text": "Liaison La Perdrix",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "2779": {
    "name": "Prénovel / Les Piards / Chaux-des-Prés NANCHEZ",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 15.0,
+   "lastGrooming": "2026-02-09",
+   "quality": "Glacée",
+   "updated": "2026-02-11",
+   "tempMorning": 2.0,
+   "tempAfternoon": 5.0,
+   "kmOpen": 0.0,
+   "kmTotal": 114.1,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Le domaine est ouvert partiellement.",
+     "groomed": "2026-01-27"
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe Romanet",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ depuis Les Piards.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Landoz",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Douillons",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe Dijon",
+     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
+     "text": "Départ de Chaux-des-Prés",
+     "open": false
+    }
+   ]
   },
   "2778": {
    "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
@@ -744,12 +746,210 @@
   "2698": {
    "name": "Station des Rousses",
    "open": false,
-   "error": true
+   "snowMin": 10.0,
+   "snowMax": 40.0,
+   "lastGrooming": "2026-04-05",
+   "quality": "Humide / Printemps",
+   "updated": "2026-04-13",
+   "tempMorning": 6.0,
+   "tempAfternoon": 17.0,
+   "kmOpen": 0.0,
+   "kmTotal": 286.5,
+   "xcOpen": 0,
+   "xcTotal": 36,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "La Pierre Levée",
+     "sector": "du Risoux",
+     "text": "Départ depuis les Combettes, boucle agréable et facile au cœur de la foret du Risoux",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Crêt des Sauges",
+     "sector": "du Risoux",
+     "text": "Au départ de La Combe du Vert, alliez sport et réflexion sur la piste des pensées",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Petit Boulu",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Boucle très facile au départ de la Darbella Nordique",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Dolarde",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Départ porte de La Darbella ou de La Frasse. Boucle facile et agréable entourée de sapins",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "GTJ ski : La Darbella / Carrefour du Massacre",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Accès depuis les départs de La Darbella et de la Frasse (route de Lamoura) .",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Logettes",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Accès depuis les départs de La Darbella et de la Frasse (route de Lamoura) . Piste assez difficile.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Tuffes",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Piste des Tuffes ouverte en partie (Portion entre carrefours des Logettes et Sire de Veray fermée par arrêté préfectoral de protection de biotope).",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Liaison : Frasse/Chalet de la Frasse",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Départ porte de La Frasse",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Liaison : La Fournière/Carrefour du Massacre",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "Accessible depuis la Fournière d'En Haut",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Sur La Roche",
+     "sector": "Darbella / Frasse / Massacre",
+     "text": "En aller / retour - Accessible uniquement depuis la Fournière",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Espace Liberté : Le Bas des Meures - Lamoura",
+     "sector": "Lamoura / Serra",
+     "text": "Boucle accessible gratuitement au village de Lamoura : ski de fond / raquettes / piétons",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Tour du Lac",
+     "sector": "Lamoura / Serra",
+     "text": "Départ de la Combe du Lac pour rejoindre le lac de Lamoura : stade de départ de la mythique course de ski de fond \"la Transjurassienne\"",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Boulu",
+     "sector": "Lamoura / Serra",
+     "text": "Départ Lamoura Village (chemin du Bruchet), paysage varié entouré de sapin et retour au village en longeant le lac de Lamoura.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Arobiers",
+     "sector": "Lamoura / Serra",
+     "text": "Départ de Lamoura village (chemin du Bruchet), piste variée; une partie technique en forêt et une partie plus facile sur le retour en fond de vallée.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Liaison : Les Charrières/Carrefour de la Comtesse",
+     "sector": "Lamoura / Serra",
+     "text": "Parking situé sur la route de Longchaumois pour rejoindre le secteur de la Sambine",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Liaison Lajoux",
+     "sector": "Lamoura / Serra",
+     "text": "liaison permettant de rejoindre le village de Lajoux par la GTJ",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Espace Liberté : Le Stade-Bois d'Amont",
+     "sector": "Bois d'Amont / Orbe",
+     "text": "Boucle accessible gratuitement au village de Bois d'Amont : ski de fond / raquettes / piétons",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Les Marais",
+     "sector": "Bois d'Amont / Orbe",
+     "text": "Départ de L'Orbe ,village de Bois d'Amont, piste d'initiation entourée de tourbières",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "L'Orbe",
+     "sector": "Bois d'Amont / Orbe",
+     "text": "Départ de L'Orbe, village de Bois d'Amont, piste en fond de vallée dans les pâturages marécageux",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Espace Liberté : Le Tour du Fort - Les Rousses",
+     "sector": "Les Rousses / Orbe",
+     "text": "Boucle accessible gratuitement au village des Rousses : ski de fond / raquettes / piétons",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Lac des Rousses",
+     "sector": "Les Rousses / Orbe",
+     "text": "Départ de La Gouille à l'Ours, piste offrant une belle perspective sur la vallée de l'Orbe",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Espace Liberté : Village - Prémanon",
+     "sector": "Prémanon / Darbella",
+     "text": "Boucle accessible gratuitement au village de Prémanon : ski de fond / raquettes / piétons",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Cernois",
+     "sector": "Prémanon / Darbella",
+     "text": "Départ de La Darbella, boucle facile mêlant sous bois et pâturages",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Fer à Cheval",
+     "sector": "Prémanon / Darbella",
+     "text": "Départ de Prémanon Village ou de La Darbella, piste vallonnée et sinueuse en sous bois",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Le Bois de Ban",
+     "sector": "Prémanon / Darbella",
+     "text": "Départ de Prémanon Village ou de La Darbella, piste technique en forêt permettant de rejoindre la piste des Arobiers et des Chevreuils",
+     "open": false
+    }
+   ]
   },
   "1858": {
    "name": "Val de Morteau",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 10.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-03-28",
+   "tempMorning": 3.0,
+   "tempAfternoon": 15.0,
+   "kmOpen": 0.0,
+   "kmTotal": 171.3,
+   "xcOpen": 0,
+   "xcTotal": 23,
+   "comments": []
   },
   "1874": {
    "name": "Val de Vennes",
@@ -772,7 +972,7 @@
   "Thyon - 4 Vallées": {
    "place": "Les Collons Thyon – Valais",
    "noSeason": false,
-   "summary": "5.0/20.6 km Classique, fermées · 5.0/20.6 km Skating, fermées · Forfait de ski de fond –",
+   "summary": "5.0/20.6 km Classique, bonnes · 5.0/20.6 km Skating, bonnes · Forfait de ski de fond –",
    "kmOpen": 5.0,
    "kmTotal": 20.6,
    "snow": null,
@@ -786,6 +986,15 @@
    "kmTotal": 5.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
+  },
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
@@ -804,6 +1013,15 @@
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
@@ -832,33 +1050,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Anzère": {
-   "place": "Anzère – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
-  },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
    "noSeason": false,
@@ -885,6 +1076,60 @@
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
+  "Anzère": {
+   "place": "Anzère – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+  },
+  "Vallée de La Sagne": {
+   "place": "La Sagne – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/66.0 km Classique, fermées · 0.0/66.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 66.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
+  },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
+  "Les Paccots - La Veveyse": {
+   "place": "Les Paccots – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 24.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
+  },
+  "Les Pléiades": {
+   "place": "Blonay – Canton de Vaud",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-pleiades-187/"
+  },
+  "Les Breuleux": {
+   "place": "Les Breuleux – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/44.2 km Classique, fermées · 0.0/44.2 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 44.2,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
   "Mont-Soleil - Mont-Crosin": {
    "place": "Tramelan – Jura & Trois-Lacs",
@@ -949,42 +1194,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
-  },
-  "Les Paccots - La Veveyse": {
-   "place": "Les Paccots – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 24.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
-  },
-  "Les Pléiades": {
-   "place": "Blonay – Canton de Vaud",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-pleiades-187/"
-  },
-  "Les Breuleux": {
-   "place": "Les Breuleux – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/44.2 km Classique, fermées · 0.0/44.2 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 44.2,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
-  },
   "Glacier 3000": {
    "place": "Les Diablerets – Canton de Vaud",
    "noSeason": false,
@@ -1003,23 +1212,23 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
   },
-  "Vallée de La Sagne": {
-   "place": "La Sagne – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/66.0 km Classique, fermées · 0.0/66.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 66.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
-  },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
+  "Nordic Région Gibloux": {
+   "place": "Les Monts de Riaz – Région de Fribourg",
    "noSeason": false,
    "summary": "",
    "kmOpen": null,
    "kmTotal": null,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
+  },
+  "La Chaux-de-Fonds": {
+   "place": "La Chaux-de-Fonds – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 45.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
@@ -1029,16 +1238,7 @@
    "kmTotal": 49.2,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
-  },
-  "Vallée de La Brévine": {
-   "place": "La Brévine – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/103.0 km Classique, fermées · 0.0/103.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 103.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-17T21:29:46+00:00"
+ "fetchedAt": "2026-12-18T10:30:01+00:00"
 }
