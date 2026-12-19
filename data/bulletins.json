@@ -20,135 +20,7 @@
   "2161": {
    "name": "Bellefontaine",
    "open": false,
-   "snowMin": 20.0,
-   "snowMax": 70.0,
-   "lastGrooming": "2026-04-06",
-   "quality": "Dure",
-   "updated": "2026-04-07",
-   "tempMorning": 0.0,
-   "tempAfternoon": -6.0,
-   "kmOpen": 0.0,
-   "kmTotal": 137.3,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "Massif du Risoux",
-     "text": "La piste du Grand Remblai a été damée hier soir et les conditions de ski dans le Risoux sont toujours très bonnes ce lundi 6 avril 2026. Accès à 25 kms de piste de fond !",
-     "groomed": "2026-04-06"
-    },
-    {
-     "scope": "piste",
-     "name": "Piste du Grand Remblai",
-     "sector": "Massif du Risoux",
-     "text": "La piste du Grand Remblai a été damée hier soir et les conditions de ski dans le Risoux sont toujours très bonnes celundi 6 avril 2026, malgré les températures positives.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "GTJ ski : Bellefontaine - Risoux",
-     "sector": "Massif du Risoux",
-     "text": "La piste du Grand Remblai a été damée ce dimanche 29 mars et les conditions de ski dans le Risoux sont superbes et hivernales avec 20 cm de neige fraîche et des températures négatives !",
-     "open": false
-    },
-    {
-     "scope": "secteur",
-     "name": "Porte d'entrée des Lacs",
-     "text": "pistes faciles et visuellement magnifiques.",
-     "groomed": "2026-02-27"
-    },
-    {
-     "scope": "piste",
-     "name": "Piste de la Mini Tourbière",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "Bonnes conditions pour cette piste verte.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste de la petite Tourbière",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "piste facile avec des paysages superbes",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste des Pas de la Vie",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "Bonnes conditions. Piste facile avec peu de dénivelés.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste des Tourbières",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "Piste facile avecdes visuels d'exceptions !",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Liaison Bellefontaine - Morbier",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "le Sacré-cœur, la Chaux Mourant et la liaison Morbier ont été tracées ce matins samedi 21 février 26",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste de La Feuillat",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "Bonnes conditions,",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste de la Chaux Mourant",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "le Sacré-cœur, la Chaux Mourant et la liaison Morbier ont été tracées ce matins samedi 21 février 26",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste des Baganiers",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "piste qui permet de monter au Risoux",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "GTJ ski : Chapelle des Bois - Bellefontaine",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "La liaison avec Chapelle est ouverte mais seul, le côté sous le Risoux de la piste des lacs est tracé le 21 02 26 !",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste des Lacs",
-     "sector": "Porte d'entrée des Lacs",
-     "text": "Les conditions de ski sont très bonnes ce dimanche 1er février 2026.",
-     "open": false
-    },
-    {
-     "scope": "secteur",
-     "name": "Porte d'entrée Village",
-     "text": "On ne peut plus partir du village de Bellefontaine à ski  ! les Pas de la vie, la mini Tourbière et la Feuillat, ont été damées le 26 02 26 ainsi que le Risoux.",
-     "groomed": "2026-02-27"
-    },
-    {
-     "scope": "piste",
-     "name": "Victor Arbez",
-     "sector": "Porte d'entrée Village",
-     "text": "Depuis la porte des Lacs, les Pas de la vie, la mini Tourbière et la Feuillat, le Sacré-cœur, la Chaux Mourant et les liaisons Morbier et Chapelle ont été damées ce samedi 21 fév 26",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Piste du Peraillet",
-     "sector": "Porte d'entrée Village",
-     "text": "30 cm de neige fraiche et du soleil ; on a donc des paysages magnifiques",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "1766": {
    "name": "Belleydoux",
@@ -232,26 +104,7 @@
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "snowMin": 10.0,
-   "snowMax": 25.0,
-   "lastGrooming": "2026-03-04",
-   "quality": "Dure",
-   "updated": "2026-03-10",
-   "tempMorning": 6.0,
-   "tempAfternoon": 9.0,
-   "kmOpen": 0.0,
-   "kmTotal": 57.4,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "Espace Ludique",
-     "sector": "Pistes de ski de fond",
-     "text": "Espace ludique pour débutant",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "2195": {
    "name": "Foncine-le-Haut",
@@ -311,12 +164,34 @@
   "1802": {
    "name": "Giron 1000",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-03-10",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-15",
+   "tempMorning": 3.0,
+   "tempAfternoon": 3.0,
+   "kmOpen": 0.0,
+   "kmTotal": 110.5,
+   "xcOpen": 0,
+   "xcTotal": 9,
+   "comments": []
   },
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "error": true
+   "snowMin": 15.0,
+   "snowMax": 20.0,
+   "lastGrooming": "2026-02-01",
+   "quality": "Douce",
+   "updated": "2026-02-02",
+   "tempMorning": -1.0,
+   "tempAfternoon": 3.0,
+   "kmOpen": 0.0,
+   "kmTotal": 0.0,
+   "xcOpen": 0,
+   "xcTotal": 0,
+   "comments": []
   },
   "1990": {
    "name": "Haute Joux",
@@ -344,7 +219,53 @@
   "2066": {
    "name": "Hautes Combes du Jura",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 130.0,
+   "lastGrooming": "2026-04-05",
+   "quality": "Dure",
+   "updated": "2026-04-07",
+   "tempMorning": -2.0,
+   "tempAfternoon": 18.0,
+   "kmOpen": 0.0,
+   "kmTotal": 364.7,
+   "xcOpen": 0,
+   "xcTotal": 42,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Les Forêts Monts",
+     "sector": "Lajoux",
+     "text": "En partant depuis Lajoux, il faut monter à pied jusqu'à la sermengindre. La route reste fermée à la circulation par arrêté .",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "GTJ ski : Carrefour du Massacre - La Baumette (Lajoux)",
+     "sector": "Lajoux",
+     "text": "Il faudra déchausser entre la Baumette et la Sermengindre",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe à la Chèvre",
+     "sector": "Lajoux",
+     "text": "En partant depuis Lajoux, il faut monter à pied jusqu'à la sermengindre. La route reste fermée à la circulation par arrêté .",
+     "open": false
+    },
+    {
+     "scope": "secteur",
+     "name": "La Pesse / Les Bouchoux",
+     "text": "Damage antérieur",
+     "groomed": "2026-03-28"
+    },
+    {
+     "scope": "piste",
+     "name": "La Combe Froide",
+     "sector": "La Pesse / Les Bouchoux",
+     "text": "Aller-retour",
+     "open": false
+    }
+   ]
   },
   "1846": {
    "name": "La Chaux de Gilley - La Cernay Blanche",
@@ -444,43 +365,7 @@
   "1808": {
    "name": "Monts Jura",
    "open": false,
-   "snowMin": 40.0,
-   "snowMax": 85.0,
-   "lastGrooming": "2026-03-29",
-   "quality": "",
-   "updated": "2026-04-08",
-   "tempMorning": -4.0,
-   "tempAfternoon": -1.0,
-   "kmOpen": 0.0,
-   "kmTotal": 210.0,
-   "xcOpen": 0,
-   "xcTotal": 11,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "La Vattay",
-     "text": "Bonjour à tous,  Le domaine de la Vattay est fermé définitivement pour la saison 2025-2026.  Merci à tous pour cette superbe saison. On se retrouve pour l'hiver 2026-2027.  A bientôt.",
-     "groomed": "2026-03-29"
-    },
-    {
-     "scope": "secteur",
-     "name": "Monts Jura - Menthières",
-     "text": "L'un des 4 sites de la station Monts Jura",
-     "groomed": null
-    },
-    {
-     "scope": "secteur",
-     "name": "Monts Jura - Lélex - Crozet",
-     "text": "L'un des 4 sites de la station Monts Jura",
-     "groomed": null
-    },
-    {
-     "scope": "secteur",
-     "name": "Monts Jura - Mijoux - la Faucille",
-     "text": "L'un des 4 sites de la station Monts Jura",
-     "groomed": null
-    }
-   ]
+   "error": true
   },
   "1944": {
    "name": "Morbier",
@@ -501,118 +386,27 @@
   "4519": {
    "name": "Mouthe - Chez Liadet",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-02-23",
-   "quality": "Humide / Printemps",
-   "updated": "2026-04-08",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 147.8,
-   "xcOpen": 0,
-   "xcTotal": 11,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "Ravier",
-     "sector": "Chez Liadet",
-     "text": "Ski de rando",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-02-25",
-   "quality": "Humide / Printemps",
-   "updated": "2026-03-09",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 136.7,
-   "xcOpen": 0,
-   "xcTotal": 18,
-   "comments": []
+   "error": true
   },
   "1837": {
    "name": "Plateau d'Hauteville",
    "open": false,
-   "snowMin": 10.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-22",
-   "quality": "Humide",
-   "updated": "2026-07-08",
-   "tempMorning": 13.0,
-   "tempAfternoon": 13.0,
-   "kmOpen": 0.0,
-   "kmTotal": 86.2,
-   "xcOpen": 0,
-   "xcTotal": 9,
-   "comments": []
+   "error": true
   },
   "1878": {
    "name": "Plateau de Maîche / Combe Saint-Pierre",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-03-12",
-   "tempMorning": 6.0,
-   "tempAfternoon": 6.0,
-   "kmOpen": 0.0,
-   "kmTotal": 96.4,
-   "xcOpen": 0,
-   "xcTotal": 8,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "Combe Saint-Pierre",
-     "text": "Patinoire ouverte les après-midi, les mercredi, samedi et dimanche.",
-     "groomed": null
-    },
-    {
-     "scope": "piste",
-     "name": "LOCATION MATÉRIEL : COMBE SAINT-PIERRE",
-     "sector": "Combe Saint-Pierre",
-     "text": "ouverte de 9h30 à 17h",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "SKI NORDIQUE : LIAISON COMBE SAINT-PIERRE - LA MONTEE",
-     "sector": "Combe Saint-Pierre",
-     "text": "Tracée au rouleau, privilégier les skis cailloux",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "1897": {
    "name": "Plateau du Russey",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 0.0,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-02-20",
-   "tempMorning": 0.0,
-   "tempAfternoon": 5.0,
-   "kmOpen": 0.0,
-   "kmTotal": 49.1,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "La Bosse",
-     "text": "Quelques pistes ont été damées.",
-     "groomed": "2026-11-27"
-    }
-   ]
+   "error": true
   },
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
@@ -706,7 +500,18 @@
   "2778": {
    "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
    "open": false,
-   "error": true
+   "snowMin": 30.0,
+   "snowMax": 40.0,
+   "lastGrooming": "2026-11-22",
+   "quality": "Fraîche",
+   "updated": "2026-02-03",
+   "tempMorning": 0.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 44.6,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": []
   },
   "2698": {
    "name": "Station des Rousses",
@@ -919,18 +724,7 @@
   "1874": {
    "name": "Val de Vennes",
    "open": false,
-   "snowMin": null,
-   "snowMax": null,
-   "lastGrooming": null,
-   "quality": "",
-   "updated": "2026-01-24",
-   "tempMorning": 12.0,
-   "tempAfternoon": 12.0,
-   "kmOpen": 0.0,
-   "kmTotal": 29.7,
-   "xcOpen": 0,
-   "xcTotal": 4,
-   "comments": []
+   "error": true
   }
  },
  "suisse": {
@@ -1205,5 +999,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2026-12-19T19:17:42+00:00"
+ "fetchedAt": "2026-12-19T22:31:32+00:00"
 }
