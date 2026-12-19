@@ -4,7 +4,18 @@
   "1854": {
    "name": "Arc sous Cicon",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-01-12",
+   "quality": "",
+   "updated": "2026-02-22",
+   "tempMorning": 1.0,
+   "tempAfternoon": 6.0,
+   "kmOpen": 0.0,
+   "kmTotal": 88.6,
+   "xcOpen": 0,
+   "xcTotal": 8,
+   "comments": []
   },
   "2161": {
    "name": "Bellefontaine",
@@ -174,12 +185,49 @@
   "4774": {
    "name": "Chapelle des Bois",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 40.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "",
+   "updated": "2026-03-08",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 231.2,
+   "xcOpen": 0,
+   "xcTotal": 17,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Chalet Pin",
+     "sector": "Chapelle des Bois",
+     "text": "Prudence, on nous annonce un  manque de neige sur le retour de la piste du Chalet Pin. Renseignez vous aux chalets des redevances au départ des pistes.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Greffier",
+     "sector": "Chapelle des Bois",
+     "text": "Prudence, on nous annonce un  manque de neige sur la piste du Greffier. Renseignez vous aux chalets des redevances au départ des pistes.",
+     "open": false
+    }
+   ]
   },
   "4491": {
    "name": "Chaux Neuve - Le Pré Poncet",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "",
+   "updated": "2026-03-20",
+   "tempMorning": 1.0,
+   "tempAfternoon": 1.0,
+   "kmOpen": 0.0,
+   "kmTotal": 117.5,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": []
   },
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
@@ -224,44 +272,51 @@
   "1850": {
    "name": "Frasne",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-01-12",
+   "quality": "",
+   "updated": "2026-01-19",
+   "tempMorning": 2.0,
+   "tempAfternoon": 8.0,
+   "kmOpen": 0.0,
+   "kmTotal": 21.0,
+   "xcOpen": 0,
+   "xcTotal": 3,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Frasne",
+     "text": "Aux portes du village de Frasne, accessible directement depuis la gare TGV, un site familial dans l'esprit du Haut Doubs.",
+     "groomed": "2026-01-15"
+    }
+   ]
   },
   "1900": {
    "name": "Gilley-Les Combes",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": "2026-01-10",
+   "quality": "",
+   "updated": "2026-02-04",
+   "tempMorning": 1.0,
+   "tempAfternoon": 1.0,
+   "kmOpen": 0.0,
+   "kmTotal": 28.1,
+   "xcOpen": 0,
+   "xcTotal": 3,
+   "comments": []
   },
   "1802": {
    "name": "Giron 1000",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-03-10",
-   "quality": "Humide / Printemps",
-   "updated": "2026-03-15",
-   "tempMorning": 3.0,
-   "tempAfternoon": 3.0,
-   "kmOpen": 0.0,
-   "kmTotal": 110.5,
-   "xcOpen": 0,
-   "xcTotal": 9,
-   "comments": []
+   "error": true
   },
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "snowMin": 15.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-01",
-   "quality": "Douce",
-   "updated": "2026-02-02",
-   "tempMorning": -1.0,
-   "tempAfternoon": 3.0,
-   "kmOpen": 0.0,
-   "kmTotal": 0.0,
-   "xcOpen": 0,
-   "xcTotal": 0,
-   "comments": []
+   "error": true
   },
   "1990": {
    "name": "Haute Joux",
@@ -539,7 +594,25 @@
   "1897": {
    "name": "Plateau du Russey",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-02-20",
+   "tempMorning": 0.0,
+   "tempAfternoon": 5.0,
+   "kmOpen": 0.0,
+   "kmTotal": 49.1,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "La Bosse",
+     "text": "Quelques pistes ont été damées.",
+     "groomed": "2026-11-27"
+    }
+   ]
   },
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
@@ -633,18 +706,7 @@
   "2778": {
    "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
    "open": false,
-   "snowMin": 30.0,
-   "snowMax": 40.0,
-   "lastGrooming": "2026-11-22",
-   "quality": "Fraîche",
-   "updated": "2026-02-03",
-   "tempMorning": 0.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 44.6,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": []
+   "error": true
   },
   "2698": {
    "name": "Station des Rousses",
@@ -841,12 +903,34 @@
   "1858": {
    "name": "Val de Morteau",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 10.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-03-28",
+   "tempMorning": 3.0,
+   "tempAfternoon": 15.0,
+   "kmOpen": 0.0,
+   "kmTotal": 171.3,
+   "xcOpen": 0,
+   "xcTotal": 23,
+   "comments": []
   },
   "1874": {
    "name": "Val de Vennes",
    "open": false,
-   "error": true
+   "snowMin": null,
+   "snowMax": null,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-01-24",
+   "tempMorning": 12.0,
+   "tempAfternoon": 12.0,
+   "kmOpen": 0.0,
+   "kmTotal": 29.7,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": []
   }
  },
  "suisse": {
@@ -868,15 +952,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
@@ -894,6 +969,15 @@
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
+  },
+  "Crans - Montana": {
+   "place": "Crans-Montana – Valais",
+   "noSeason": false,
+   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 18.4,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
@@ -913,14 +997,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
-  "Crans - Montana": {
-   "place": "Crans-Montana – Valais",
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 18.4,
+   "kmTotal": 4.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -948,15 +1032,6 @@
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
-  },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
@@ -1011,6 +1086,15 @@
    "kmTotal": 66.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
+  },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
@@ -1121,5 +1205,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2026-12-19T15:28:13+00:00"
+ "fetchedAt": "2026-12-19T19:17:42+00:00"
 }
