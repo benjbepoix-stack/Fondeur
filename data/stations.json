@@ -9,8 +9,8 @@
    "lat": 46.9593,
    "lon": 6.4727,
    "alt": 950,
-   "nf": "20380",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "le-haut-saugeais-blanc",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-haut-saugeais-blanc",
    "webcams": [
     {
      "name": "Le Haut Saugeais Blanc",
@@ -26,8 +26,8 @@
    "lat": 47.0188,
    "lon": 6.4314,
    "alt": 1050,
-   "nf": "1846",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "la-chaux-de-gilley",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/la-chaux-de-gilley",
    "webcams": [
     {
      "name": "La Cernay Blanche - Chaux de Gilley",
@@ -43,8 +43,8 @@
    "lat": 47.052,
    "lon": 6.4899,
    "alt": 1000,
-   "nf": "1900",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "gilley-les-combes",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/gilley-les-combes"
   },
   {
    "id": "fr-1854",
@@ -54,8 +54,8 @@
    "lat": 47.0492,
    "lon": 6.3746,
    "alt": 950,
-   "nf": "1854",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "arc-sous-cicon",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/arc-sous-cicon",
    "webcams": [
     {
      "name": "Crêt Monniot",
@@ -77,8 +77,8 @@
    "lat": 47.0117,
    "lon": 6.6435,
    "alt": 1050,
-   "nf": "1858",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "val-de-morteau",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-de-morteau",
    "webcams": [
     {
      "name": "Meix Musy",
@@ -98,8 +98,8 @@
    "lat": 47.1065,
    "lon": 6.5602,
    "alt": 900,
-   "nf": "1874",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "val-de-vennes",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-de-vennes"
   },
   {
    "id": "fr-1897",
@@ -109,8 +109,8 @@
    "lat": 47.1422,
    "lon": 6.6626,
    "alt": 950,
-   "nf": "1897",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "plateau-du-russey",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-du-russey"
   },
   {
    "id": "fr-1878",
@@ -120,8 +120,8 @@
    "lat": 47.2146,
    "lon": 6.8653,
    "alt": 950,
-   "nf": "1878",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "combe-saint-pierre-plateau-de-maiche",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/combe-saint-pierre-plateau-de-maiche",
    "webcams": [
     {
      "name": "La Combe Saint-Pierre - Charquemont",
@@ -137,8 +137,8 @@
    "lat": 46.9202,
    "lon": 6.3949,
    "alt": 1050,
-   "nf": "1881",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "grand-pontarlier",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/grand-pontarlier",
    "webcams": [
     {
      "name": "Le Gounefay",
@@ -166,8 +166,7 @@
    "lat": 46.856,
    "lon": 6.16,
    "alt": 850,
-   "nf": "1850",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "bulletin": "https://explore.nordicfrance.fr/fr/carte"
   },
   {
    "id": "fr-4405",
@@ -177,8 +176,8 @@
    "lat": 46.8328,
    "lon": 6.4267,
    "alt": 1100,
-   "nf": "4405",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "les-fourgs",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-fourgs",
    "webcams": [
     {
      "name": "Les Fourgs",
@@ -194,8 +193,8 @@
    "lat": 46.7452,
    "lon": 6.3221,
    "alt": 1050,
-   "nf": "3857",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "metabief-mont-d-or",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/metabief-mont-d-or",
    "webcams": [
     {
      "name": "Sommet du Morond",
@@ -215,8 +214,8 @@
    "lat": 46.6802,
    "lon": 6.1874,
    "alt": 950,
-   "nf": "4519",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "mouthe",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe",
    "webcams": [
     {
      "name": "Mouthe - Chez Liadet",
@@ -232,8 +231,8 @@
    "lat": 46.6438,
    "lon": 6.1411,
    "alt": 1000,
-   "nf": "4491",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "chaux-neuve-pre-poncet",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet",
    "webcams": [
     {
      "name": "Pré Poncet",
@@ -249,8 +248,8 @@
    "lat": 46.603,
    "lon": 6.1127,
    "alt": 1090,
-   "nf": "4774",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "chapelle-des-bois",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois",
    "webcams": [
     {
      "name": "Chapelle des Bois",
@@ -266,8 +265,8 @@
    "lat": 46.5669,
    "lon": 6.0814,
    "alt": 1100,
-   "nf": "2161",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "bellefontaine",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine"
   },
   {
    "id": "fr-2195",
@@ -277,8 +276,8 @@
    "lat": 46.646,
    "lon": 6.0812,
    "alt": 950,
-   "nf": "2195",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "foncine-le-haut",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/foncine-le-haut",
    "webcams": [
     {
      "name": "Foncine-le-Haut Téléski",
@@ -294,8 +293,8 @@
    "lat": 46.74,
    "lon": 6.13,
    "alt": 900,
-   "nf": "1990",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "haute-joux",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haute-joux",
    "webcams": [
     {
      "name": "Haute Joux - La Bourre",
@@ -311,8 +310,8 @@
    "lat": 46.6031,
    "lon": 6.0038,
    "alt": 950,
-   "nf": "1902",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "lac-des-rouges-truites",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lac-des-rouges-truites"
   },
   {
    "id": "fr-1944",
@@ -322,8 +321,8 @@
    "lat": 46.5777,
    "lon": 6.0501,
    "alt": 1000,
-   "nf": "1944",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "morbier",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier",
    "webcams": [
     {
      "name": "Morbier - La Plaine des Marais",
@@ -339,8 +338,8 @@
    "lat": 46.5827,
    "lon": 5.9233,
    "alt": 950,
-   "nf": "2778",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "saint-pierre-tremontagne",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-pierre-tremontagne"
   },
   {
    "id": "fr-2698",
@@ -350,8 +349,8 @@
    "lat": 46.48,
    "lon": 6.06,
    "alt": 1150,
-   "nf": "2698",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "station-des-rousses",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses",
    "webcams": [
     {
      "name": "La Darbella",
@@ -383,8 +382,8 @@
    "lat": 46.512,
    "lon": 5.8381,
    "alt": 950,
-   "nf": "2779",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "nanchez",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nanchez",
    "webcams": [
     {
      "name": "Prénovel - Le Duchet",
@@ -400,8 +399,8 @@
    "lat": 46.4501,
    "lon": 5.9704,
    "alt": 1150,
-   "nf": "1974",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "longchaumois",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/longchaumois"
   },
   {
    "id": "fr-2066",
@@ -411,8 +410,8 @@
    "lat": 46.375,
    "lon": 5.9758,
    "alt": 1200,
-   "nf": "2066",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "domaine-nordique-des-hautes-combes",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
    "webcams": [
     {
      "name": "La Pesse",
@@ -452,8 +451,8 @@
    "lat": 46.4624,
    "lon": 5.7953,
    "alt": 900,
-   "nf": "2185",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "les-crozets-terre-d-emeraude",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-crozets-terre-d-emeraude"
   },
   {
    "id": "fr-1808",
@@ -463,8 +462,8 @@
    "lat": 46.3892,
    "lon": 6.0537,
    "alt": 1300,
-   "nf": "1808",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "monts-jura-domaine-nordique-de-la-vattay-la-valserine",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine",
    "webcams": [
     {
      "name": "La Vattay",
@@ -484,8 +483,8 @@
    "lat": 46.2339,
    "lon": 5.788,
    "alt": 1000,
-   "nf": "1802",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "giron-1000",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000",
    "webcams": [
     {
      "name": "Giron vers l'Est",
@@ -501,8 +500,8 @@
    "lat": 46.2547,
    "lon": 5.7671,
    "alt": 950,
-   "nf": "1766",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html"
+   "nfx": "belleydoux",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/belleydoux"
   },
   {
    "id": "fr-1753",
@@ -512,8 +511,8 @@
    "lat": 46.1134,
    "lon": 5.7278,
    "alt": 1100,
-   "nf": "1753",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "centre-montagnard-de-lachat",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/centre-montagnard-de-lachat",
    "webcams": [
     {
      "name": "Centre Montagnard de Lachat",
@@ -529,8 +528,8 @@
    "lat": 45.983,
    "lon": 5.6346,
    "alt": 1000,
-   "nf": "1837",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "plateau-d-hauteville",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville",
    "webcams": [
     {
      "name": "Terre Ronde",
@@ -550,8 +549,8 @@
    "lat": 45.9518,
    "lon": 5.7757,
    "alt": 1350,
-   "nf": "1775",
-   "bulletin": "https://www.espacenordiquejurassien.com/bulletin-neige.html",
+   "nfx": "domaine-nordique-de-sur-lyand-grand-colombier",
+   "bulletin": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-de-sur-lyand-grand-colombier",
    "webcams": [
     {
      "name": "Sur Lyand - Grand Colombier",

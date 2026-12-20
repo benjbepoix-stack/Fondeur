@@ -37,7 +37,7 @@ function answer(r, state) {
   const facts = [
     `${r.depth} cm${r.measured ? '' : ' (estim.)'}`,
     `${deg(r.wx.tMinNight)} cette nuit`,
-    b?.live && b.kmTotal ? `${Math.round(b.kmOpen || 0)}/${Math.round(b.kmTotal)} km ouverts` : `${r.station.alt} m`
+    b?.live && b.source === 'fr' && b.xcTotal && b.xcOpen !== null && b.xcOpen !== undefined ? `${b.xcOpen}/${b.xcTotal} pistes ouvertes` : b?.live && b.kmTotal ? `${Math.round(b.kmOpen || 0)}/${Math.round(b.kmTotal)} km ouverts` : `${r.station.alt} m`
   ];
   const go = travel(r);
   return `<section class="answer" aria-labelledby="answerName" style="view-transition-name: answer">

@@ -55,7 +55,7 @@ const norm = s => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLow
 const shortName = s => s.name.split(' · ')[0];
 const deg = t => (t === null || t === undefined ? '—' : `${t > 0 ? '+' : ''}${Math.round(t)}°`.replace('-', '−'));
 const travel = m => (m === null || m === undefined ? '' : m < 60 ? `${m} min` : `${Math.floor(m / 60)} h ${String(m % 60).padStart(2, '0')}`);
-const km = s => (s.kmTotal ? `${s.kmOpen}/${s.kmTotal} km` : `${s.alt} m`);
+const km = s => (s.xcTotal ? `${s.xcOpen}/${s.xcTotal} pistes` : s.kmTotal ? `${s.kmOpen}/${s.kmTotal} km` : `${s.alt} m`);
 const waxLabel = s => (s.waxAm ? (s.waxPm && s.waxPm.name !== s.waxAm.name ? `${s.waxAm.name} → ${s.waxPm.name.toLowerCase()}` : s.waxAm.name) : '—');
 const stationUrl = s => `${APP_URL}#station=${encodeURIComponent(s.id)}`;
 const raceDate = r => {

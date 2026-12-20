@@ -9,7 +9,7 @@ HTML/CSS/JavaScript purs (modules ES), sans serveur, hébergement GitHub Pages.
 ## Données
 | Source | Contenu | Comment |
 |---|---|---|
-| Nordic France / Espace Nordique Jurassien | ouverture, km et pistes ouvertes, hauteur de neige mesurée, dernier damage, qualité, **commentaires des pisteurs** | relevé par GitHub Actions toutes les 30 min en saison → `data/bulletins.json` |
+| Nordic France (carte explore.nordicfrance.fr) | **message des pisteurs**, pistes de fond ouvertes (état temps réel), hauteurs et qualité de neige, dernière chute | relevé par GitHub Actions toutes les 30 min en saison → `data/bulletins.json` (identifiant `nfx` de chaque site dans `data/stations.json`) |
 | Suisse Tourisme | état des sites de ski de fond de Suisse romande | idem |
 | Open-Meteo | température, regel nocturne, neige fraîche, pluie, vent, hauteur de neige estimée, prévisions 5 jours, à l'altitude de chaque site | appelé depuis l'app (gratuit, sans clé) |
 | OSRM / OpenStreetMap | temps de trajet en voiture, carte | appelé depuis l'app |
@@ -18,7 +18,7 @@ HTML/CSS/JavaScript purs (modules ES), sans serveur, hébergement GitHub Pages.
 Le relevé des bulletins (`tools/fetch_bulletins.py`, via GitHub Actions) enregistre l'heure de **chaque** vérification réussie, pas seulement celle des changements constatés — sinon la date affichée dans l'app pouvait dater de plusieurs jours hors saison (quand rien ne change d'un jour à l'autre) alors que les bulletins avaient bien été revérifiés entre-temps.
 
 ## Note « skating » (/100)
-Neige (35) · pistes ouvertes (20) · regel de la nuit (15) · température du jour (10) · damage récent (10) · pluie et vent (10), malus en cas de grosse chute non damée. Le trajet n'entre pas dans la note (filtre « trajet max » disponible). Détail dans `js/core/score.js`.
+Neige (35) · pistes ouvertes (20, le nombre de pistes de fond ouvertes compte autant que leur proportion) · regel de la nuit (15) · température du jour (10) · damage récent (10, une piste déclarée ouverte le jour même compte comme tracée) · pluie et vent (10) · avis des pisteurs (±5, d’après leur message), malus en cas de grosse chute non damée. Le trajet n'entre pas dans la note (filtre « trajet max » disponible). Détail dans `js/core/score.js`.
 
 ## Classement
 Trois tris sont disponibles (menu « Trier ») :
