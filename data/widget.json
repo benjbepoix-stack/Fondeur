@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-20T10:02:47.080Z",
+ "generatedAt": "2026-12-20T15:39:13.622Z",
  "origin": "Ville-du-Pont",
  "summary": "Glisse moyenne aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-20T10:02:45+00:00",
+ "bulletinsAt": "2026-12-20T15:39:11+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -10,12 +10,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 38,
+   "score": 41,
    "level": "mid",
    "verdict": "Conditions moyennes",
-   "depth": 22,
+   "depth": 23,
    "measured": false,
-   "fresh72": 22,
+   "fresh72": 24,
    "tMin": -2,
    "tMax": 1,
    "kmOpen": null,
@@ -36,12 +36,12 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 20,
+   "score": 18,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 12,
+   "depth": 11,
    "measured": false,
-   "fresh72": 20,
+   "fresh72": 21,
    "tMin": -1,
    "tMax": 1,
    "kmOpen": null,
@@ -67,7 +67,7 @@
    "verdict": "Conditions médiocres",
    "depth": 12,
    "measured": false,
-   "fresh72": 16,
+   "fresh72": 17,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
@@ -114,10 +114,10 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1150,
-   "score": 15,
+   "score": 14,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 6,
+   "depth": 5,
    "measured": false,
    "fresh72": 10,
    "tMin": 1,
@@ -140,12 +140,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 14,
+   "score": 13,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
-   "fresh72": 12,
+   "fresh72": 13,
    "tMin": 0,
    "tMax": 3,
    "kmOpen": null,
@@ -154,58 +154,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-mont-soleil-mont-crosin",
-   "name": "Mont-Soleil · Mont-Crosin",
-   "country": "CH",
-   "region": "Berne",
-   "alt": 1250,
-   "score": 13,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 5,
-   "measured": false,
-   "fresh72": 7,
-   "tMin": 0,
-   "tMax": 2,
-   "kmOpen": 0,
-   "kmTotal": 32,
-   "minutes": 73,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-4774",
-   "name": "Chapelle-des-Bois",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1090,
-   "score": 13,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 6,
-   "measured": false,
-   "fresh72": 11,
-   "tMin": 1,
-   "tMax": 3,
-   "kmOpen": null,
-   "kmTotal": null,
-   "minutes": 80,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -223,7 +171,7 @@
    "verdict": "Conditions médiocres",
    "depth": 5,
    "measured": false,
-   "fresh72": 6,
+   "fresh72": 7,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -249,7 +197,7 @@
    "verdict": "Conditions médiocres",
    "depth": 5,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 2,
    "tMax": 3,
    "kmOpen": null,
@@ -270,12 +218,12 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1200,
-   "score": 12,
+   "score": 11,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 8,
+   "depth": 7,
    "measured": false,
-   "fresh72": 17,
+   "fresh72": 19,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
@@ -329,7 +277,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 4,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 21,
@@ -507,7 +455,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 4,
+   "depth": 1,
    "measured": false,
    "fresh72": 8,
    "tMin": 1,
@@ -515,32 +463,6 @@
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 42,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1850",
-   "name": "Frasne",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 850,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Pas assez de neige",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "minutes": 44,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -689,7 +611,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 3,
+   "depth": 0,
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
@@ -700,6 +622,32 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-mont-soleil-mont-crosin",
+   "name": "Mont-Soleil · Mont-Crosin",
+   "country": "CH",
+   "region": "Berne",
+   "alt": 1250,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 3,
+   "measured": false,
+   "fresh72": 7,
+   "tMin": 0,
+   "tMax": 2,
+   "kmOpen": 0,
+   "kmTotal": 32,
+   "minutes": 73,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -767,7 +715,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 3,
+   "depth": 0,
    "measured": false,
    "fresh72": 8,
    "tMin": 1,
@@ -875,7 +823,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 4,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 117,
@@ -975,9 +923,9 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 4,
+   "depth": 3,
    "measured": false,
-   "fresh72": 13,
+   "fresh72": 15,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -1005,7 +953,7 @@
    "measured": false,
    "fresh72": 3,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 183,
@@ -1038,6 +986,32 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1850",
+   "name": "Frasne",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 850,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 1,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "minutes": 44,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1097,6 +1071,32 @@
    }
   },
   {
+   "id": "ch-les-breuleux",
+   "name": "Les Breuleux",
+   "country": "CH",
+   "region": "Jura (CH)",
+   "alt": 1050,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 1,
+   "tMin": 1,
+   "tMax": 4,
+   "kmOpen": 0,
+   "kmTotal": 44,
+   "minutes": 75,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-franches-montagnes-saignelégier",
    "name": "Franches-Montagnes · Saignelégier",
    "country": "CH",
@@ -1109,7 +1109,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "minutes": 81,
@@ -1149,32 +1149,6 @@
    }
   },
   {
-   "id": "ch-les-breuleux",
-   "name": "Les Breuleux",
-   "country": "CH",
-   "region": "Jura (CH)",
-   "alt": 1050,
-   "score": 8,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 1,
-   "tMin": 1,
-   "tMax": 5,
-   "kmOpen": 0,
-   "kmTotal": 44,
-   "minutes": 75,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1753",
    "name": "Centre montagnard de Lachat",
    "country": "FR",
@@ -1185,7 +1159,7 @@
    "verdict": "Conditions médiocres",
    "depth": 5,
    "measured": false,
-   "fresh72": 14,
+   "fresh72": 16,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -1211,7 +1185,7 @@
    "verdict": "Conditions médiocres",
    "depth": 5,
    "measured": false,
-   "fresh72": 12,
+   "fresh72": 13,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -1220,6 +1194,32 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-4774",
+   "name": "Chapelle-des-Bois",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1090,
+   "score": 6,
+   "level": "bad",
+   "verdict": "Conditions médiocres",
+   "depth": 5,
+   "measured": false,
+   "fresh72": 12,
+   "tMin": 1,
+   "tMax": 3,
+   "kmOpen": null,
+   "kmTotal": null,
+   "minutes": 80,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
