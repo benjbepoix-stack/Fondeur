@@ -91,6 +91,8 @@ async function main() {
       tMax: round(r.wx.tMaxToday),
       kmOpen: r.bulletin?.live && r.bulletin.kmTotal ? round(r.bulletin.kmOpen || 0) : null,
       kmTotal: r.bulletin?.live && r.bulletin.kmTotal ? round(r.bulletin.kmTotal) : null,
+      xcOpen: r.bulletin?.live && r.bulletin.xcTotal && r.bulletin.xcOpen != null ? r.bulletin.xcOpen : null,
+      xcTotal: r.bulletin?.live && r.bulletin.xcTotal && r.bulletin.xcOpen != null ? r.bulletin.xcTotal : null,
       minutes: r.minutes,
       waxAm: wax(r.wx.tMinNight),
       waxPm: wax(r.wx.tMaxToday)

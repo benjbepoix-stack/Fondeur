@@ -52,23 +52,28 @@ function bulletinBlock(r) {
       <p class="bulletin__summary">${esc(b.summary || '—')}</p>
       <a class="btn btn--soft btn--sm" href="${esc(b.url || s.bulletin)}" target="_blank" rel="noopener">Bulletin détaillé</a></section>`;
   }
+  const snow = b.snowMax !== null && b.snowMax !== undefined ? (b.snowMin !== b.snowMax ? `${Math.round(b.snowMin || 0)} à ${Math.round(b.snowMax)} cm` : `${Math.round(b.snowMax)} cm`) : null;
   const facts = [
-    ['Ouverture', b.open ? 'Ouvert' : 'Fermé'],
-    ['Km ouverts', b.kmTotal ? `${Math.round(b.kmOpen || 0)} / ${Math.round(b.kmTotal)} km` : '—'],
-    ['Pistes de fond', b.xcTotal ? `${b.xcOpen} / ${b.xcTotal}` : '—'],
-    ['Hauteur de neige', b.snowMax !== null && b.snowMax !== undefined ? `${Math.round(b.snowMin || 0)} à ${Math.round(b.snowMax)} cm` : '—'],
-    ['Qualité de neige', b.quality || 'Non renseignée'],
-    ['Dernier damage', shortDate(b.lastGrooming)],
-    ['Mise à jour', shortDate(b.updated)]
-  ];
+    ['Ouverture', b.status || (b.open ? 'Ouvert' : 'Fermé')],
+    ['Pistes de fond', b.xcTotal && b.xcOpen !== null && b.xcOpen !== undefined ? `${b.xcOpen} / ${b.xcTotal}` : null],
+    ['Km ouverts', b.kmTotal ? `${Math.round(b.kmOpen || 0)} / ${Math.round(b.kmTotal)} km` : null],
+    ['Hauteur de neige', snow],
+    ['Qualité de neige', b.quality || null],
+    ['Dernière chute', b.lastSnowfall ? `${shortDate(b.lastSnowfall)}${b.lastSnowfallCm ? ` · ${Math.round(b.lastSnowfallCm)} cm` : ''}` : null],
+    ['Dernier damage', b.lastGrooming ? shortDate(b.lastGrooming) : null]
+  ].filter(([, v]) => v);
+  const trails = (b.openTrails || []).length ? `<h4 class="bulletin__sub">Pistes ouvertes</h4><p class="bulletin__summary">${esc(b.openTrails.join(' · '))}</p>` : '';
+  const message = b.message ? `<h4 class="bulletin__sub">Message des pisteurs</h4><p class="bulletin__message">${esc(b.message)}</p>` : '';
   const comments = (b.comments || []).map(
     c => `<li class="comment"><span class="comment__where">${esc(c.scope === 'secteur' ? `Secteur ${c.name}` : c.name)}${c.groomed ? ` · damé le ${shortDate(c.groomed)}` : ''}</span><p>${esc(c.text)}</p></li>`
   );
   return `<section class="section card bulletin">
     <header class="bulletin__head"><h3 class="card__title">Bulletin des pisteurs</h3>${b.live ? `<span class="level ${b.open ? 'is-good' : 'is-bad'}">${b.open ? 'Ouvert' : 'Fermé'}</span>` : `<span class="level is-none">Pas mis à jour depuis ${b.age ?? '?'} j</span>`}</header>
+    ${message}
     <dl class="facts">${facts.map(([k, v]) => `<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
-    ${comments.length ? `<h4 class="bulletin__sub">Commentaires des pisteurs</h4><ul class="comments">${comments.join('')}</ul>` : '<p class="card__sub">Aucun commentaire des pisteurs.</p>'}
-    <a class="btn btn--soft btn--sm" href="${esc(s.bulletin)}" target="_blank" rel="noopener">Bulletin officiel ENJ</a>
+    ${trails}
+    ${comments.length ? `<h4 class="bulletin__sub">Commentaires des pisteurs</h4><ul class="comments">${comments.join('')}</ul>` : ''}
+    <a class="btn btn--soft btn--sm" href="${esc(b.url || s.bulletin)}" target="_blank" rel="noopener">Bulletin Nordic France</a>
   </section>`;
 }
 
@@ -76,7 +81,7 @@ function bulletinBlock(r) {
 function whyBlock(r) {
   const parts = r.factors.filter(f => f.pts > 0);
   const rest = Math.max(0, 100 - parts.reduce((t, f) => t + f.pts, 0));
-  const short = { snow: 'Neige', open: 'Pistes', night: 'Regel', day: 'Température', groom: 'Damage', weather: 'Pluie, vent', fresh: 'Neige fraîche' };
+  const short = { opinion: 'Pisteurs', snow: 'Neige', open: 'Pistes', night: 'Regel', day: 'Température', groom: 'Damage', weather: 'Pluie, vent', fresh: 'Neige fraîche' };
   const legend = r.factors.map(f => `${short[f.key] || f.label} ${f.pts}${f.max ? `/${f.max}` : ''}`).join(' · ');
   const rows = r.factors
     .map(f => `<div class="why__row"><span><strong>${esc(f.label)}</strong><small>${esc(f.note)}</small></span><em class="${f.pts < 0 ? 'is-minus' : ''}">${f.pts > 0 ? '+' : ''}${f.pts}${f.max ? `<small>/${f.max}</small>` : ''}</em></div>`)

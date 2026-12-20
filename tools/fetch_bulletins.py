@@ -2,10 +2,10 @@
 """
 Relevé des bulletins nordiques -> data/bulletins.json
 
-- France (Espace Nordique Jurassien) : widget public Nordic France
-  (/widget/marqueblanche/association/...), un bulletin détaillé par site :
-  ouverture, km et pistes ouvertes, hauteur de neige, dernier damage,
-  qualité, mise à jour, commentaires des pisteurs (secteurs et pistes).
+- France : carte Nordic France (explore.nordicfrance.fr), une page par
+  domaine nordique (identifiant « nfx » de data/stations.json) : message
+  des pisteurs, hauteurs et qualité de neige, dernière chute, pistes de
+  ski nordique et leur état ouvert/fermé en temps réel.
 - Suisse (Jura) : bulletin d'enneigement de Suisse Tourisme (ski de fond
   Suisse romande) : état et informations disponibles par site.
 
@@ -21,8 +21,6 @@ import sys
 import time
 import urllib.request
 
-NF = "https://www.nordicfrance.fr"
-ASSOC = "espace-nordique-jurassien"
 CH_URL = "https://snow.myswitzerland.com/bulletin_enneigement/ski_fond/ski-de-fond-de-suisse-romande/?sort=openlifts&noidx=1"
 UA = "Mozilla/5.0 (compatible; Fondeur/1.0; +https://github.com/benjbepoix-stack/Fondeur)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -30,7 +28,7 @@ OUT = os.path.join(ROOT, "data", "bulletins.json")
 
 
 def fetch(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": "https://www.espacenordiquejurassien.com/bulletin-neige.html"})
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=40) as r:
         return r.read().decode("utf-8", errors="replace")
 
@@ -49,110 +47,142 @@ def num(s):
         return None
 
 
-def iso_from_ddmm(ddmm, today):
-    """'08/03' -> '2026-03-08' (année déduite : jamais dans le futur de plus d'un mois)."""
-    m = re.match(r"^\s*(\d{1,2})/(\d{1,2})(?:/(\d{2,4}))?", ddmm or "")
-    if not m:
-        return None
-    d, mo = int(m.group(1)), int(m.group(2))
-    y = int(m.group(3)) if m.group(3) else today.year
-    if y < 100:
-        y += 2000
-    try:
-        date = dt.date(y, mo, d)
-    except ValueError:
-        return None
-    if not m.group(3) and date > today + dt.timedelta(days=31):
-        date = date.replace(year=y - 1)
-    return date.isoformat()
-
-
 # ---------------------------------------------------------------- France
-def parse_association(page):
-    """Liste des sites : identifiant Nordic France, nom, ouverture."""
-    sites = []
-    for block in page.split('class="Weather-itemContainer')[1:]:
-        m = re.search(r"generateBulletinStationId\((\d+)", block)
-        name = re.search(r'Weather-name">([^<]+)', block)
-        if m and name:
-            sites.append({"id": m.group(1), "name": html.unescape(name.group(1)).strip(), "open": "ouvertureFlag--closed" not in block})
-    return sites
+# Carte Nordic France (explore.nordicfrance.fr) : une page par domaine nordique, rendue côté
+# serveur (message des pisteurs, relevés de neige, liste des pistes par secteur). L'état
+# ouvert/fermé de chaque piste vient du service temps réel de la carte (realtime.resalocal.com),
+# interrogé avec les identifiants présents dans la page. L'ancien widget www.nordicfrance.fr
+# ne renvoie plus que les données de la saison 2025-2026 : il n'est plus utilisé.
+NFX = "https://explore.nordicfrance.fr"
+REALTIME = "https://realtime.resalocal.com/api/v1/statuses?lang=fr"
+UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}")
 
 
-NOT_XC = re.compile(r"raquette|alpin|luge|snowtubing|chiens|piéton", re.I)
-XC = re.compile(r"\bski|fond|skating|classique", re.I)
+def statuses(uuids):
+    """État temps réel {uuid: (nom, code, libellé)} ; 200-299 = ouvert, 300 = ouvre plus tard, 1xx = fermé."""
+    body = json.dumps({"uuids": sorted(set(uuids))}).encode()
+    req = urllib.request.Request(REALTIME, data=body, headers={"User-Agent": UA, "Content-Type": "application/json", "Origin": NFX})
+    with urllib.request.urlopen(req, timeout=40) as r:
+        return json.loads(r.read().decode("utf-8"))
 
 
-def skip_sector(name, comment):
-    """Secteurs sans intérêt pour le ski de fond (raquettes, alpin, luge…)."""
-    return bool(NOT_XC.search(name or "")) or (bool(NOT_XC.search(comment)) and not XC.search(comment))
+def iso_from_fr(s):
+    m = re.search(r"(\d{1,2})/(\d{1,2})/(\d{4})", s or "")
+    return dt.date(int(m.group(3)), int(m.group(2)), int(m.group(1))).isoformat() if m else None
 
 
-def parse_station(page, today):
-    """Bulletin détaillé d'un site."""
-    def field(label):
-        m = re.search(r'StationWidget-snowTitle">\s*' + label + r'\s*</span>\s*:\s*([^<]*)', page)
-        return m.group(1).strip() if m else ""
+NOT_XC = re.compile(r"raquette|piéton|pieton|chiens|luge|fat ?bike", re.I)
 
-    snow = re.match(r"(\d+(?:[.,]\d+)?)\s*cm\s*/\s*(\d+(?:[.,]\d+)?)\s*cm", field("Hauteur de neige"))
-    temps = re.findall(r'Weather-temp">\s*(-?\d+(?:[.,]\d+)?)\s*°C', page)
-    km = re.search(r"#sign\"\s*/>\s*</svg>\s*([\d.,]+)\s*/\s*([\d.,]+)\s*km", page)
-    quality = field("Qualité de neige")
-    out = {
-        "snowMin": num(snow.group(1)) if snow else None,
-        "snowMax": num(snow.group(2)) if snow else None,
-        "lastGrooming": iso_from_ddmm(field("Dernier damage"), today),
-        "quality": "" if quality.lower().startswith("non renseign") else quality,
-        "updated": iso_from_ddmm(field("Mise à jour"), today),
-        "tempMorning": num(temps[0]) if temps else None,
-        "tempAfternoon": num(temps[1]) if len(temps) > 1 else None,
-        "kmOpen": num(km.group(1)) if km else None,
-        "kmTotal": num(km.group(2)) if km else None,
+
+def is_open(code):
+    return 200 <= int(code) < 300
+
+
+def parse_domain(page, rt):
+    """Page d'un domaine nordique + états temps réel -> bulletin normalisé."""
+    body = page.split("<body", 1)[-1]
+    body = re.sub(r"<svg.*?</svg>|<script.*?</script>", " ", body, flags=re.S)
+    title = re.search(r"<h1[^>]*>(.*?)</h1>", body, re.S)
+    name = text(title.group(1)) if title else ""
+
+    msg = re.search(r'product-rt-message__content[^>]*>(.*?)</p>', body, re.S)
+    message = html.unescape(re.sub(r"<[^>]+>", "", msg.group(1))).strip() if msg else ""
+    message = re.sub(r"\n{3,}", "\n\n", re.sub(r"[ \t]+", " ", message))
+
+    reports = []
+    for card in body.split('class="stat-card snow-report-card"')[1:]:
+        card = card.split("</article>")[0]
+        label = re.search(r'stat-card__title">(.*?)</h3>', card, re.S)
+        alt = re.search(r'stat-card__aside">\s*(\d+)\s*m', card)
+        height = re.search(r'stat-value__value">\s*([\d.,]+)\s*</span>\s*<span class="stat-value__unit">\s*cm', card)
+        quality = re.search(r'Qualité de la neige.*?snow-report-card__text[^>]*>(.*?)</span>', card, re.S)
+        reports.append({
+            "name": text(label.group(1)) if label else "",
+            "alt": int(alt.group(1)) if alt else None,
+            "snow": num(height.group(1)) if height else None,
+            "quality": text(quality.group(1)).strip("- ") if quality else "",
+        })
+    heights = [r["snow"] for r in reports if r["snow"] is not None]
+    fall = re.search(r"Dernière chute :([^<]*)", body)
+    fall_txt = text(fall.group(1)) if fall else ""
+    fall_cm = re.search(r"-\s*(\d+)\s*cm", fall_txt)
+    # Date des relevés de neige (dans les données de la page, pas dans le HTML visible).
+    stamps = sorted(re.findall(r'updated_at:"(\d{4}-\d{2}-\d{2})T', page))
+
+    # Pistes de ski nordique, par secteur, dans l'ordre de la page.
+    by_name = {}
+    for st in rt:
+        by_name.setdefault(st.get("name", "").strip().lower(), []).append(st)
+    trails, sector = [], None
+    for tok in re.split(r'(?=<details[^>]*class="product-node")|(?=<a href="/fr/)', body):
+        node = re.match(r'<details[^>]*class="product-node".*?product-node__title">(.*?)</strong>', tok, re.S)
+        if node:
+            sector = text(node.group(1))
+            continue
+        link = re.match(r'<a href="/fr/pistes-de-ski-nordique/[^"]*" class="btn product-child">.*?product-child__name">(.*?)</strong>', tok, re.S)
+        if not link:
+            continue
+        tname = text(link.group(1))
+        if NOT_XC.search(tname):  # raquettes, itinéraires piétons… rangés avec les pistes nordiques
+            continue
+        match = by_name.get(tname.lower())
+        st = match.pop(0) if match else None
+        trails.append({"name": tname, "sector": sector, "open": bool(st and is_open(st["status"])), "known": st is not None})
+
+    resort = by_name.get(name.lower(), [None])[0] if name else None
+    badge = re.search(r'class="product-realtime"[^>]*>.*?product-realtime__label[^>]*>(.*?)</span>', body, re.S)
+    xc_open = sum(t["open"] for t in trails)
+    known = any(t["known"] for t in trails)
+    today = dt.date.today().isoformat()
+    return {
+        "name": name,
+        "open": xc_open > 0,
+        "status": resort["status_label"].get("fr", "") if resort else (text(badge.group(1)) if badge else ""),
+        "message": message[:1500],
+        "snowMin": min(heights) if heights else None,
+        "snowMax": max(heights) if heights else None,
+        "snowReports": reports,
+        "quality": next((r["quality"] for r in reports if r["quality"]), ""),
+        "lastSnowfall": iso_from_fr(fall_txt),
+        "lastSnowfallCm": num(fall_cm.group(1)) if fall_cm else None,
+        "snowUpdated": stamps[-1] if stamps else None,
+        # « updated » = jour du relevé si la carte publie un état temps réel des pistes : c'est
+        # l'information du jour (l'ancien widget renvoyait la date de la dernière saisie).
+        "updated": today if known else (stamps[-1] if stamps else None),
+        "lastGrooming": None,
+        "kmOpen": None,
+        "kmTotal": None,
+        "xcOpen": xc_open if known else None,
+        "xcTotal": len(trails),
+        "openTrails": [t["name"] for t in trails if t["open"]][:40],
+        "url": None,
     }
-
-    # Pistes de ski de fond : ouvertes / total ; commentaires des secteurs et des pistes
-    comments, xc_open, xc_total = [], 0, 0
-    sector = None
-    tokens = re.split(r'(?=<div class="NordicDetail-secteurHeader)|(?=<div class="NordicDetail-piste")', page)
-    for tok in tokens:
-        if tok.startswith('<div class="NordicDetail-secteurHeader'):
-            name = re.search(r'NordicDetail-secteurName">(.*?)</', tok, re.S)
-            sector = text(name.group(1)).replace("Secteur :", "").replace("Secteur", "").strip(" :") if name else None
-            dmg = re.search(r'NordicDetail-damagelabel">\s*([^<]+)', tok)
-            c = re.search(r'data-comment="([^"]*)"', tok.split("NordicDetail-pisteList")[0])
-            if c and html.unescape(c.group(1)).strip() and not skip_sector(sector, html.unescape(c.group(1))):
-                comments.append({"scope": "secteur", "name": sector, "text": html.unescape(c.group(1)).strip(), "groomed": iso_from_ddmm(dmg.group(1), today) if dmg else None})
-        elif tok.startswith('<div class="NordicDetail-piste"'):
-            name = re.search(r'NordicDetail-pisteName">(.*?)</', tok, re.S)
-            is_xc = "#ski-de-fond" in tok
-            opened = "pisteOuverture--opened" in tok
-            if is_xc:
-                xc_total += 1
-                xc_open += opened
-            c = re.search(r'data-comment="([^"]*)"', tok)
-            if c and html.unescape(c.group(1)).strip() and is_xc:
-                comments.append({"scope": "piste", "name": text(name.group(1)) if name else "", "sector": sector, "text": html.unescape(c.group(1)).strip(), "open": opened})
-    out.update({"xcOpen": xc_open, "xcTotal": xc_total, "comments": comments[:25]})
-    return out
 
 
 def france(today, offline=None):
-    page = open(os.path.join(offline, "assoc.html"), encoding="utf-8").read() if offline else fetch(f"{NF}/widget/marqueblanche/association/{ASSOC}")
+    stations = json.load(open(os.path.join(ROOT, "data", "stations.json"), encoding="utf-8"))["stations"]
+    slugs = sorted({s["nfx"] for s in stations if s.get("nfx")})
     result = {}
-    for site in parse_association(page):
+    for slug in slugs:
+        url = f"{NFX}/fr/domaines-nordiques/{slug}"
         try:
             if offline:
-                path = os.path.join(offline, f"st-{site['id']}.html")
+                path = os.path.join(offline, f"{slug}.html")
                 if not os.path.exists(path):
                     continue
-                detail = open(path, encoding="utf-8").read()
+                page = open(path, encoding="utf-8").read()
+                rt_path = os.path.join(offline, f"{slug}.status.json")
+                rt = json.load(open(rt_path, encoding="utf-8")) if os.path.exists(rt_path) else []
             else:
-                detail = fetch(f"{NF}/widget/marqueblanche/association/station/{site['id']}/{ASSOC}")
+                page = fetch(url)
+                rt = statuses(UUID.findall(page))
                 time.sleep(0.6)  # courtoisie envers le serveur
-            result[site["id"]] = {"name": site["name"], "open": site["open"], **parse_station(detail, today)}
+            result[slug] = {**parse_domain(page, rt), "url": url}
         except Exception as exc:  # un site en erreur n'empêche pas les autres
-            print(f"[FR] {site['name']} : {exc}", file=sys.stderr)
-            result[site["id"]] = {"name": site["name"], "open": site["open"], "error": True}
+            print(f"[FR] {slug} : {exc}", file=sys.stderr)
+            result[slug] = {"name": slug, "open": False, "error": True, "url": url}
+    if result and all(v.get("error") for v in result.values()):
+        raise RuntimeError("aucun domaine lisible")
     return result
 
 
@@ -186,7 +216,7 @@ def switzerland(offline=None):
 def main():
     offline = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--offline" else None
     today = dt.date.today()
-    data = {"source": "Nordic France · Espace Nordique Jurassien · Suisse Tourisme", "france": {}, "suisse": {}}
+    data = {"source": "Nordic France · Suisse Tourisme", "france": {}, "suisse": {}}
     try:
         data["france"] = france(today, offline)
     except Exception as exc:
