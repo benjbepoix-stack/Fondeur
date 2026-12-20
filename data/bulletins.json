@@ -20,7 +20,135 @@
   "2161": {
    "name": "Bellefontaine",
    "open": false,
-   "error": true
+   "snowMin": 20.0,
+   "snowMax": 70.0,
+   "lastGrooming": "2026-04-06",
+   "quality": "Dure",
+   "updated": "2026-04-07",
+   "tempMorning": 0.0,
+   "tempAfternoon": -6.0,
+   "kmOpen": 0.0,
+   "kmTotal": 137.3,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "Massif du Risoux",
+     "text": "La piste du Grand Remblai a été damée hier soir et les conditions de ski dans le Risoux sont toujours très bonnes ce lundi 6 avril 2026. Accès à 25 kms de piste de fond !",
+     "groomed": "2026-04-06"
+    },
+    {
+     "scope": "piste",
+     "name": "Piste du Grand Remblai",
+     "sector": "Massif du Risoux",
+     "text": "La piste du Grand Remblai a été damée hier soir et les conditions de ski dans le Risoux sont toujours très bonnes celundi 6 avril 2026, malgré les températures positives.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "GTJ ski : Bellefontaine - Risoux",
+     "sector": "Massif du Risoux",
+     "text": "La piste du Grand Remblai a été damée ce dimanche 29 mars et les conditions de ski dans le Risoux sont superbes et hivernales avec 20 cm de neige fraîche et des températures négatives !",
+     "open": false
+    },
+    {
+     "scope": "secteur",
+     "name": "Porte d'entrée des Lacs",
+     "text": "pistes faciles et visuellement magnifiques.",
+     "groomed": "2026-02-27"
+    },
+    {
+     "scope": "piste",
+     "name": "Piste de la Mini Tourbière",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "Bonnes conditions pour cette piste verte.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste de la petite Tourbière",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "piste facile avec des paysages superbes",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste des Pas de la Vie",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "Bonnes conditions. Piste facile avec peu de dénivelés.",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste des Tourbières",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "Piste facile avecdes visuels d'exceptions !",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Liaison Bellefontaine - Morbier",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "le Sacré-cœur, la Chaux Mourant et la liaison Morbier ont été tracées ce matins samedi 21 février 26",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste de La Feuillat",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "Bonnes conditions,",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste de la Chaux Mourant",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "le Sacré-cœur, la Chaux Mourant et la liaison Morbier ont été tracées ce matins samedi 21 février 26",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste des Baganiers",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "piste qui permet de monter au Risoux",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "GTJ ski : Chapelle des Bois - Bellefontaine",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "La liaison avec Chapelle est ouverte mais seul, le côté sous le Risoux de la piste des lacs est tracé le 21 02 26 !",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste des Lacs",
+     "sector": "Porte d'entrée des Lacs",
+     "text": "Les conditions de ski sont très bonnes ce dimanche 1er février 2026.",
+     "open": false
+    },
+    {
+     "scope": "secteur",
+     "name": "Porte d'entrée Village",
+     "text": "On ne peut plus partir du village de Bellefontaine à ski  ! les Pas de la vie, la mini Tourbière et la Feuillat, ont été damées le 26 02 26 ainsi que le Risoux.",
+     "groomed": "2026-02-27"
+    },
+    {
+     "scope": "piste",
+     "name": "Victor Arbez",
+     "sector": "Porte d'entrée Village",
+     "text": "Depuis la porte des Lacs, les Pas de la vie, la mini Tourbière et la Feuillat, le Sacré-cœur, la Chaux Mourant et les liaisons Morbier et Chapelle ont été damées ce samedi 21 fév 26",
+     "open": false
+    },
+    {
+     "scope": "piste",
+     "name": "Piste du Peraillet",
+     "sector": "Porte d'entrée Village",
+     "text": "30 cm de neige fraiche et du soleil ; on a donc des paysages magnifiques",
+     "open": false
+    }
+   ]
   },
   "1766": {
    "name": "Belleydoux",
@@ -104,7 +232,26 @@
   "1775": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "error": true
+   "snowMin": 10.0,
+   "snowMax": 25.0,
+   "lastGrooming": "2026-03-04",
+   "quality": "Dure",
+   "updated": "2026-03-10",
+   "tempMorning": 6.0,
+   "tempAfternoon": 9.0,
+   "kmOpen": 0.0,
+   "kmTotal": 57.4,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Espace Ludique",
+     "sector": "Pistes de ski de fond",
+     "text": "Espace ludique pour débutant",
+     "open": false
+    }
+   ]
   },
   "2195": {
    "name": "Foncine-le-Haut",
@@ -180,18 +327,7 @@
   "20380": {
    "name": "Haut Saugeais Blanc",
    "open": false,
-   "snowMin": 15.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-01",
-   "quality": "Douce",
-   "updated": "2026-02-02",
-   "tempMorning": -1.0,
-   "tempAfternoon": 3.0,
-   "kmOpen": 0.0,
-   "kmTotal": 0.0,
-   "xcOpen": 0,
-   "xcTotal": 0,
-   "comments": []
+   "error": true
   },
   "1990": {
    "name": "Haute Joux",
@@ -386,12 +522,42 @@
   "4519": {
    "name": "Mouthe - Chez Liadet",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-02-23",
+   "quality": "Humide / Printemps",
+   "updated": "2026-04-08",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 147.8,
+   "xcOpen": 0,
+   "xcTotal": 11,
+   "comments": [
+    {
+     "scope": "piste",
+     "name": "Ravier",
+     "sector": "Chez Liadet",
+     "text": "Ski de rando",
+     "open": false
+    }
+   ]
   },
   "3857": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 50.0,
+   "lastGrooming": "2026-02-25",
+   "quality": "Humide / Printemps",
+   "updated": "2026-03-09",
+   "tempMorning": -1.0,
+   "tempAfternoon": 0.0,
+   "kmOpen": 0.0,
+   "kmTotal": 136.7,
+   "xcOpen": 0,
+   "xcTotal": 18,
+   "comments": []
   },
   "1837": {
    "name": "Plateau d'Hauteville",
@@ -406,7 +572,25 @@
   "1897": {
    "name": "Plateau du Russey",
    "open": false,
-   "error": true
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-02-20",
+   "tempMorning": 0.0,
+   "tempAfternoon": 5.0,
+   "kmOpen": 0.0,
+   "kmTotal": 49.1,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "comments": [
+    {
+     "scope": "secteur",
+     "name": "La Bosse",
+     "text": "Quelques pistes ont été damées.",
+     "groomed": "2026-11-27"
+    }
+   ]
   },
   "1881": {
    "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
@@ -449,69 +633,12 @@
   "2779": {
    "name": "Prénovel / Les Piards / Chaux-des-Prés NANCHEZ",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 15.0,
-   "lastGrooming": "2026-02-09",
-   "quality": "Glacée",
-   "updated": "2026-02-11",
-   "tempMorning": 2.0,
-   "tempAfternoon": 5.0,
-   "kmOpen": 0.0,
-   "kmTotal": 114.1,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "comments": [
-    {
-     "scope": "secteur",
-     "name": "Prénovel / Les Piards / Chaux-des-Prés",
-     "text": "Le domaine est ouvert partiellement.",
-     "groomed": "2026-01-27"
-    },
-    {
-     "scope": "piste",
-     "name": "La Combe Romanet",
-     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
-     "text": "Départ depuis Les Piards.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Landoz",
-     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
-     "text": "Départ de Chaux-des-Prés",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Les Douillons",
-     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
-     "text": "Départ de Chaux-des-Prés",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Combe Dijon",
-     "sector": "Prénovel / Les Piards / Chaux-des-Prés",
-     "text": "Départ de Chaux-des-Prés",
-     "open": false
-    }
-   ]
+   "error": true
   },
   "2778": {
    "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
    "open": false,
-   "snowMin": 30.0,
-   "snowMax": 40.0,
-   "lastGrooming": "2026-11-22",
-   "quality": "Fraîche",
-   "updated": "2026-02-03",
-   "tempMorning": 0.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 44.6,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "comments": []
+   "error": true
   },
   "2698": {
    "name": "Station des Rousses",
@@ -724,7 +851,18 @@
   "1874": {
    "name": "Val de Vennes",
    "open": false,
-   "error": true
+   "snowMin": null,
+   "snowMax": null,
+   "lastGrooming": null,
+   "quality": "",
+   "updated": "2026-01-24",
+   "tempMorning": 12.0,
+   "tempAfternoon": 12.0,
+   "kmOpen": 0.0,
+   "kmTotal": 29.7,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "comments": []
   }
  },
  "suisse": {
@@ -745,6 +883,15 @@
    "kmTotal": 5.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
+  },
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
@@ -785,29 +932,11 @@
   "Les Mosses - La Lécherette": {
    "place": "Les Mosses – Canton de Vaud",
    "noSeason": false,
-   "summary": "34.5/39.0 km Classique, bonnes à praticables · 34.5/39.0 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 34.5,
+   "summary": "39.0/39.0 km Classique, bonnes à praticables · 39.0/39.0 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 39.0,
    "kmTotal": 39.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
-  },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -818,6 +947,24 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+  },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
    "noSeason": false,
@@ -827,20 +974,29 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
    "noSeason": false,
    "summary": "",
    "kmOpen": null,
    "kmTotal": null,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
+  "La Fouly": {
+   "place": "La Fouly – Valais",
+   "noSeason": false,
+   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 9.9,
+   "kmTotal": 10.3,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
   },
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
    "noSeason": false,
-   "summary": "0.0/12.0 km Classique, pas de données · 0.0/12.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
+   "summary": "3.7/12.0 km Classique, fermées · 3.7/12.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 3.7,
    "kmTotal": 12.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
@@ -863,14 +1019,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
-  "La Fouly": {
-   "place": "La Fouly – Valais",
+  "St-Cergue": {
+   "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 9.9,
-   "kmTotal": 10.3,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   },
   "Vallée de La Sagne": {
    "place": "La Sagne – Jura & Trois-Lacs",
@@ -881,14 +1037,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
+  "Vue des Alpes/Tête de Ran": {
+   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
+   "summary": "0.0/48.5 km Classique, fermées · 0.0/48.5 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 48.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
   },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
@@ -917,14 +1073,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
-  "Vue des Alpes/Tête de Ran": {
-   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+  "Prés-d'Orvin-Chasseral": {
+   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "0.0/48.5 km Classique, fermées · 0.0/48.5 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 0.0,
-   "kmTotal": 48.5,
+   "kmTotal": 49.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
   "Bugnenets - Savagnières": {
    "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
@@ -962,15 +1118,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
   },
-  "Prés-d'Orvin-Chasseral": {
-   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 49.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
-  },
   "Nordic Région Gibloux": {
    "place": "Les Monts de Riaz – Région de Fribourg",
    "noSeason": false,
@@ -988,16 +1135,7 @@
    "kmTotal": 45.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
-  },
-  "Saignelégier": {
-   "place": "Saignelégier – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/49.2 km Classique, fermées · 0.0/49.2 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 49.2,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2026-12-19T22:31:32+00:00"
+ "fetchedAt": "2026-12-20T10:02:45+00:00"
 }
