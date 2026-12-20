@@ -165,7 +165,7 @@
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Dimanche 20 décembre à Sur Lyand ❄️🐾\n\nEnvie de profiter de l’hiver autrement ? De partager un moment sympa en famille, entre amis 🐶\nRendez-vous au Domaine Nordique de Sur-Lyand – Grand Colombier pour une journée pleine de bonne humeur avec notre CANI RANDO 🐕‍🦺\n🌲 Au programme toute la journée :\n🐾 Cani-rando : pour une belle expérience au grand air avec les chiens !\n🔐 Escape Game : venez relever le défi !\n🪵 Jeux en bois géants : en accès libre, pour petits et grands \n\nToutes ces activités au tarif de 10 € / personne : réservation sur le site Haut Rhône Tourisme / réserver son activité/animation. Pour plus de renseignements, n'hésitez pas à nous contacter au 04 50 59 26 56",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -185,7 +185,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert ! Départ au niveau de Lajoux (village) et la Pesse (parking le Berbouiller) pour le ski de fond : une piste ouverte à Lajoux et une à la Pesse. Tous les parcours raquettes sont ouverts sur l'ensemble des villages !",
    "snowMin": null,
    "snowMax": null,
@@ -463,7 +463,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est heureux de vous ouvrir ses portes à partir d'aujourd'hui !\n\nLes pistes ouvertes sont Verte Alain Girod, Bleu Puthod, Rouge Petite Grand dans d'excellentes conditions.\nLes raquettes sont obligatoires sur le domaines !\n\nHâte de vous retrouvez sur les skis !",
    "snowMin": 20.0,
    "snowMax": 45.0,
@@ -646,7 +646,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 40.0,
@@ -990,5 +990,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-20T20:50:07+00:00"
+ "fetchedAt": "2026-12-20T23:26:07+00:00"
 }
