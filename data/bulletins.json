@@ -1,411 +1,721 @@
 {
- "source": "Nordic France · Espace Nordique Jurassien · Suisse Tourisme",
+ "source": "Nordic France · Suisse Tourisme",
  "france": {
-  "1854": {
-   "name": "Arc sous Cicon",
+  "arc-sous-cicon": {
+   "name": "Arc Sous Cicon",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "snowReports": [
+    {
+     "name": "Station Village",
+     "alt": 800,
+     "snow": 0.0,
+     "quality": ""
+    },
+    {
+     "name": "Station Crêt Monniot",
+     "alt": 1100,
+     "snow": 0.0,
+     "quality": ""
+    }
+   ],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": "2026-12-14",
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/arc-sous-cicon"
   },
-  "2161": {
+  "bellefontaine": {
    "name": "Bellefontaine",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine"
   },
-  "1766": {
+  "belleydoux": {
    "name": "Belleydoux",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 3,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/belleydoux"
   },
-  "1753": {
+  "centre-montagnard-de-lachat": {
    "name": "Centre Montagnard de Lachat",
    "open": false,
-   "error": true
-  },
-  "4774": {
-   "name": "Chapelle des Bois",
-   "open": false,
-   "snowMin": 0.0,
-   "snowMax": 40.0,
-   "lastGrooming": "2026-02-25",
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
    "quality": "",
-   "updated": "2026-03-08",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 231.2,
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 9,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/centre-montagnard-de-lachat"
+  },
+  "chapelle-des-bois": {
+   "name": "Chapelle-des-Bois",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 17,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "Chalet Pin",
-     "sector": "Chapelle des Bois",
-     "text": "Prudence, on nous annonce un  manque de neige sur le retour de la piste du Chalet Pin. Renseignez vous aux chalets des redevances au départ des pistes.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Greffier",
-     "sector": "Chapelle des Bois",
-     "text": "Prudence, on nous annonce un  manque de neige sur la piste du Greffier. Renseignez vous aux chalets des redevances au départ des pistes.",
-     "open": false
-    }
-   ]
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois"
   },
-  "4491": {
-   "name": "Chaux Neuve - Le Pré Poncet",
+  "chaux-neuve-pre-poncet": {
+   "name": "Pré Poncet",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 10,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet"
   },
-  "1775": {
+  "combe-saint-pierre-plateau-de-maiche": {
+   "name": "Combe Saint-Pierre / Plateau de Maiche",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 13,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/combe-saint-pierre-plateau-de-maiche"
+  },
+  "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "Dimanche 20 décembre à Sur Lyand ❄️🐾\n\nEnvie de profiter de l’hiver autrement ? De partager un moment sympa en famille, entre amis 🐶\nRendez-vous au Domaine Nordique de Sur-Lyand – Grand Colombier pour une journée pleine de bonne humeur avec notre CANI RANDO 🐕‍🦺\n🌲 Au programme toute la journée :\n🐾 Cani-rando : pour une belle expérience au grand air avec les chiens !\n🔐 Escape Game : venez relever le défi !\n🪵 Jeux en bois géants : en accès libre, pour petits et grands \n\nToutes ces activités au tarif de 10 € / personne : réservation sur le site Haut Rhône Tourisme / réserver son activité/animation. Pour plus de renseignements, n'hésitez pas à nous contacter au 04 50 59 26 56",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 8,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-de-sur-lyand-grand-colombier"
   },
-  "2195": {
+  "domaine-nordique-des-hautes-combes": {
+   "name": "Domaine nordique des Hautes Combes",
+   "open": true,
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "Le domaine nordique des Hautes-Combes est ouvert ! Départ au niveau de Lajoux (village) et la Pesse (parking le Berbouiller) pour le ski de fond : une piste ouverte à Lajoux et une à la Pesse. Tous les parcours raquettes sont ouverts sur l'ensemble des villages !",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 4,
+   "xcTotal": 30,
+   "openTrails": [
+    "La Ramble",
+    "Liaison la Regarde d'en bas",
+    "La Combe à la Chèvre",
+    "Liaison La Regarde d'en haut"
+   ],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes"
+  },
+  "foncine-le-haut": {
    "name": "Foncine-le-Haut",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 20,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/foncine-le-haut"
   },
-  "1850": {
-   "name": "Frasne",
+  "gilley-les-combes": {
+   "name": "Gilley - Les Combes",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/gilley-les-combes"
   },
-  "1900": {
-   "name": "Gilley-Les Combes",
-   "open": false,
-   "error": true
-  },
-  "1802": {
+  "giron-1000": {
    "name": "Giron 1000",
    "open": false,
-   "error": true
-  },
-  "20380": {
-   "name": "Haut Saugeais Blanc",
-   "open": false,
-   "snowMin": 15.0,
-   "snowMax": 20.0,
-   "lastGrooming": "2026-02-01",
-   "quality": "Douce",
-   "updated": "2026-02-02",
-   "tempMorning": -1.0,
-   "tempAfternoon": 3.0,
-   "kmOpen": 0.0,
-   "kmTotal": 0.0,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 0,
-   "comments": []
+   "xcTotal": 14,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000"
   },
-  "1990": {
-   "name": "Haute Joux",
+  "grand-pontarlier": {
+   "name": "Grand Pontarlier",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 31,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/grand-pontarlier"
   },
-  "2066": {
-   "name": "Hautes Combes du Jura",
+  "haute-joux": {
+   "name": "Haute-Joux",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 32,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haute-joux"
   },
-  "1846": {
-   "name": "La Chaux de Gilley - La Cernay Blanche",
+  "la-chaux-de-gilley": {
+   "name": "La Chaux-de-Gilley - Cernay Blanche",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/la-chaux-de-gilley"
   },
-  "1902": {
-   "name": "Lac des Rouges Truites - Domaine du Bugnon",
+  "lac-des-rouges-truites": {
+   "name": "Lac des Rouges Truites",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lac-des-rouges-truites"
   },
-  "2185": {
-   "name": "Les Crozets - Terre d'Emeraude",
+  "le-haut-saugeais-blanc": {
+   "name": "Le Haut Saugeais Blanc",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 13,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-haut-saugeais-blanc"
   },
-  "4405": {
-   "name": "Les Fourgs - L'Herba",
+  "les-crozets-terre-d-emeraude": {
+   "name": "Les Crozets - Terre d’Émeraude",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-crozets-terre-d-emeraude"
   },
-  "1974": {
-   "name": "Longchaumois / le Rosset",
+  "les-fourgs": {
+   "name": "Les Fourgs - Herba",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 11,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-fourgs"
   },
-  "1808": {
-   "name": "Monts Jura",
+  "longchaumois": {
+   "name": "Longchaumois",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/longchaumois"
   },
-  "1944": {
-   "name": "Morbier",
-   "open": false,
-   "error": true
-  },
-  "4519": {
-   "name": "Mouthe - Chez Liadet",
-   "open": false,
-   "error": true
-  },
-  "3857": {
+  "metabief-mont-d-or": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 50.0,
-   "lastGrooming": "2026-02-25",
-   "quality": "Humide / Printemps",
-   "updated": "2026-03-09",
-   "tempMorning": -1.0,
-   "tempAfternoon": 0.0,
-   "kmOpen": 0.0,
-   "kmTotal": 136.7,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 18,
-   "comments": []
+   "xcTotal": 10,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/metabief-mont-d-or"
   },
-  "1837": {
+  "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
+   "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
+   "open": true,
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est heureux de vous ouvrir ses portes à partir d'aujourd'hui !\n\nLes pistes ouvertes sont Verte Alain Girod, Bleu Puthod, Rouge Petite Grand dans d'excellentes conditions.\nLes raquettes sont obligatoires sur le domaines !\n\nHâte de vous retrouvez sur les skis !",
+   "snowMin": 20.0,
+   "snowMax": 45.0,
+   "snowReports": [
+    {
+     "name": "Station La vattay",
+     "alt": 1260,
+     "snow": 20.0,
+     "quality": "Fraîche"
+    },
+    {
+     "name": "Piste La Petite Grand",
+     "alt": 1405,
+     "snow": 45.0,
+     "quality": "Fraîche"
+    }
+   ],
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-20",
+   "lastSnowfallCm": 20.0,
+   "snowUpdated": "2026-12-20",
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 3,
+   "xcTotal": 20,
+   "openTrails": [
+    "Petite Grand",
+    "Puthod",
+    "Alain Girod (Vattay)"
+   ],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine"
+  },
+  "morbier": {
+   "name": "Morbier",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": 1.0,
+   "snowMax": 3.0,
+   "snowReports": [
+    {
+     "name": "Secteur Plaine des Marais",
+     "alt": 925,
+     "snow": 1.0,
+     "quality": "Lourde"
+    },
+    {
+     "name": "Secteur Hte Combe",
+     "alt": 1035,
+     "snow": 2.0,
+     "quality": "Humide"
+    },
+    {
+     "name": "Secteur Glacier",
+     "alt": 1080,
+     "snow": 3.0,
+     "quality": "Fraîche"
+    }
+   ],
+   "quality": "Lourde",
+   "lastSnowfall": "2026-12-09",
+   "lastSnowfallCm": 3.0,
+   "snowUpdated": "2026-12-09",
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier"
+  },
+  "mouthe": {
+   "name": "Mouthe - Chez Liadet",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe"
+  },
+  "nanchez": {
+   "name": "Nanchez",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 21,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nanchez"
+  },
+  "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "Testez l'activité biathlon laser sur le site de La Praille les lundis 21 et 28 décembre à 14H.\nInscriptions et renseignements site Internet Hautbugey-tourisme.com",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 13,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville"
   },
-  "1878": {
-   "name": "Plateau de Maîche / Combe Saint-Pierre",
-   "open": false,
-   "error": true
-  },
-  "1897": {
+  "plateau-du-russey": {
    "name": "Plateau du Russey",
    "open": false,
-   "error": true
-  },
-  "1881": {
-   "name": "Pontarlier - Larmont / Malmaison / Granges-Dessus / Verrières-de-Joux",
-   "open": false,
-   "error": true
-  },
-  "2779": {
-   "name": "Prénovel / Les Piards / Chaux-des-Prés NANCHEZ",
-   "open": false,
-   "error": true
-  },
-  "2778": {
-   "name": "Saint-Pierre-en-Grandvaux / Trémontagne",
-   "open": false,
-   "error": true
-  },
-  "2698": {
-   "name": "Station des Rousses",
-   "open": false,
-   "snowMin": 10.0,
-   "snowMax": 40.0,
-   "lastGrooming": "2026-04-05",
-   "quality": "Humide / Printemps",
-   "updated": "2026-04-13",
-   "tempMorning": 6.0,
-   "tempAfternoon": 17.0,
-   "kmOpen": 0.0,
-   "kmTotal": 286.5,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 36,
-   "comments": [
-    {
-     "scope": "piste",
-     "name": "La Pierre Levée",
-     "sector": "du Risoux",
-     "text": "Départ depuis les Combettes, boucle agréable et facile au cœur de la foret du Risoux",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Crêt des Sauges",
-     "sector": "du Risoux",
-     "text": "Au départ de La Combe du Vert, alliez sport et réflexion sur la piste des pensées",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Petit Boulu",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Boucle très facile au départ de la Darbella Nordique",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "La Dolarde",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Départ porte de La Darbella ou de La Frasse. Boucle facile et agréable entourée de sapins",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "GTJ ski : La Darbella / Carrefour du Massacre",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Accès depuis les départs de La Darbella et de la Frasse (route de Lamoura) .",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Les Logettes",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Accès depuis les départs de La Darbella et de la Frasse (route de Lamoura) . Piste assez difficile.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Les Tuffes",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Piste des Tuffes ouverte en partie (Portion entre carrefours des Logettes et Sire de Veray fermée par arrêté préfectoral de protection de biotope).",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Liaison : Frasse/Chalet de la Frasse",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Départ porte de La Frasse",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Liaison : La Fournière/Carrefour du Massacre",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "Accessible depuis la Fournière d'En Haut",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Sur La Roche",
-     "sector": "Darbella / Frasse / Massacre",
-     "text": "En aller / retour - Accessible uniquement depuis la Fournière",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Espace Liberté : Le Bas des Meures - Lamoura",
-     "sector": "Lamoura / Serra",
-     "text": "Boucle accessible gratuitement au village de Lamoura : ski de fond / raquettes / piétons",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Tour du Lac",
-     "sector": "Lamoura / Serra",
-     "text": "Départ de la Combe du Lac pour rejoindre le lac de Lamoura : stade de départ de la mythique course de ski de fond \"la Transjurassienne\"",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Boulu",
-     "sector": "Lamoura / Serra",
-     "text": "Départ Lamoura Village (chemin du Bruchet), paysage varié entouré de sapin et retour au village en longeant le lac de Lamoura.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Les Arobiers",
-     "sector": "Lamoura / Serra",
-     "text": "Départ de Lamoura village (chemin du Bruchet), piste variée; une partie technique en forêt et une partie plus facile sur le retour en fond de vallée.",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Liaison : Les Charrières/Carrefour de la Comtesse",
-     "sector": "Lamoura / Serra",
-     "text": "Parking situé sur la route de Longchaumois pour rejoindre le secteur de la Sambine",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Liaison Lajoux",
-     "sector": "Lamoura / Serra",
-     "text": "liaison permettant de rejoindre le village de Lajoux par la GTJ",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Espace Liberté : Le Stade-Bois d'Amont",
-     "sector": "Bois d'Amont / Orbe",
-     "text": "Boucle accessible gratuitement au village de Bois d'Amont : ski de fond / raquettes / piétons",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Les Marais",
-     "sector": "Bois d'Amont / Orbe",
-     "text": "Départ de L'Orbe ,village de Bois d'Amont, piste d'initiation entourée de tourbières",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "L'Orbe",
-     "sector": "Bois d'Amont / Orbe",
-     "text": "Départ de L'Orbe, village de Bois d'Amont, piste en fond de vallée dans les pâturages marécageux",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Espace Liberté : Le Tour du Fort - Les Rousses",
-     "sector": "Les Rousses / Orbe",
-     "text": "Boucle accessible gratuitement au village des Rousses : ski de fond / raquettes / piétons",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Lac des Rousses",
-     "sector": "Les Rousses / Orbe",
-     "text": "Départ de La Gouille à l'Ours, piste offrant une belle perspective sur la vallée de l'Orbe",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Espace Liberté : Village - Prémanon",
-     "sector": "Prémanon / Darbella",
-     "text": "Boucle accessible gratuitement au village de Prémanon : ski de fond / raquettes / piétons",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Cernois",
-     "sector": "Prémanon / Darbella",
-     "text": "Départ de La Darbella, boucle facile mêlant sous bois et pâturages",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Fer à Cheval",
-     "sector": "Prémanon / Darbella",
-     "text": "Départ de Prémanon Village ou de La Darbella, piste vallonnée et sinueuse en sous bois",
-     "open": false
-    },
-    {
-     "scope": "piste",
-     "name": "Le Bois de Ban",
-     "sector": "Prémanon / Darbella",
-     "text": "Départ de Prémanon Village ou de La Darbella, piste technique en forêt permettant de rejoindre la piste des Arobiers et des Chevreuils",
-     "open": false
-    }
-   ]
+   "xcTotal": 14,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-du-russey"
   },
-  "1858": {
+  "saint-pierre-tremontagne": {
+   "name": "Saint Pierre / Trémontagne",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-pierre-tremontagne"
+  },
+  "station-des-rousses": {
+   "name": "Station des Rousses",
+   "open": true,
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "",
+   "snowMin": 40.0,
+   "snowMax": 40.0,
+   "snowReports": [
+    {
+     "name": "Secteur Pige du massacre",
+     "alt": 1350,
+     "snow": 40.0,
+     "quality": ""
+    }
+   ],
+   "quality": "",
+   "lastSnowfall": "2026-12-20",
+   "lastSnowfallCm": null,
+   "snowUpdated": "2026-12-20",
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 3,
+   "xcTotal": 29,
+   "openTrails": [
+    "Les Tuffes",
+    "Liaison Fournière",
+    "Sur la roche (A/R)"
+   ],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses"
+  },
+  "val-de-morteau": {
    "name": "Val de Morteau",
    "open": false,
-   "snowMin": 0.0,
-   "snowMax": 10.0,
-   "lastGrooming": null,
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
    "quality": "",
-   "updated": "2026-03-28",
-   "tempMorning": 3.0,
-   "tempAfternoon": 15.0,
-   "kmOpen": 0.0,
-   "kmTotal": 171.3,
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 23,
-   "comments": []
+   "xcTotal": 18,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-de-morteau"
   },
-  "1874": {
+  "val-de-vennes": {
    "name": "Val de Vennes",
    "open": false,
-   "error": true
+   "status": "Domaine fermé",
+   "message": "",
+   "snowMin": null,
+   "snowMax": null,
+   "snowReports": [],
+   "quality": "",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": null,
+   "updated": "2026-12-20",
+   "lastGrooming": null,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 10,
+   "openTrails": [],
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-de-vennes"
   }
  },
  "suisse": {
@@ -680,5 +990,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-20T19:58:24+00:00"
+ "fetchedAt": "2026-12-20T20:50:07+00:00"
 }
