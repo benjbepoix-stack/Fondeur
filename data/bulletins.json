@@ -10,14 +10,14 @@
    "snowMax": 0.0,
    "snowReports": [
     {
-     "name": "Station Village",
+     "name": "Secteur Village",
      "alt": 800,
      "snow": 0.0,
      "quality": ""
     },
     {
-     "name": "Station Crêt Monniot",
-     "alt": 1100,
+     "name": "Sommet Crêt Monniot",
+     "alt": 1141,
      "snow": 0.0,
      "quality": ""
     }
@@ -25,7 +25,7 @@
    "quality": "",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-14",
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -100,40 +100,63 @@
   },
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour,!\nDamage en cours de la Jobez en plan lisse.\nNous restons vigilants et attendons les prochaines heures et jours pour ouvrir davantage de pistes dans les meilleures conditions.\nSi vous voulez marcher, veuillez emprunter les chemins raquettes balisés en violet afin de ne pas plus détériorer les pistes.\nÀ très vite sur les pistes.",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "",
+   "snowMin": 11.0,
+   "snowMax": 15.0,
+   "snowReports": [
+    {
+     "name": "Station Départ des pistes",
+     "alt": 1090,
+     "snow": 11.0,
+     "quality": ""
+    },
+    {
+     "name": "Station Haut des pistes",
+     "alt": 1274,
+     "snow": 15.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "lastSnowfall": "2026-12-21",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 0,
    "xcTotal": 17,
-   "openTrails": [
-    "Piste Eclairée",
-    "Jobez"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois"
   },
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour à tous,\nBonne chute de neige mais pas encore assez épais et trop humide pour vous proposer du beau ski de fond...\nLe départ des pistes est \"damé\" au rouleau,\nLa Sauge, Passerelle, Citerne, Gentiane, Petite Verrière et Verdet sont \"damées\" à la moto-neige.\nLa partie du haut est damée à la dameuse: Laitelet, Griffon, Citadelle.\nLa neige est très humide et quelques cailloux sont parfois visibles, donc vigilance...\nPas tracé pour le ski classic.\nBonnes vacances et bon ski.",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "",
+   "snowMin": 20.0,
+   "snowMax": 25.0,
+   "snowReports": [
+    {
+     "name": "Secteur Départ des pistes",
+     "alt": 1010,
+     "snow": 20.0,
+     "quality": ""
+    },
+    {
+     "name": "Secteur Haut des pistes",
+     "alt": 1387,
+     "snow": 25.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "lastSnowfall": "2026-12-21",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -208,27 +231,39 @@
   },
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Le domaine nordique des Hautes-Combes est ouvert ! Départ au niveau de Lajoux (village) et la Pesse (parking le Berbouiller) pour le ski de fond : plusieurs pistes ouvertes pour chacun de ces deux secteurs. Tous les parcours raquettes sont ouverts sur l'ensemble des villages !",
    "snowMin": 10.0,
    "snowMax": 60.0,
    "snowReports": [
     {
-     "name": "Sommet Carrefour Forêt du Massacre - Pige",
+     "name": "Secteur Lajoux - Haut (Carrefour Forêt du Massacre - Pige)",
      "alt": 1375,
      "snow": 60.0,
      "quality": "Damée"
     },
     {
-     "name": "Station Lajoux - Village",
+     "name": "Secteur Lajoux - Bas (Village)",
      "alt": 1171,
      "snow": 10.0,
      "quality": "Damée"
     },
     {
-     "name": "Station La Pesse - Bas",
+     "name": "Secteur La Pesse - Haut (Col de Malatrait)",
+     "alt": 1330,
+     "snow": 40.0,
+     "quality": "Damée"
+    },
+    {
+     "name": "Secteur La Pesse - Bas (Village)",
      "alt": 1161,
+     "snow": 10.0,
+     "quality": "Damée"
+    },
+    {
+     "name": "Secteur Bellecombe (Les Trois Cheminées)",
+     "alt": 1230,
      "snow": 10.0,
      "quality": "Damée"
     }
@@ -241,16 +276,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 0,
    "xcTotal": 30,
-   "openTrails": [
-    "La Mya",
-    "La Ramble",
-    "Liaison la Regarde d'en bas",
-    "Les Forêts Monts",
-    "La Combe à la Chèvre",
-    "Liaison La Regarde d'en haut"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes"
   },
   "foncine-le-haut": {
@@ -279,13 +307,26 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "snowReports": [
+    {
+     "name": "Secteur Bas des pistes",
+     "alt": 880,
+     "snow": 0.0,
+     "quality": ""
+    },
+    {
+     "name": "Secteur Haut des pistes",
+     "alt": 1060,
+     "snow": 0.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -363,13 +404,26 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "snowReports": [
+    {
+     "name": "Secteur Bas des pistes",
+     "alt": 864,
+     "snow": 0.0,
+     "quality": ""
+    },
+    {
+     "name": "Secteur Haut des pistes",
+     "alt": 1113,
+     "snow": 0.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -405,13 +459,26 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "snowReports": [
+    {
+     "name": "Secteur Bas des pistes",
+     "alt": 1070,
+     "snow": 0.0,
+     "quality": ""
+    },
+    {
+     "name": "Secteur Bas des pistes",
+     "alt": 1100,
+     "snow": 0.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -447,13 +514,26 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "snowMin": 5.0,
+   "snowMax": 15.0,
+   "snowReports": [
+    {
+     "name": "Secteur La Coupe",
+     "alt": 1140,
+     "snow": 5.0,
+     "quality": ""
+    },
+    {
+     "name": "Sommet Herba",
+     "alt": 1303,
+     "snow": 15.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "lastSnowfall": "2026-12-21",
+   "lastSnowfallCm": 5.0,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -489,13 +569,26 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
+   "snowMin": 0.0,
+   "snowMax": 0.0,
+   "snowReports": [
+    {
+     "name": "Secteur Métabief",
+     "alt": 900,
+     "snow": 0.0,
+     "quality": ""
+    },
+    {
+     "name": "Secteur Mont d'Or",
+     "alt": 1430,
+     "snow": 0.0,
+     "quality": ""
+    }
+   ],
    "quality": "",
-   "lastSnowfall": null,
+   "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": null,
-   "snowUpdated": null,
+   "snowUpdated": "2026-12-21",
    "updated": "2026-12-21",
    "lastGrooming": null,
    "kmOpen": null,
@@ -508,7 +601,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ; deux pistes rouges : Petite grand et Grande grand et la piste noire : Noire de Divonne\n\nLes raquettes sont obligatoires sur le domaines !\n\nHâte de vous retrouvez sur les skis !",
    "snowMin": 20.0,
    "snowMax": 45.0,
@@ -592,19 +685,19 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "21/12/26: Domaine ouvert. Les premières chutes de neige conséquentes sont arrivées avec 10 à 25cm de neige fraiche au dessus de 1100m. Pistes préparées avec la dameuse sur partie haute et au lisseur motoneige en bas. Pistes raquettes ouvertes.",
    "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
     {
-     "name": "Station Bas des Pistes",
+     "name": "Secteur Bas des Pistes",
      "alt": 1080,
      "snow": 10.0,
      "quality": ""
     },
     {
-     "name": "Station Haut des pistes",
+     "name": "Secteur Haut des pistes",
      "alt": 1240,
      "snow": 30.0,
      "quality": ""
@@ -712,8 +805,8 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Ouverture partielle du massif du Massacre. Départ depuis \"La Fournière\" --> Piste des \"Tuffes\" jusqu'au carrefour des Auvernes puis aller/retour \" Sur la Roche \".\nEquipements routiers obligatoires. \nDamage en cours sur le secteur du Risoux. En attente d'ouverture.",
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. \nOuverture partielle du massif du Massacre. Départ depuis \"La Fournière\" --> Piste des \"Tuffes\" jusqu'au carrefour des Auvernes puis aller/retour \" Sur la Roche \".\nEquipements routiers obligatoires.",
    "snowMin": 45.0,
    "snowMax": 55.0,
    "snowReports": [
@@ -725,7 +818,7 @@
     },
     {
      "name": "Station Secteur Risoux",
-     "alt": 1230,
+     "alt": 1267,
      "snow": 45.0,
      "quality": "Fraîche"
     }
@@ -738,10 +831,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 7,
    "xcTotal": 29,
    "openTrails": [
+    "Liaison La Combe du Vert (2)",
     "Les Tuffes",
+    "Liaison La Combe du Vert (1)",
     "La Pierre Levée (petite)",
     "Le Crêt des Sauges",
     "Liaison Fournière",
@@ -796,8 +891,8 @@
   "Thyon - 4 Vallées": {
    "place": "Les Collons Thyon – Valais",
    "noSeason": false,
-   "summary": "5.0/20.6 km Classique, bonnes · 5.0/20.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 5.0,
+   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 10.7,
    "kmTotal": 20.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
@@ -811,15 +906,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
@@ -832,8 +918,8 @@
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
    "noSeason": false,
-   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
+   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 5.7,
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
@@ -865,6 +951,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -874,14 +969,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 3.6,
+   "kmTotal": 4.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
@@ -892,6 +987,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
+  "Glacier 3000": {
+   "place": "Les Diablerets – Canton de Vaud",
+   "noSeason": false,
+   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 7.0,
+   "kmTotal": 7.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
+  },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
    "noSeason": false,
@@ -901,6 +1005,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 20.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
@@ -909,24 +1022,6 @@
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
-  },
-  "Glacier 3000": {
-   "place": "Les Diablerets – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/7.0 km Classique, pas de données · 0.0/7.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 7.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
-  },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
@@ -1018,15 +1113,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
-  "Vue des Alpes/Tête de Ran": {
-   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "17.0/48.5 km Classique, bonnes à praticables · 17.0/48.5 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 17.0,
-   "kmTotal": 48.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
-  },
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
@@ -1044,6 +1130,15 @@
    "kmTotal": 66.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
+  },
+  "Vue des Alpes/Tête de Ran": {
+   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "17.0/48.5 km Classique, bonnes à praticables · 17.0/48.5 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 17.0,
+   "kmTotal": 48.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
   },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
@@ -1064,5 +1159,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-21T11:42:46+00:00"
+ "fetchedAt": "2026-12-21T17:42:54+00:00"
 }
