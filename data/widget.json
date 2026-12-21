@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-21T17:46:19.638Z",
+ "generatedAt": "2026-12-21T21:04:14.856Z",
  "origin": "Ville-du-Pont",
- "summary": "Superbe glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-21T17:42:54+00:00",
+ "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
+ "bulletinsAt": "2026-12-21T21:00:56+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -10,7 +10,7 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 85,
+   "score": 93,
    "level": "good",
    "verdict": "Excellentes conditions",
    "depth": 45,
@@ -38,9 +38,9 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1150,
-   "score": 77,
+   "score": 82,
    "level": "good",
-   "verdict": "Très bonnes conditions",
+   "verdict": "Excellentes conditions",
    "depth": 55,
    "measured": true,
    "fresh72": 22,
@@ -89,6 +89,34 @@
    }
   },
   {
+   "id": "ch-le-marchairuz",
+   "name": "Le Marchairuz",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1440,
+   "score": 57,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 26,
+   "measured": false,
+   "fresh72": 30,
+   "tMin": -2,
+   "tMax": -1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 88,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   }
+  },
+  {
    "id": "fr-4519",
    "name": "Mouthe · Chez Liadet",
    "country": "FR",
@@ -117,71 +145,15 @@
    }
   },
   {
-   "id": "ch-le-marchairuz",
-   "name": "Le Marchairuz",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1440,
-   "score": 56,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 26,
-   "measured": false,
-   "fresh72": 30,
-   "tMin": -2,
-   "tMax": -1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 88,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   }
-  },
-  {
-   "id": "ch-vue-des-alpes-tête-de-ran",
-   "name": "Vue des Alpes · Tête de Ran",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1300,
-   "score": 33,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 6,
-   "measured": false,
-   "fresh72": 11,
-   "tMin": -1,
-   "tMax": 0,
-   "kmOpen": 17,
-   "kmTotal": 49,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 59,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
    "id": "ch-la-givrine-saint-cergue",
    "name": "La Givrine · Saint-Cergue",
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 31,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 14,
+   "score": 37,
+   "level": "mid",
+   "verdict": "Conditions moyennes",
+   "depth": 13,
    "measured": false,
    "fresh72": 27,
    "tMin": -1,
@@ -206,10 +178,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 27,
+   "score": 31,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 11,
+   "depth": 10,
    "measured": false,
    "fresh72": 16,
    "tMin": 0,
@@ -293,7 +265,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 6,
+   "depth": 8,
    "measured": false,
    "fresh72": 8,
    "tMin": 0,
@@ -377,7 +349,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
    "fresh72": 28,
    "tMin": 0,
@@ -407,7 +379,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 35,
    "measured": true,
-   "fresh72": 29,
+   "fresh72": 30,
    "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
@@ -481,6 +453,34 @@
    }
   },
   {
+   "id": "fr-2161",
+   "name": "Bellefontaine",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1100,
+   "score": 14,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 7,
+   "measured": false,
+   "fresh72": 22,
+   "tMin": 0,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "minutes": 85,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
    "id": "fr-1802",
    "name": "Giron 1000",
    "country": "FR",
@@ -506,34 +506,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-2161",
-   "name": "Bellefontaine",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1100,
-   "score": 13,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 8,
-   "measured": false,
-   "fresh72": 22,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 85,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
@@ -629,7 +601,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
    "fresh72": 3,
    "tMin": 0,
@@ -657,7 +629,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 2,
+   "depth": 0,
    "measured": false,
    "fresh72": 11,
    "tMin": 1,
@@ -901,6 +873,34 @@
    }
   },
   {
+   "id": "ch-vue-des-alpes-tête-de-ran",
+   "name": "Vue des Alpes · Tête de Ran",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1300,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 3,
+   "measured": false,
+   "fresh72": 11,
+   "tMin": -1,
+   "tMax": 0,
+   "kmOpen": 17,
+   "kmTotal": 49,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 59,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
    "id": "fr-1878",
    "name": "Plateau de Maîche · Combe Saint-Pierre",
    "country": "FR",
@@ -937,7 +937,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
    "fresh72": 6,
    "tMin": 1,
@@ -1049,7 +1049,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 2,
+   "depth": 0,
    "measured": false,
    "fresh72": 15,
    "tMin": 0,
@@ -1189,7 +1189,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 1,
+   "depth": 2,
    "measured": false,
    "fresh72": 4,
    "tMin": 0,

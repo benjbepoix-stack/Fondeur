@@ -1529,7 +1529,7 @@
    "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 15.0,
-   "snowMax": 40.0,
+   "snowMax": 60.0,
    "snowReports": [
     {
      "name": "Station Foyer de fond",
@@ -1540,7 +1540,7 @@
     {
      "name": "Sommet Refuge du Cret du Poulet",
      "alt": 1700,
-     "snow": 40.0,
+     "snow": 60.0,
      "quality": ""
     }
    ],
@@ -1552,10 +1552,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 6,
    "xcTotal": 13,
    "openTrails": [
     "Piste du refuge",
+    "Crêt Luisard",
+    "Les Ramiettes",
     "Crève-Coeur",
     "Le Plateau",
     "Boucle du Crêt"
@@ -1906,7 +1908,13 @@
      "quality": "Humide"
     },
     {
-     "name": "Secteur d'alpage (Trécout)",
+     "name": "Station des Habères (La Frastaz)",
+     "alt": 1100,
+     "snow": 4.0,
+     "quality": "Fraîche"
+    },
+    {
+     "name": "Station du Col du Feu (Trécout)",
      "alt": 1200,
      "snow": 5.0,
      "quality": "Fraîche"
@@ -2849,5 +2857,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-21T17:46:17+00:00"
+ "fetchedAt": "2026-12-21T21:04:10+00:00"
 }
