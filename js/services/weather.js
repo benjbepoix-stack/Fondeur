@@ -20,13 +20,14 @@ export function buildUrl(stations) {
   const p = new URLSearchParams({
     latitude: stations.map(s => s.lat).join(','),
     longitude: stations.map(s => s.lon).join(','),
-    elevation: stations.map(s => s.alt).join(','),
     hourly: HOURLY.join(','),
     daily: DAILY.join(','),
     past_days: '3',
     forecast_days: '6',
     timezone: 'Europe/Paris'
   });
+  // Altitude du foyer quand elle est connue ; sinon celle du relief au point donné (modèle d'Open-Meteo).
+  if (stations.every(s => s.alt)) p.set('elevation', stations.map(s => s.alt).join(','));
   return `${API}?${p}`;
 }
 
@@ -147,6 +148,17 @@ export async function loadWeather(stations, { force = false } = {}) {
   const at = Date.now();
   write(CACHE_KEY, JSON.stringify({ at, ids: stations.map(s => s.id).join(), data }));
   return { data, at, cached: false, stale: false, error: failure };
+}
+
+/** Météo d'un seul site (autres massifs, consultation), gardée 30 min en mémoire. */
+const single = new Map();
+export async function siteWeather(site) {
+  const hit = single.get(site.id);
+  if (hit && Date.now() - hit.at < TTL) return hit.wx;
+  const json = await fetchWithRetry(buildUrl([site]));
+  const wx = summarize(Array.isArray(json) ? json[0] : json);
+  single.set(site.id, { at: Date.now(), wx });
+  return wx;
 }
 
 /** Codes météo WMO -> pictogramme et libellé. */

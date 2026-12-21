@@ -39,7 +39,7 @@ function waxBlock(wx) {
   </section>`;
 }
 
-function bulletinBlock(r) {
+export function bulletinBlock(r) {
   const b = r.bulletin;
   const s = r.station;
   if (!b) {
@@ -93,7 +93,7 @@ function whyBlock(r) {
   </section>`;
 }
 
-function forecastBlock(s, wx) {
+export function forecastBlock(s, wx) {
   const days = wx.days
     .map((d, i) => {
       const [ico] = weatherLabel(d.code);
@@ -101,8 +101,8 @@ function forecastBlock(s, wx) {
       return `<div class="day" style="--i:${i}"><b>${esc(dayName(d.date, i))}</b><span class="day__ico">${ico}</span><span class="day__t">${Math.round(d.tmin)}/${Math.round(d.tmax)}°</span><span class="day__s ${d.rain >= 1 && !(d.snow >= 1) ? 'is-rain' : ''}">${note || '&nbsp;'}</span></div>`;
     })
     .join('');
-  return `<section class="section"><header class="section__head"><h3 class="lab">5 prochains jours</h3><span class="lab">à ${s.alt} m</span></header><div class="days">${days}</div>
-    <p class="card__sub forecast-crosscheck">À recouper : <a href="https://www.meteofranccomtoise.fr/" target="_blank" rel="noopener">Météo Franc-Comtoise</a></p>
+  return `<section class="section"><header class="section__head"><h3 class="lab">5 prochains jours</h3>${s.alt ? `<span class="lab">à ${s.alt} m</span>` : ''}</header><div class="days">${days}</div>
+    ${s.massif ? '' : '<p class="card__sub forecast-crosscheck">À recouper : <a href="https://www.meteofranccomtoise.fr/" target="_blank" rel="noopener">Météo Franc-Comtoise</a></p>'}
   </section>`;
 }
 

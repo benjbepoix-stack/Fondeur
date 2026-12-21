@@ -17,6 +17,7 @@ import { renderList } from './views/list.js';
 import { setFavButton } from './views/common.js';
 import { openStation, initStation } from './views/station.js';
 import { renderMap } from './views/map.js';
+import { initExplore, loadExplore, openSite, hasSite, exploreReady } from './views/explore.js';
 
 /* ---------- Lieux de départ (éditables, « Ici » mis à part) ---------- */
 const PLACES_KEY = 'fondeur_places';
@@ -364,8 +365,8 @@ async function deletePlace(id) {
   if (state.prefs.origin === id) setOrigin(state.places[0]?.id || 'gps');
 }
 
-/* ---------- Liens directs (widgets) : #station=<id>, #carte (#courses : les courses sont dans Cadence) ---------- */
-function openFromHash() {
+/* ---------- Liens directs (widgets) : #station=<id>, #site=<id> (autres massifs), #carte (#courses : les courses sont dans Cadence) ---------- */
+async function openFromHash() {
   const hash = decodeURIComponent(location.hash.slice(1));
   if (!hash) return;
   history.replaceState(null, '', location.pathname + location.search);
@@ -376,6 +377,11 @@ function openFromHash() {
   if (hash === 'carte') {
     state.prefs.view = 'map';
     render();
+    return;
+  }
+  if (hash.startsWith('site=')) {
+    await exploreReady();
+    if (hasSite(hash.slice(5))) openSite(hash.slice(5));
     return;
   }
   const id = hash.startsWith('station=') ? hash.slice(8) : null;
@@ -429,6 +435,8 @@ async function loadData({ force = false } = {}) {
       render();
     })
     .catch(error => toastError(`${error.message}. Touchez ↻ pour réessayer.`));
+  // Autres massifs (consultation) : à part, sans retarder le classement.
+  loadExplore({ origin: () => state.origin });
   try {
     await Promise.all([bulletins, weather]);
   } finally {
@@ -455,6 +463,7 @@ async function init() {
   watchSystemTheme(() => state.prefs.view === 'map' && render());
   initDialogs();
   initStation();
+  initExplore();
 
   $('#themeToggle').addEventListener('click', () => {
     const next = nextTheme();

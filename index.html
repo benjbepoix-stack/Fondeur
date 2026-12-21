@@ -62,6 +62,10 @@
         <header class="next__head"><h2 class="lab">Ensuite</h2><span class="lab" id="rankCount"></span></header>
         <div class="deck" id="ranking"></div>
       </section>
+      <section class="elsewhere" id="elsewhere" hidden>
+        <header class="next__head"><h2 class="lab">Ailleurs en France</h2></header>
+        <div class="card card--list" id="elsewhereList"></div>
+      </section>
     </section>
 
     <section id="mapView" hidden>
@@ -118,6 +122,15 @@
         </div>
         <button type="button" class="btn btn--primary btn--block btn--lg" data-close>Voir le classement</button>
       </div>
+    </div>
+  </div>
+
+  <!-- Ailleurs en France : sites d'un massif (consultation) -->
+  <div class="sheet-backdrop" id="exploreSheet" hidden>
+    <div class="sheet sheet--tall" role="dialog" aria-modal="true" aria-labelledby="exploreTitle" tabindex="-1">
+      <div class="sheet__grabber" aria-hidden="true"></div>
+      <header class="sheet__head"><h2 class="sheet__title" id="exploreTitle">Massif</h2><button type="button" class="icon-btn" data-close aria-label="Fermer"><span data-icon="close"></span></button></header>
+      <div class="sheet__scroll"><div class="explore-list" id="exploreList"></div></div>
     </div>
   </div>
 
