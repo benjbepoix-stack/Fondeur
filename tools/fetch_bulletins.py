@@ -10,6 +10,10 @@ Relevé des bulletins nordiques -> data/bulletins.json
   Suisse romande) : état et informations disponibles par site.
 
 Bibliothèque standard uniquement (exécuté par GitHub Actions).
+- Autres massifs (data/explore.json : Alpes, Pyrénées, Vosges, Massif central) :
+  même source Nordic France, écrits à part dans data/bulletins-france.json
+  (consultation seulement : ni note, ni classement, ni widgets).
+
 Usage : python3 tools/fetch_bulletins.py [--offline DOSSIER]
 """
 import datetime as dt
@@ -25,6 +29,7 @@ CH_URL = "https://snow.myswitzerland.com/bulletin_enneigement/ski_fond/ski-de-fo
 UA = "Mozilla/5.0 (compatible; Fondeur/1.0; +https://github.com/benjbepoix-stack/Fondeur)"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "data", "bulletins.json")
+OUT_EXPLORE = os.path.join(ROOT, "data", "bulletins-france.json")
 
 
 def fetch(url):
@@ -159,9 +164,12 @@ def parse_domain(page, rt):
     }
 
 
-def france(today, offline=None):
-    stations = json.load(open(os.path.join(ROOT, "data", "stations.json"), encoding="utf-8"))["stations"]
-    slugs = sorted({s["nfx"] for s in stations if s.get("nfx")})
+def slugs_of(name, key):
+    items = json.load(open(os.path.join(ROOT, "data", name), encoding="utf-8"))[key]
+    return sorted({s["nfx"] for s in items if s.get("nfx")})
+
+
+def france(slugs, offline=None):
     result = {}
     for slug in slugs:
         url = f"{NFX}/fr/domaines-nordiques/{slug}"
@@ -213,12 +221,24 @@ def switzerland(offline=None):
     return result
 
 
+def explore(offline=None):
+    """Autres massifs (consultation) : un échec ici ne touche pas les bulletins du Jura."""
+    try:
+        sites = france(slugs_of("explore.json", "sites"), offline)
+    except Exception as exc:
+        print(f"[FR autres massifs] relevé impossible : {exc}", file=sys.stderr)
+        return
+    data = {"source": "Nordic France", "france": sites, "fetchedAt": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()}
+    with open(OUT_EXPLORE, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=1)
+    print(f"Autres massifs : {len(sites)} sites.")
+
+
 def main():
     offline = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--offline" else None
-    today = dt.date.today()
     data = {"source": "Nordic France · Suisse Tourisme", "france": {}, "suisse": {}}
     try:
-        data["france"] = france(today, offline)
+        data["france"] = france(slugs_of("stations.json", "stations"), offline)
     except Exception as exc:
         print(f"[FR] relevé impossible : {exc}", file=sys.stderr)
     try:
@@ -245,6 +265,7 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
+    explore(offline)
     if unchanged:
         print(f"Bulletins inchangés, date de relevé mise à jour : {len(data['france'])} sites FR, {len(data['suisse'])} sites CH.")
     else:

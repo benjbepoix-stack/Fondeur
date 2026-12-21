@@ -1,0 +1,1112 @@
+{
+ "note": "Sites nordiques hors Jura, en consultation seulement : ni note ni classement, absents des widgets. Positions : carte Nordic France (sinon village, approximatif).",
+ "massifs": [
+  "Alpes du Nord",
+  "Alpes du Sud",
+  "Pyrénées",
+  "Vosges",
+  "Massif central"
+ ],
+ "sites": [
+  {
+   "id": "nf-agy",
+   "name": "Agy",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.0789,
+   "lon": 6.6219,
+   "nfx": "agy"
+  },
+  {
+   "id": "nf-allemont",
+   "name": "Allemont",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.1277,
+   "lon": 6.0381,
+   "nfx": "allemont"
+  },
+  {
+   "id": "nf-areches-beaufort-domaine-nordique-de-marcot",
+   "name": "Arêches-Beaufort - Domaine nordique de Marcôt",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.722,
+   "lon": 6.5459,
+   "nfx": "areches-beaufort-domaine-nordique-de-marcot"
+  },
+  {
+   "id": "nf-aussois-val-cenis-sardieres",
+   "name": "Aussois - Val Cenis Sardières",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.2428,
+   "lon": 6.7802,
+   "nfx": "aussois-val-cenis-sardieres"
+  },
+  {
+   "id": "nf-autrans-meaudre-en-vercors",
+   "name": "Autrans-Méaudre en Vercors",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.1766,
+   "lon": 5.5397,
+   "nfx": "autrans-meaudre-en-vercors"
+  },
+  {
+   "id": "nf-domaine-nordique-d-avoriaz",
+   "name": "Avoriaz",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.1981,
+   "lon": 6.7652,
+   "nfx": "domaine-nordique-d-avoriaz"
+  },
+  {
+   "id": "nf-beauregard",
+   "name": "Beauregard",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.8776,
+   "lon": 6.406,
+   "alt": 1500,
+   "nfx": "beauregard"
+  },
+  {
+   "id": "nf-beldina-les-sept-laux-prapouel",
+   "name": "Beldina (Les Sept Laux - Prapouel)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.2453,
+   "lon": 5.9963,
+   "nfx": "beldina-les-sept-laux-prapouel"
+  },
+  {
+   "id": "nf-bellevaux-les-mouilles",
+   "name": "Bellevaux - Les Mouilles",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.2506,
+   "lon": 6.5129,
+   "alt": 1100,
+   "nfx": "bellevaux-les-mouilles"
+  },
+  {
+   "id": "nf-bessans",
+   "name": "Bessans",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.3226,
+   "lon": 7.0019,
+   "nfx": "bessans"
+  },
+  {
+   "id": "nf-brison-solaison",
+   "name": "Brison Solaison",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.0333,
+   "lon": 6.4245,
+   "alt": 1500,
+   "nfx": "brison-solaison"
+  },
+  {
+   "id": "nf-champagny-en-vanoise",
+   "name": "Champagny en Vanoise",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.4588,
+   "lon": 6.7443,
+   "alt": 1460,
+   "nfx": "champagny-en-vanoise"
+  },
+  {
+   "id": "nf-chamrousse",
+   "name": "Chamrousse",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0992,
+   "lon": 5.8779,
+   "nfx": "chamrousse"
+  },
+  {
+   "id": "nf-chichilianne",
+   "name": "Chichilianne",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 44.8227,
+   "lon": 5.5473,
+   "nfx": "chichilianne"
+  },
+  {
+   "id": "nf-col-d-ornon",
+   "name": "Col d'Ornon",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0174,
+   "lon": 5.9716,
+   "nfx": "col-d-ornon"
+  },
+  {
+   "id": "nf-col-de-marcieu",
+   "name": "Col de Marcieu",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.3563,
+   "lon": 5.9192,
+   "nfx": "col-de-marcieu"
+  },
+  {
+   "id": "nf-col-de-rousset",
+   "name": "Col de Rousset",
+   "massif": "Alpes du Nord",
+   "region": "Drôme",
+   "lat": 44.8837,
+   "lon": 5.4066,
+   "alt": 1550,
+   "nfx": "col-de-rousset"
+  },
+  {
+   "id": "nf-domaine-chamechaude-col-de-porte-sarcenas",
+   "name": "Domaine Chamechaude (Col de Porte-Sarcenas)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.2901,
+   "lon": 5.7675,
+   "alt": 1326,
+   "nfx": "domaine-chamechaude-col-de-porte-sarcenas"
+  },
+  {
+   "id": "nf-domaine-chamechaude-le-sappey-en-chartreuse",
+   "name": "Domaine Chamechaude (Le Sappey-en-Chartreuse)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.2561,
+   "lon": 5.7756,
+   "nfx": "domaine-chamechaude-le-sappey-en-chartreuse"
+  },
+  {
+   "id": "nf-domaine-chamechaude-saint-hugues",
+   "name": "Domaine Chamechaude (Saint Hugues)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.3234,
+   "lon": 5.8059,
+   "nfx": "domaine-chamechaude-saint-hugues"
+  },
+  {
+   "id": "nf-espace-nordique-du-grand-coin",
+   "name": "Espace Nordique du Grand Coin",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.3442,
+   "lon": 6.3563,
+   "nfx": "espace-nordique-du-grand-coin"
+  },
+  {
+   "id": "nf-font-durle",
+   "name": "Font d'Urle",
+   "massif": "Alpes du Nord",
+   "region": "Drôme",
+   "lat": 44.9108,
+   "lon": 5.3316,
+   "alt": 1650,
+   "nfx": "font-durle"
+  },
+  {
+   "id": "nf-grand-echaillon",
+   "name": "Grand Echaillon",
+   "massif": "Alpes du Nord",
+   "region": "Drôme",
+   "lat": 44.8978,
+   "lon": 5.2081,
+   "alt": 1320,
+   "nfx": "grand-echaillon"
+  },
+  {
+   "id": "nf-gresse-en-vercors",
+   "name": "Gresse en Vercors",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 44.8977,
+   "lon": 5.5538,
+   "nfx": "gresse-en-vercors"
+  },
+  {
+   "id": "nf-haut-vercors-correncon-en-vercors",
+   "name": "Haut Vercors (Corrençon en Vercors)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0238,
+   "lon": 5.5171,
+   "nfx": "haut-vercors-correncon-en-vercors"
+  },
+  {
+   "id": "nf-haut-vercors-villard-de-lans",
+   "name": "Haut Vercors (Villard de Lans)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0599,
+   "lon": 5.5227,
+   "nfx": "haut-vercors-villard-de-lans"
+  },
+  {
+   "id": "nf-haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt",
+   "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.0526,
+   "lon": 6.7692,
+   "alt": 1700,
+   "nfx": "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt"
+  },
+  {
+   "id": "nf-herbouilly",
+   "name": "Herbouilly",
+   "massif": "Alpes du Nord",
+   "region": "Drôme",
+   "lat": 45.0135,
+   "lon": 5.4707,
+   "alt": 1522,
+   "nfx": "herbouilly"
+  },
+  {
+   "id": "nf-alpe-du-grand-serre",
+   "name": "L'Alpe du Grand Serre",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0288,
+   "lon": 5.8562,
+   "nfx": "alpe-du-grand-serre"
+  },
+  {
+   "id": "nf-la-chapelle-rambaud",
+   "name": "La Chapelle Rambaud",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.0717,
+   "lon": 6.2401,
+   "nfx": "la-chapelle-rambaud"
+  },
+  {
+   "id": "nf-la-chapelle-d-abondance",
+   "name": "La Chapelle d'Abondance",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.2906,
+   "lon": 6.8033,
+   "nfx": "la-chapelle-d-abondance"
+  },
+  {
+   "id": "nf-la-ruchere-saint-christophe-sur-guiers",
+   "name": "La Ruchère (Saint Christophe sur Guiers)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.4085,
+   "lon": 5.7968,
+   "nfx": "la-ruchere-saint-christophe-sur-guiers"
+  },
+  {
+   "id": "nf-lans-en-vercors",
+   "name": "Lans en Vercors",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.0979,
+   "lon": 5.6043,
+   "nfx": "lans-en-vercors"
+  },
+  {
+   "id": "nf-le-barioz",
+   "name": "Le Barioz",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.3247,
+   "lon": 6.0474,
+   "alt": 1700,
+   "nfx": "le-barioz"
+  },
+  {
+   "id": "nf-le-desert-d-entremont",
+   "name": "Le Désert d'Entremont",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.4665,
+   "lon": 5.8634,
+   "nfx": "le-desert-d-entremont"
+  },
+  {
+   "id": "nf-le-grand-bornand",
+   "name": "Le Grand-Bornand",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.965,
+   "lon": 6.47,
+   "nfx": "le-grand-bornand"
+  },
+  {
+   "id": "nf-le-saleve",
+   "name": "Le Salève",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.1231,
+   "lon": 6.2053,
+   "nfx": "le-saleve"
+  },
+  {
+   "id": "nf-le-semnoz",
+   "name": "Le Semnoz",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.7934,
+   "lon": 6.102,
+   "nfx": "le-semnoz"
+  },
+  {
+   "id": "nf-les-confins-la-clusaz",
+   "name": "Les Confins - La Clusaz",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.9199,
+   "lon": 6.4785,
+   "alt": 1420,
+   "nfx": "les-confins-la-clusaz"
+  },
+  {
+   "id": "nf-les-contamines-montjoie",
+   "name": "Les Contamines Montjoie",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.8079,
+   "lon": 6.726,
+   "nfx": "les-contamines-montjoie"
+  },
+  {
+   "id": "nf-les-coulmes",
+   "name": "Les Coulmes",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 45.1303,
+   "lon": 5.4343,
+   "nfx": "les-coulmes"
+  },
+  {
+   "id": "nf-plateau-des-glieres",
+   "name": "Les Glières",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.9636,
+   "lon": 6.3275,
+   "alt": 1450,
+   "nfx": "plateau-des-glieres"
+  },
+  {
+   "id": "nf-les-moises",
+   "name": "Les Moises",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.2682,
+   "lon": 6.4649,
+   "alt": 1539,
+   "nfx": "les-moises"
+  },
+  {
+   "id": "nf-les-saisies",
+   "name": "Les Saisies",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.758,
+   "lon": 6.533,
+   "nfx": "les-saisies"
+  },
+  {
+   "id": "nf-les-signaraux-la-motte-d-aveillan",
+   "name": "Les Signaraux (La Motte d'Aveillan)",
+   "massif": "Alpes du Nord",
+   "region": "Isère",
+   "lat": 44.9343,
+   "lon": 5.7383,
+   "nfx": "les-signaraux-la-motte-d-aveillan"
+  },
+  {
+   "id": "nf-lus-la-jarjatte",
+   "name": "Lus la Jarjatte",
+   "massif": "Alpes du Nord",
+   "region": "Drôme",
+   "lat": 44.6761,
+   "lon": 5.7568,
+   "alt": 1521,
+   "nfx": "lus-la-jarjatte"
+  },
+  {
+   "id": "nf-megeve",
+   "name": "Megève",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.8368,
+   "lon": 6.6415,
+   "alt": 1383,
+   "nfx": "megeve"
+  },
+  {
+   "id": "nf-domaine-vallee-de-la-manche",
+   "name": "Morzine - Vallée de la Manche",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.18,
+   "lon": 6.7091,
+   "nfx": "domaine-vallee-de-la-manche"
+  },
+  {
+   "id": "nf-naves",
+   "name": "Nâves",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.5534,
+   "lon": 6.5316,
+   "alt": 2080,
+   "nfx": "naves"
+  },
+  {
+   "id": "nf-peisey-vallandry",
+   "name": "Peisey-Vallandry",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.5295,
+   "lon": 6.7833,
+   "alt": 1450,
+   "nfx": "peisey-vallandry"
+  },
+  {
+   "id": "nf-les-brasses-plaine-joux-ski-nordique",
+   "name": "Plaine Joux les Brasses",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.1977,
+   "lon": 6.463,
+   "alt": 1250,
+   "nfx": "les-brasses-plaine-joux-ski-nordique"
+  },
+  {
+   "id": "nf-pralognan-la-vanoise",
+   "name": "Pralognan-la-Vanoise",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.3785,
+   "lon": 6.7216,
+   "alt": 1700,
+   "nfx": "pralognan-la-vanoise"
+  },
+  {
+   "id": "nf-praz-de-lys-sommand",
+   "name": "Praz de Lys Sommand",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 46.135,
+   "lon": 6.585,
+   "nfx": "praz-de-lys-sommand"
+  },
+  {
+   "id": "nf-savoie-grand-revard",
+   "name": "Savoie Grand Revard",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.6477,
+   "lon": 5.9855,
+   "alt": 1400,
+   "nfx": "savoie-grand-revard"
+  },
+  {
+   "id": "nf-domaine-nordique-du-val-d-ambin-val-cenis-bramans",
+   "name": "Val d’Ambin – Val Cenis Bramans",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.2199,
+   "lon": 6.8063,
+   "nfx": "domaine-nordique-du-val-d-ambin-val-cenis-bramans"
+  },
+  {
+   "id": "nf-valloire",
+   "name": "Valloire",
+   "massif": "Alpes du Nord",
+   "region": "Savoie",
+   "lat": 45.166,
+   "lon": 6.43,
+   "nfx": "valloire"
+  },
+  {
+   "id": "nf-vallee-de-chamonix-mont-blanc-argentiere-chamonix-vallorcine",
+   "name": "Vallée de Chamonix Mont Blanc (Argentière, Chamonix, Vallorcine)",
+   "massif": "Alpes du Nord",
+   "region": "Haute-Savoie",
+   "lat": 45.9281,
+   "lon": 6.876,
+   "nfx": "vallee-de-chamonix-mont-blanc-argentiere-chamonix-vallorcine"
+  },
+  {
+   "id": "nf-ancelle",
+   "name": "Ancelle",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.6186,
+   "lon": 6.2096,
+   "nfx": "ancelle"
+  },
+  {
+   "id": "nf-barcelonnette",
+   "name": "Barcelonnette",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-de-Haute-Provence",
+   "lat": 44.3802,
+   "lon": 6.6264,
+   "nfx": "barcelonnette"
+  },
+  {
+   "id": "nf-beuil-valberg",
+   "name": "Beuil-Valberg",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-Maritimes",
+   "lat": 44.0896,
+   "lon": 6.9685,
+   "nfx": "beuil-valberg"
+  },
+  {
+   "id": "nf-cervieres-col-d-izoard",
+   "name": "Cervières - Col d'Izoard",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.869,
+   "lon": 6.7239,
+   "alt": 1640,
+   "nfx": "cervieres-col-d-izoard"
+  },
+  {
+   "id": "nf-crevoux",
+   "name": "Crévoux",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.5476,
+   "lon": 6.6257,
+   "nfx": "crevoux"
+  },
+  {
+   "id": "nf-devoluy",
+   "name": "Dévoluy",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.6796,
+   "lon": 5.9255,
+   "nfx": "devoluy"
+  },
+  {
+   "id": "nf-freissinieres",
+   "name": "Freissinières",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.752,
+   "lon": 6.536,
+   "nfx": "freissinieres"
+  },
+  {
+   "id": "nf-gap-bayard",
+   "name": "Gap-Bayard",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.6213,
+   "lon": 6.0841,
+   "nfx": "gap-bayard"
+  },
+  {
+   "id": "nf-greolieres-les-neiges",
+   "name": "Gréolières-Les-Neiges",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-Maritimes",
+   "lat": 43.8318,
+   "lon": 6.9516,
+   "nfx": "greolieres-les-neiges"
+  },
+  {
+   "id": "nf-haut-champsaur",
+   "name": "Haut Champsaur",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.6803,
+   "lon": 6.3188,
+   "nfx": "haut-champsaur"
+  },
+  {
+   "id": "nf-la-colle-saint-michel",
+   "name": "La Colle Saint Michel",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-de-Haute-Provence",
+   "lat": 44.0472,
+   "lon": 6.5939,
+   "nfx": "la-colle-saint-michel"
+  },
+  {
+   "id": "nf-la-draye",
+   "name": "La Draye",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.4982,
+   "lon": 6.475,
+   "nfx": "la-draye"
+  },
+  {
+   "id": "nf-le-boreon",
+   "name": "Le Boréon",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-Maritimes",
+   "lat": 44.1133,
+   "lon": 7.289,
+   "nfx": "le-boreon"
+  },
+  {
+   "id": "nf-le-fanget",
+   "name": "Le Fanget",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-de-Haute-Provence",
+   "lat": 44.3279,
+   "lon": 6.3271,
+   "nfx": "le-fanget"
+  },
+  {
+   "id": "nf-nevache",
+   "name": "Nevache",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 45.0168,
+   "lon": 6.6316,
+   "alt": 1594,
+   "nfx": "nevache"
+  },
+  {
+   "id": "nf-puy-saint-vincent",
+   "name": "Puy Saint Vincent",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.8111,
+   "lon": 6.4938,
+   "alt": 1800,
+   "nfx": "puy-saint-vincent"
+  },
+  {
+   "id": "nf-queyras-arvieux-ceillac-molines-st-veran-abries",
+   "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.7955,
+   "lon": 6.7235,
+   "nfx": "queyras-arvieux-ceillac-molines-st-veran-abries"
+  },
+  {
+   "id": "nf-ratery",
+   "name": "Ratery",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-de-Haute-Provence",
+   "lat": 44.1872,
+   "lon": 6.6525,
+   "nfx": "ratery"
+  },
+  {
+   "id": "nf-reallon",
+   "name": "Réallon",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.6149,
+   "lon": 6.3337,
+   "nfx": "reallon"
+  },
+  {
+   "id": "nf-saint-paul-sur-ubaye-larche",
+   "name": "Saint-Paul-sur-Ubaye - Larche",
+   "massif": "Alpes du Sud",
+   "region": "Alpes-de-Haute-Provence",
+   "lat": 44.4499,
+   "lon": 6.848,
+   "alt": 1697,
+   "nfx": "saint-paul-sur-ubaye-larche"
+  },
+  {
+   "id": "nf-serre-chevalier",
+   "name": "Serre Chevalier",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.9747,
+   "lon": 6.5022,
+   "nfx": "serre-chevalier"
+  },
+  {
+   "id": "nf-val-des-pres",
+   "name": "Val des Prés",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.9301,
+   "lon": 6.6824,
+   "nfx": "val-des-pres"
+  },
+  {
+   "id": "nf-valgaudemar",
+   "name": "Valgaudemar",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.8172,
+   "lon": 6.194,
+   "nfx": "valgaudemar"
+  },
+  {
+   "id": "nf-vallouise",
+   "name": "Vallouise",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.8398,
+   "lon": 6.4918,
+   "alt": 1200,
+   "nfx": "vallouise"
+  },
+  {
+   "id": "nf-villar-saint-pancrace",
+   "name": "Villar Saint Pancrace",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 44.8703,
+   "lon": 6.6282,
+   "nfx": "villar-saint-pancrace"
+  },
+  {
+   "id": "nf-villar-d-arene",
+   "name": "Villar d'Arene",
+   "massif": "Alpes du Sud",
+   "region": "Hautes-Alpes",
+   "lat": 45.0308,
+   "lon": 6.3632,
+   "nfx": "villar-d-arene"
+  },
+  {
+   "id": "nf-le-chioula",
+   "name": "Chioula",
+   "massif": "Pyrénées",
+   "region": "Ariège",
+   "lat": 42.7563,
+   "lon": 1.841,
+   "nfx": "le-chioula"
+  },
+  {
+   "id": "nf-col-de-la-llose",
+   "name": "Col de la Llose",
+   "massif": "Pyrénées",
+   "region": "Pyrénées-Orientales",
+   "lat": 42.5356,
+   "lon": 2.142,
+   "nfx": "col-de-la-llose"
+  },
+  {
+   "id": "nf-font-romeu-pyrenees-2000-font-romeu",
+   "name": "Font-Romeu Pyrénées 2000, Font-Romeu",
+   "massif": "Pyrénées",
+   "region": "Pyrénées-Orientales",
+   "lat": 42.5342,
+   "lon": 2.0423,
+   "nfx": "font-romeu-pyrenees-2000-font-romeu"
+  },
+  {
+   "id": "nf-mijanes",
+   "name": "Mijanès",
+   "massif": "Pyrénées",
+   "region": "Ariège",
+   "lat": 42.7306,
+   "lon": 2.0568,
+   "nfx": "mijanes"
+  },
+  {
+   "id": "nf-plateau-de-beille",
+   "name": "Plateau de Beille",
+   "massif": "Pyrénées",
+   "region": "Ariège",
+   "lat": 42.7219,
+   "lon": 1.6879,
+   "alt": 1800,
+   "nfx": "plateau-de-beille"
+  },
+  {
+   "id": "nf-bagenelles",
+   "name": "Bagenelles",
+   "massif": "Vosges",
+   "region": "Haut-Rhin",
+   "lat": 48.1932,
+   "lon": 7.114,
+   "nfx": "bagenelles"
+  },
+  {
+   "id": "nf-ballon-d-alsace",
+   "name": "Ballon d'Alsace",
+   "massif": "Vosges",
+   "region": "Territoire de Belfort",
+   "lat": 47.8193,
+   "lon": 6.8346,
+   "nfx": "ballon-d-alsace"
+  },
+  {
+   "id": "nf-champ-du-feu",
+   "name": "Champ du feu",
+   "massif": "Vosges",
+   "region": "Bas-Rhin",
+   "lat": 48.3945,
+   "lon": 7.2691,
+   "nfx": "champ-du-feu"
+  },
+  {
+   "id": "nf-gerardmer",
+   "name": "Gérardmer",
+   "massif": "Vosges",
+   "region": "Vosges",
+   "lat": 48.0501,
+   "lon": 6.8748,
+   "nfx": "gerardmer"
+  },
+  {
+   "id": "nf-la-bresse-lispach",
+   "name": "La Bresse-Lispach",
+   "massif": "Vosges",
+   "region": "Vosges",
+   "lat": 48.0531,
+   "lon": 6.9471,
+   "alt": 1150,
+   "nfx": "la-bresse-lispach"
+  },
+  {
+   "id": "nf-lac-blanc",
+   "name": "Lac Blanc",
+   "massif": "Vosges",
+   "region": "Haut-Rhin",
+   "lat": 48.1367,
+   "lon": 7.0888,
+   "nfx": "lac-blanc"
+  },
+  {
+   "id": "nf-le-markstein",
+   "name": "Le Markstein",
+   "massif": "Vosges",
+   "region": "Haut-Rhin",
+   "lat": 47.9233,
+   "lon": 7.0322,
+   "nfx": "le-markstein"
+  },
+  {
+   "id": "nf-le-valtin-col-de-la-schlucht",
+   "name": "Le Valtin / Col de la Schlucht",
+   "massif": "Vosges",
+   "region": "Vosges",
+   "lat": 48.0643,
+   "lon": 7.0226,
+   "nfx": "le-valtin-col-de-la-schlucht"
+  },
+  {
+   "id": "nf-schnepfenried",
+   "name": "Schnepfenried",
+   "massif": "Vosges",
+   "region": "Haut-Rhin",
+   "lat": 47.9864,
+   "lon": 7.0487,
+   "nfx": "schnepfenried"
+  },
+  {
+   "id": "nf-site-nordique-des-trois-fours",
+   "name": "Site Nordique des Trois Fours",
+   "massif": "Vosges",
+   "region": "Haut-Rhin",
+   "lat": 48.052,
+   "lon": 7.0193,
+   "nfx": "site-nordique-des-trois-fours"
+  },
+  {
+   "id": "nf-xonrupt",
+   "name": "Xonrupt - Domaine du Poli - Fontaine Ferry",
+   "massif": "Vosges",
+   "region": "Vosges",
+   "lat": 48.0634,
+   "lon": 6.9134,
+   "nfx": "xonrupt"
+  },
+  {
+   "id": "nf-bleymard-mont-lozere",
+   "name": "Bleymard Mont Lozère",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.4239,
+   "lon": 3.7686,
+   "nfx": "bleymard-mont-lozere"
+  },
+  {
+   "id": "nf-bonnecombe",
+   "name": "Bonnecombe",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.5595,
+   "lon": 3.1265,
+   "nfx": "bonnecombe"
+  },
+  {
+   "id": "nf-brameloup",
+   "name": "Brameloup",
+   "massif": "Massif central",
+   "region": "Aveyron",
+   "lat": 44.5841,
+   "lon": 3.0181,
+   "nfx": "brameloup"
+  },
+  {
+   "id": "nf-col-de-la-loge",
+   "name": "Col de la Loge",
+   "massif": "Massif central",
+   "region": "Loire",
+   "lat": 45.7427,
+   "lon": 3.779,
+   "nfx": "col-de-la-loge"
+  },
+  {
+   "id": "nf-cretes-du-forez",
+   "name": "Cretes du Forez",
+   "massif": "Massif central",
+   "region": "Loire",
+   "lat": 45.7,
+   "lon": 3.83,
+   "nfx": "cretes-du-forez"
+  },
+  {
+   "id": "nf-la-baraque-des-bouviers",
+   "name": "La Baraque des Bouviers",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.628,
+   "lon": 3.62,
+   "nfx": "la-baraque-des-bouviers"
+  },
+  {
+   "id": "nf-la-chavade-bel-air",
+   "name": "La Chavade",
+   "massif": "Massif central",
+   "region": "Ardèche",
+   "lat": 44.678,
+   "lon": 4.0252,
+   "alt": 1380,
+   "nfx": "la-chavade-bel-air"
+  },
+  {
+   "id": "nf-laguiole",
+   "name": "Laguiole",
+   "massif": "Massif central",
+   "region": "Aveyron",
+   "lat": 44.71,
+   "lon": 2.94,
+   "nfx": "laguiole"
+  },
+  {
+   "id": "nf-laubert-plateau-du-roy",
+   "name": "Laubert Plateau du Roy",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.6109,
+   "lon": 3.5737,
+   "nfx": "laubert-plateau-du-roy"
+  },
+  {
+   "id": "nf-le-mas-de-la-barque",
+   "name": "Le Mas de la Barque",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.36,
+   "lon": 3.86,
+   "nfx": "le-mas-de-la-barque"
+  },
+  {
+   "id": "nf-les-estables-mezenc",
+   "name": "Les Estables - Mezenc",
+   "massif": "Massif central",
+   "region": "Haute-Loire",
+   "lat": 44.9134,
+   "lon": 4.1692,
+   "nfx": "les-estables-mezenc"
+  },
+  {
+   "id": "nf-meygal",
+   "name": "Meygal",
+   "massif": "Massif central",
+   "region": "Haute-Loire",
+   "lat": 45.0714,
+   "lon": 4.1283,
+   "nfx": "meygal"
+  },
+  {
+   "id": "nf-montoncel",
+   "name": "Montoncel",
+   "massif": "Massif central",
+   "region": "Puy-de-Dôme",
+   "lat": 45.975,
+   "lon": 3.7,
+   "nfx": "montoncel"
+  },
+  {
+   "id": "nf-monts-du-pilat",
+   "name": "Monts du Pilat",
+   "massif": "Massif central",
+   "region": "Loire",
+   "lat": 45.3676,
+   "lon": 4.5274,
+   "nfx": "monts-du-pilat"
+  },
+  {
+   "id": "nf-nasbinals-fer-a-cheval",
+   "name": "Nasbinals - Fer à cheval",
+   "massif": "Massif central",
+   "region": "Lozère",
+   "lat": 44.66,
+   "lon": 3.045,
+   "nfx": "nasbinals-fer-a-cheval"
+  },
+  {
+   "id": "nf-pailherols-en-carlades",
+   "name": "Pailherols en Carladès",
+   "massif": "Massif central",
+   "region": "Cantal",
+   "lat": 44.9508,
+   "lon": 2.6846,
+   "nfx": "pailherols-en-carlades"
+  },
+  {
+   "id": "nf-parrot",
+   "name": "Parrot - Anzat-le-Luguet",
+   "massif": "Massif central",
+   "region": "Puy-de-Dôme",
+   "lat": 45.3548,
+   "lon": 2.9994,
+   "nfx": "parrot"
+  },
+  {
+   "id": "nf-pessade",
+   "name": "Pessade",
+   "massif": "Massif central",
+   "region": "Puy-de-Dôme",
+   "lat": 45.625,
+   "lon": 2.885,
+   "nfx": "pessade"
+  },
+  {
+   "id": "nf-prat-de-bouc",
+   "name": "Prat de Bouc",
+   "massif": "Massif central",
+   "region": "Cantal",
+   "lat": 45.053,
+   "lon": 2.7932,
+   "nfx": "prat-de-bouc"
+  },
+  {
+   "id": "nf-saint-urcize",
+   "name": "Saint-Urcize",
+   "massif": "Massif central",
+   "region": "Cantal",
+   "lat": 44.69,
+   "lon": 3.0,
+   "nfx": "saint-urcize"
+  }
+ ]
+}
