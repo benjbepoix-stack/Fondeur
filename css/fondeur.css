@@ -117,6 +117,7 @@
 .wax-card--empty strong { color: var(--text-3); }
 .bulletin { display: flex; flex-direction: column; gap: 10px; }
 .bulletin__head { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.bulletin__dates { margin-top: 2px; font-variant-numeric: tabular-nums; }
 .bulletin__sub { font-size: var(--fs-sm); font-weight: 800; margin: 4px 0 0; }
 .bulletin__summary { color: var(--text-2); font-size: var(--fs-sm); }
 .bulletin__message { margin: 0; padding: 10px 12px; border-radius: 14px; background: var(--surface-2); border-left: 3px solid var(--accent); font-size: var(--fs-sm); line-height: 1.45; white-space: pre-line; overflow-wrap: anywhere; }
