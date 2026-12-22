@@ -6,7 +6,7 @@
  * Glisse · widgets iPhone (app Scriptable, gratuite).
  *
  * Lit data/widget.json, recalculé par GitHub Actions avec le même calcul que
- * l'app (toutes les 30 min en saison). Toucher un widget ouvre la fiche de
+ * l'app (en saison : toutes les 5 min de 6 h à 11 h, puis toutes les heures). Toucher un widget ouvre la fiche de
  * la station (ou les courses) dans Glisse.
  *
  * Paramètre du widget (appui long sur le widget > Modifier le widget > Parameter) :
@@ -82,7 +82,7 @@ async function loadData() {
   const fm = FileManager.local();
   const path = fm.joinPath(fm.documentsDirectory(), 'glisse-widget.json');
   try {
-    const req = new Request(`${DATA_URL}?t=${Math.floor(Date.now() / 600000)}`);
+    const req = new Request(`${DATA_URL}?t=${Math.floor(Date.now() / 300000)}`);
     req.timeoutInterval = 15;
     const data = await req.loadJSON();
     if (!data || !Array.isArray(data.stations)) throw new Error('format');
@@ -130,12 +130,19 @@ function chip(parent, str, bg, fg = C.text) {
   return c;
 }
 
+/** Données recalculées toutes les 5 min de 6 h à 11 h, puis toutes les heures : on suit le même rythme
+ *  (iOS reste seul juge de l'heure réelle de rafraîchissement). */
+function nextRefresh() {
+  const h = new Date().getHours();
+  return new Date(Date.now() + (h >= 6 && h < 11 ? 5 : 30) * 60 * 1000);
+}
+
 function newWidget(url) {
   const w = new ListWidget();
   w.backgroundColor = C.bg;
   w.setPadding(14, 15, 14, 15);
   if (url) w.url = url;
-  w.refreshAfterDate = new Date(Date.now() + 30 * 60 * 1000);
+  w.refreshAfterDate = nextRefresh();
   return w;
 }
 
@@ -297,7 +304,7 @@ function circularWidget(data, s, mode) {
   const w = new ListWidget();
   w.addAccessoryWidgetBackground = true;
   w.url = stationUrl(s);
-  w.refreshAfterDate = new Date(Date.now() + 30 * 60 * 1000);
+  w.refreshAfterDate = nextRefresh();
   const value = mode === 'regel' ? deg(s.tMin) : mode === 'fart' ? (s.waxAm ? s.waxAm.name.split(' ')[0] : '—') : String(s.score);
   const caption = mode === 'regel' ? 'regel' : mode === 'fart' ? 'fart' : 'note';
   const top = row(w);
@@ -314,7 +321,7 @@ function circularWidget(data, s, mode) {
 function rectangularWidget(data, s, list) {
   const w = new ListWidget();
   w.url = stationUrl(s);
-  w.refreshAfterDate = new Date(Date.now() + 30 * 60 * 1000);
+  w.refreshAfterDate = nextRefresh();
   text(w, `Glisse · depuis ${data.origin}`, 11, { color: Color.white() });
   text(w, `${shortName(s)} ${s.score} · ${travel(s.minutes)}`, 14, { weight: 'bold', color: Color.white() });
   text(w, list.filter(x => x.id !== s.id).slice(0, 2).map(x => `${shortName(x)} ${x.score}`).join(' · ') || data.summary, 11.5, { color: Color.white(), scale: 0.6 });

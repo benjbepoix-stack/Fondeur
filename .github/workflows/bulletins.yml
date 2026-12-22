@@ -4,8 +4,17 @@
 name: Bulletins nordiques
 on:
   schedule:
-    - cron: "7,37 4-20 * 11,12,1,2,3,4 *"   # en saison : toutes les 30 min de 5 h à 22 h (heure d'hiver)
-    - cron: "17 5 * 5-10 *"                  # hors saison : une fois par jour
+    # En saison (novembre à avril), heure de Paris (hiver comme été) :
+    # toutes les 5 min de 6 h à 11 h, puis toutes les heures.
+    # GitHub laisse tomber une bonne partie des déclenchements programmés : le matin, la
+    # première exécution qui part reste donc en route et relève elle-même toutes les 5 min
+    # jusqu'à 11 h (voir « Relever et publier ») ; les déclenchements suivants servent de relais.
+    - cron: "*/5 6-10 * 11,12,1-4 *"
+      timezone: "Europe/Paris"
+    - cron: "7 0-5,11-23 * 11,12,1-4 *"
+      timezone: "Europe/Paris"
+    - cron: "17 7 * 5-10 *"                  # hors saison : une fois par jour
+      timezone: "Europe/Paris"
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,37 +24,40 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 330   # la boucle du matin dure au plus de 6 h à 11 h
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Relever les bulletins
-        run: python3 tools/fetch_bulletins.py
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Données des widgets
-        # Même calcul que l'app (modules js/core) ; un échec météo ne bloque pas les bulletins.
-        continue-on-error: true
+      - name: Relever et publier
+        # Un relevé = bulletins + données des widgets (même calcul que l'app, modules js/core ;
+        # un échec météo ne bloque pas les bulletins), puis commit à chaque relevé réussi (même si
+        # le contenu est identique au précédent) : la date « relevés le... » affichée dans l'app et
+        # les widgets doit refléter la dernière vérification réussie, pas le dernier changement.
+        # Entre 6 h et 11 h (Paris), l'exécution enchaîne un relevé toutes les 5 min jusqu'à 11 h.
         env:
           TZ: Europe/Paris
-        run: node tools/build_widget.mjs
-      - name: Enregistrer le relevé
-        # Committe à chaque exécution réussie (même si le contenu est identique à la précédente) :
-        # la date « bulletins relevés le... » affichée dans l'app doit refléter la dernière
-        # vérification réussie, pas le dernier changement constaté — sinon elle peut dater de
-        # plusieurs jours hors saison alors que les bulletins ont bien été revérifiés entre-temps.
         run: |
-          git add -N data/widget.json 2>/dev/null || true
-          git add -N data/bulletins-france.json 2>/dev/null || true
-          if git diff --quiet -- data/bulletins.json data/bulletins-france.json data/widget.json; then echo "Rien à committer."; exit 0; fi
           git config user.name "fondeur-bot"
           git config user.email "fondeur-bot@users.noreply.github.com"
-          git add data/bulletins.json
-          if [ -f data/bulletins-france.json ]; then git add data/bulletins-france.json; fi
-          if [ -f data/widget.json ]; then git add data/widget.json; fi
-          git commit -m "Bulletins nordiques $(date -u +%Y-%m-%dT%H:%MZ)"
-          git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
-          git push
+          matin() { h=$(date +%H); [ "${h#0}" -ge 6 ] && [ "${h#0}" -lt 11 ]; }
+          releve() {
+            if ! timeout 600 python3 tools/fetch_bulletins.py; then echo "::warning::Relevé des bulletins en échec"; return 1; fi
+            timeout 600 node tools/build_widget.mjs || echo "::warning::Données des widgets non recalculées"
+            git add -N data/widget.json data/bulletins-france.json 2>/dev/null || true
+            if git diff --quiet -- data/bulletins.json data/bulletins-france.json data/widget.json; then echo "Rien à committer."; return 0; fi
+            git add data/bulletins.json
+            for f in data/bulletins-france.json data/widget.json; do [ -f "$f" ] && git add "$f"; done
+            git commit -q -m "Bulletins nordiques $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull -q --rebase --autostash origin "${GITHUB_REF_NAME}" && git push -q
+          }
+          releve || { matin || exit 1; }
+          while matin; do
+            sleep $(( 300 - $(date +%s) % 300 ))
+            matin || break
+            releve || true
+          done

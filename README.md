@@ -9,7 +9,7 @@ HTML/CSS/JavaScript purs (modules ES), sans serveur, hébergement GitHub Pages.
 ## Données
 | Source | Contenu | Comment |
 |---|---|---|
-| Nordic France (carte explore.nordicfrance.fr) | **message des pisteurs**, pistes de fond ouvertes (état temps réel), hauteurs et qualité de neige, dernière chute | relevé par GitHub Actions toutes les 30 min en saison → `data/bulletins.json` (identifiant `nfx` de chaque site dans `data/stations.json`) |
+| Nordic France (carte explore.nordicfrance.fr) | **message des pisteurs**, pistes de fond ouvertes (état temps réel), hauteurs et qualité de neige, dernière chute | relevé par GitHub Actions en saison toutes les 5 min de 6 h à 11 h, puis toutes les heures → `data/bulletins.json` (identifiant `nfx` de chaque site dans `data/stations.json`) |
 | Suisse Tourisme | état des sites de ski de fond de Suisse romande | idem |
 | Open-Meteo | température, regel nocturne, neige fraîche, pluie, vent, hauteur de neige estimée, prévisions 5 jours, à l'altitude de chaque site | appelé depuis l'app (gratuit, sans clé) |
 | OSRM / OpenStreetMap | temps de trajet en voiture, carte | appelé depuis l'app |
