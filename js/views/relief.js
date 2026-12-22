@@ -14,14 +14,20 @@ const ATTRIB =
   'Relief <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen</a>, EU-DEM, SRTM';
 
 // Teintes hypsométriques (altitude en m -> couleur), lues au milieu de chaque tranche.
+// Entre 1000 et 2000 m (moyenne montagne, Jura), une teinte franche tous les 200 m :
+// jaune, orange, rouge, lie-de-vin, violet, pour lire les reliefs d'un coup d'œil.
 const STOPS = [
   [0, [104, 170, 98]],
   [500, [160, 200, 112]],
-  [1000, [226, 220, 132]],
-  [1500, [232, 176, 98]],
-  [2000, [196, 128, 82]],
-  [2500, [160, 110, 100]],
-  [3000, [178, 170, 170]],
+  [900, [208, 218, 118]],
+  [1000, [246, 230, 96]],
+  [1200, [248, 178, 58]],
+  [1400, [232, 112, 46]],
+  [1600, [196, 62, 52]],
+  [1800, [150, 44, 92]],
+  [2000, [112, 66, 150]],
+  [2500, [140, 124, 168]],
+  [3000, [178, 172, 178]],
   [3500, [228, 228, 232]],
   [4800, [255, 255, 255]]
 ];
@@ -39,14 +45,14 @@ function colorAt(h) {
   return STOPS[STOPS.length - 1][1];
 }
 
-// Palette précalculée par tranche ; une tranche sur deux légèrement assombrie pour
-// distinguer deux tranches voisines même sans regarder les courbes.
+// Palette précalculée par tranche ; une tranche sur deux assombrie pour distinguer deux
+// tranches voisines même sans regarder les courbes (plus nettement entre 1000 et 2000 m).
 const PALETTE = new Map();
 function bandColor(band) {
   let c = PALETTE.get(band);
   if (!c) {
     const base = colorAt(band * STEP + STEP / 2);
-    const k = band % 2 ? 0.92 : 1;
+    const k = band % 2 ? (band >= 10 && band < 20 ? 0.84 : 0.92) : 1;
     c = base.map(v => Math.round(v * k));
     PALETTE.set(band, c);
   }
@@ -137,7 +143,7 @@ function makeLayer(L) {
       return canvas;
     }
   });
-  return new Layer({ maxNativeZoom: NATIVE_MAX, maxZoom: 18, opacity: 0.62, attribution: ATTRIB, className: 'relief-layer' });
+  return new Layer({ maxNativeZoom: NATIVE_MAX, maxZoom: 18, opacity: 0.7, attribution: ATTRIB, className: 'relief-layer' });
 }
 
 /** Altitude (m) au point, depuis la tuile native la plus fine. */
