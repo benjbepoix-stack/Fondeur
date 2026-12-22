@@ -21,10 +21,18 @@ const OSRM = 'https://router.project-osrm.org/table/v1/driving/';
 
 const readJson = async path => JSON.parse(await readFile(new URL(path, ROOT), 'utf8'));
 
-async function getJson(url) {
-  const res = await fetch(url, { headers: { 'User-Agent': 'Glisse-widget/1.0 (+https://github.com/benjbepoix-stack/Fondeur)' }, signal: AbortSignal.timeout(30000) });
-  if (!res.ok) throw new Error(`${url.slice(0, 60)}… : HTTP ${res.status}`);
-  return res.json();
+async function getJson(url, { tries = 1, timeout = 30000 } = {}) {
+  for (let k = 1; ; k++) {
+    try {
+      const res = await fetch(url, { headers: { 'User-Agent': 'Glisse-widget/1.0 (+https://github.com/benjbepoix-stack/Fondeur)' }, signal: AbortSignal.timeout(timeout) });
+      if (!res.ok) throw new Error(`${url.slice(0, 60)}… : HTTP ${res.status}`);
+      return await res.json();
+    } catch (error) {
+      if (k >= tries) throw error;
+      console.warn(`[réseau] essai ${k}/${tries} en échec (${error.message}), nouvel essai…`);
+      await new Promise(r => setTimeout(r, 15000 * k));
+    }
+  }
 }
 
 /** Trajets depuis Ville-du-Pont (OSRM), repli à vol d'oiseau comme dans l'app. */
@@ -56,7 +64,8 @@ const round = n => (n === null || n === undefined ? null : Math.round(n));
 async function main() {
   const { stations } = await readJson('data/stations.json');
   const bulletins = await readJson('data/bulletins.json');
-  const raw = await getJson(buildUrl(stations));
+  // Open-Meteo refuse parfois les adresses partagées de GitHub : on réessaie avant d'abandonner.
+  const raw = await getJson(buildUrl(stations), { tries: 4, timeout: 60000 });
   const list = Array.isArray(raw) ? raw : [raw];
   const minutes = await routes(stations);
   const now = new Date();
