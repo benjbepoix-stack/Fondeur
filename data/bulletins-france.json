@@ -292,7 +292,7 @@
    "name": "Bellevaux - Les Mouilles",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bien chers fondeurs,\nun peu de neige mais pas de damage possible pour l'instant...\nLe Foyer de fond est ouvert de 9h à 17h uniquement pour le snack et bar.\nAu plaisir de vous accueillir",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -1269,7 +1269,7 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 6,
-   "xcTotal": 24,
+   "xcTotal": 23,
    "openTrails": [
     "La Bourgeoise",
     "Ilôt du lac",
@@ -3130,7 +3130,7 @@
   },
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
-   "open": true,
+   "open": false,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
@@ -3145,11 +3145,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 5,
-   "openTrails": [
-    "Piste d'initiation"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-saint-pancrace"
   },
   "xonrupt": {
@@ -3170,10 +3168,10 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 5,
+   "xcTotal": 3,
    "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-22T09:49:09+00:00"
+ "fetchedAt": "2026-12-22T09:54:04+00:00"
 }
