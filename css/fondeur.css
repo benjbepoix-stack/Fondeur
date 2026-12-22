@@ -485,3 +485,14 @@ body[data-view="map"] .map { height: calc(100dvh - var(--safe-top) - var(--topba
 .row__go { flex: none; color: var(--text-3); display: inline-flex; }
 .explore-list .row { animation: view-in var(--dur-slow) var(--ease-out) both; animation-delay: calc(var(--i, 0) * 30ms); }
 .fiche-tabs--2 .fiche-tabs__thumb { width: calc((100% - 12px) / 2); }
+
+/* Relief : bouton, légende des altitudes, lecture au toucher */
+.relief-toggle button { display: grid; place-items: center; width: 34px; height: 34px; background: #fff; color: #333; border: 0; cursor: pointer; }
+.relief-toggle button.is-on { background: var(--accent); color: #fff; }
+.relief-layer canvas { image-rendering: pixelated; }
+.relief-legend { width: min(240px, 60vw); padding: 6px 8px 4px; border-radius: 10px; background: color-mix(in srgb, #fff 88%, transparent); box-shadow: 0 1px 4px rgba(0, 0, 0, .2); font: 700 10px/1 -apple-system, "Segoe UI", sans-serif; color: #333; }
+.relief-legend__bar { display: flex; height: 8px; border-radius: 3px; overflow: hidden; }
+.relief-legend__bar i { flex: 1; }
+.relief-legend__ticks { position: relative; height: 12px; margin-top: 3px; }
+.relief-legend__ticks span { position: absolute; top: 0; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+.relief-pop .leaflet-popup-content { margin: 6px 10px; font-weight: 800; font-variant-numeric: tabular-nums; }

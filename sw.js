@@ -46,6 +46,7 @@ const PRECACHE_URLS = [
   'js/views/explore.js',
   'js/views/list.js',
   'js/views/map.js',
+  'js/views/relief.js',
   'js/views/station.js',
   'data/stations.json',
   'data/bulletins.json',
