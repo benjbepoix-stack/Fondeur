@@ -104,6 +104,16 @@ function countUp() {
   step();
 }
 
+/*
+ * « Ensuite » repart toujours de la 2e station quand le classement change ou
+ * quand on revient dans l'app : remplacer les cartes ne remet pas le défilement
+ * horizontal à zéro, et la rangée restait sur la 21e station sans qu'on le voie.
+ */
+let lastOrder = '';
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden && $('#ranking')) $('#ranking').scrollLeft = 0;
+});
+
 export function renderList(list, state) {
   const ready = list.filter(r => r.score !== null);
   $('#rankCount').textContent = list.length > 1 ? `${list.length - 1} station${list.length > 2 ? 's' : ''}` : '';
@@ -122,9 +132,11 @@ export function renderList(list, state) {
     return;
   }
   $('#best').innerHTML = answer(ready[0], state);
-  $('#ranking').innerHTML = list
-    .filter(r => r !== ready[0])
-    .map((r, i) => card(r, i + 2))
-    .join('');
+  const rest = list.filter(r => r !== ready[0]);
+  const deck = $('#ranking');
+  deck.innerHTML = rest.map((r, i) => card(r, i + 2)).join('');
+  const order = [ready[0], ...rest].map(r => r.station.id).join();
+  if (order !== lastOrder) deck.scrollLeft = 0;
+  lastOrder = order;
   syncReveal();
 }
