@@ -18,6 +18,8 @@
  */
 import { todayKey, fromKey } from './dates.js';
 
+/** Neige minimale supposée sous une piste déclarée ouverte (cm). */
+const OPEN_MIN_DEPTH = 20;
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const lerp = (x, x0, x1) => clamp((x - x0) / (x1 - x0));
 const daysAgo = iso => (iso ? Math.round((fromKey(todayKey()) - fromKey(iso)) / 86400000) : null);
@@ -48,8 +50,13 @@ export function computeScore(wx, b) {
   // Domaine ouvert : le relevé le plus haut est celui des pistes (le bas est souvent au foyer).
   const hasSnow = b?.live && b.snowMax !== null && b.snowMax !== undefined;
   const measured = hasSnow ? (b.open ? Number(b.snowMax) : (Number(b.snowMin || 0) + Number(b.snowMax)) / 2) : b?.live && b.snow ? b.snow : null;
-  const depth = measured ?? wx.depth ?? 0;
-  add('snow', 'Épaisseur de neige', 35 * lerp(depth, 5, 40), 35, measured !== null ? `${Math.round(depth)} cm mesurés par la station` : `${Math.round(depth)} cm estimés (modèle météo)`);
+  // Pistes déclarées ouvertes sans hauteur publiée (cas des bulletins suisses) : le modèle
+  // météo sous-estime souvent la neige damée, et une piste tracée en a au moins ~20 cm.
+  const tracksOpen = b?.live && ((b.source === 'fr' && b.xcOpen > 0) || (b.source === 'ch' && b.kmOpen > 0));
+  const model = wx.depth ?? 0;
+  const floored = measured === null && tracksOpen && model < OPEN_MIN_DEPTH;
+  const depth = measured ?? (floored ? OPEN_MIN_DEPTH : model);
+  add('snow', 'Épaisseur de neige', 35 * lerp(depth, 5, 40), 35, measured !== null ? `${Math.round(depth)} cm mesurés par la station` : floored ? `Pistes ouvertes : au moins ${OPEN_MIN_DEPTH} cm damés (modèle : ${Math.round(model)} cm)` : `${Math.round(depth)} cm estimés (modèle météo)`);
 
   // 2. Pistes ouvertes
   let closed = false;
@@ -106,7 +113,7 @@ export function computeScore(wx, b) {
   else if (score >= 50) [verdict, level] = ['Conditions correctes', 'mid'];
   else if (score >= 35) [verdict, level] = ['Conditions moyennes', 'mid'];
   else [verdict, level] = ['Conditions médiocres', 'bad'];
-  return { score, factors, verdict, level, depth: Math.round(depth), measured: measured !== null, closed };
+  return { score, factors, verdict, level, depth: Math.round(depth), measured: measured !== null, depthFloor: floored, closed };
 }
 
 /** +1 / −1 / 0 selon le ton du message des pisteurs. */
