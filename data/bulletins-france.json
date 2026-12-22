@@ -52,7 +52,7 @@
   "alpe-du-grand-serre": {
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3175,5 +3175,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-22T09:44:10+00:00"
+ "fetchedAt": "2026-12-22T09:49:09+00:00"
 }

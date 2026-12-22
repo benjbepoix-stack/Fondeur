@@ -379,13 +379,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 14,
    "openTrails": [
     "Maison Forestière",
     "Combe à la Manche",
     "Les Abrans",
-    "Le Fourmillier",
     "Les Avalanches"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000"
@@ -1211,5 +1210,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-22T09:40:56+00:00"
+ "fetchedAt": "2026-12-22T09:45:56+00:00"
 }
