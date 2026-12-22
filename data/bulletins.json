@@ -251,8 +251,8 @@
   },
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
-   "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Le domaine nordique des Hautes-Combes est ouvert ! Départ au niveau de Lajoux (village) et la Pesse (parking le Berbouiller) pour le ski de fond : plusieurs pistes ouvertes pour chacun de ces deux secteurs. Tous les parcours raquettes sont ouverts sur l'ensemble des villages !",
    "snowMin": 10.0,
    "snowMax": 60.0,
@@ -297,17 +297,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 0,
    "xcTotal": 30,
-   "openTrails": [
-    "La Mya",
-    "La Ramble",
-    "Liaison la Regarde d'en bas",
-    "Les Forêts Monts",
-    "Liaison La Burdine",
-    "La Combe à la Chèvre",
-    "Liaison La Regarde d'en haut"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes"
   },
   "foncine-le-haut": {
@@ -983,8 +975,8 @@
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
-   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
+   "summary": "4.1/18.4 km Classique, fermées · 4.1/18.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 4.1,
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
@@ -1215,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-22T16:31:28+00:00"
+ "fetchedAt": "2026-12-22T17:32:08+00:00"
 }
