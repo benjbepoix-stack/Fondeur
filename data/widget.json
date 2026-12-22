@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-22T09:14:10.187Z",
+ "generatedAt": "2026-12-22T09:19:06.508Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-22T09:10:53+00:00",
+ "bulletinsAt": "2026-12-22T09:15:53+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -517,7 +517,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 25,
+   "depth": 23,
    "measured": true,
    "fresh72": 30,
    "tMin": -2,

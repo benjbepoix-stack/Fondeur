@@ -213,16 +213,16 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Domaine fermé",
-   "message": "",
-   "snowMin": 20.0,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Les chutes de neige étant moins importantes que prévu, nous ne pourrons pas ouvrir les pistes de ski aujourd'hui. Nous attendons la fin des chutes de neige pour essayer de tracer.\nLe domaine est néanmoins ouvert et les pistes raquettes sont ouvertes.",
+   "snowMin": 15.0,
    "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Piste Ski",
      "alt": 1250,
-     "snow": 20.0,
-     "quality": "Damée"
+     "snow": 15.0,
+     "quality": "Poudreuse"
     },
     {
      "name": "Piste Raquettes",
@@ -231,11 +231,11 @@
      "quality": "Fraîche"
     }
    ],
-   "quality": "Damée",
+   "quality": "Poudreuse",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 30.0,
-   "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-21T10:46:55+00:00",
+   "snowUpdated": "2026-12-22",
+   "publishedAt": "2026-12-22T09:12:03+00:00",
    "updated": "2026-12-22",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1211,5 +1211,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-22T09:10:53+00:00"
+ "fetchedAt": "2026-12-22T09:15:53+00:00"
 }
