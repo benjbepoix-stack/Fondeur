@@ -270,7 +270,7 @@ body[data-view="map"] .map { height: calc(100dvh - var(--safe-top) - var(--topba
 /* Ensuite : cartes horizontales */
 .next { margin-top: 28px; }
 .next__head { display: flex; justify-content: space-between; margin-bottom: 10px; }
-.deck { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 calc(var(--gutter) * -1); padding: 2px var(--gutter) 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.deck { display: flex; gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--gutter); margin: 0 calc(var(--gutter) * -1); padding: 2px var(--gutter) 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
 .deck::-webkit-scrollbar { display: none; }
 .nx { flex: 0 0 138px; scroll-snap-align: start; display: flex; flex-direction: column; gap: 4px; padding: 12px 12px 14px; border-radius: 18px; background: var(--surface-solid); border: 1px solid var(--border); cursor: pointer; transition: transform var(--dur-fast) var(--ease), border-color var(--dur) var(--ease); }
 @media (hover: hover) { .nx:hover { border-color: var(--border-strong); } }
