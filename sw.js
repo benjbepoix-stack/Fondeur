@@ -7,7 +7,7 @@
  *   retomber sur la dernière copie (réseau faible en montagne) ;
  * - météo/trajet/tuiles (Open-Meteo, OSRM…) : réseau normal, hors service worker.
  */
-const CACHE = 'glisse-fondeur-v20';
+const CACHE = 'glisse-fondeur-v21';
 const DATA_TIMEOUT = 4000;
 
 const PRECACHE_URLS = [
@@ -46,6 +46,7 @@ const PRECACHE_URLS = [
   'js/views/explore.js',
   'js/views/list.js',
   'js/views/map.js',
+  'js/views/relief.js',
   'js/views/station.js',
   'data/stations.json',
   'data/bulletins.json',

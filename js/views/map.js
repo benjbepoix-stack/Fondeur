@@ -1,6 +1,7 @@
 /* Carte des stations (Leaflet + OpenStreetMap), chargée à la première ouverture. */
 import { esc } from '../core/utils.js';
 import { levelOf } from '../core/score.js';
+import { setupRelief } from './relief.js';
 
 const LEAFLET = 'https://unpkg.com/leaflet@1.9.4/dist/';
 let loading = null;
@@ -40,6 +41,7 @@ export async function renderMap(list, state) {
     map = L.map(host, { zoomControl: true, attributionControl: true }).setView([46.75, 6.3], 8);
     L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 16, attribution: '© OpenStreetMap' }).addTo(map);
     layer = L.layerGroup().addTo(map);
+    setupRelief(L, map);
   }
   setTimeout(() => map.invalidateSize(), 50);
   layer.clearLayers();
