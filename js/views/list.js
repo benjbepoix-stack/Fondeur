@@ -35,7 +35,7 @@ function answer(r, state) {
   const when = new Date().getHours() < 11 ? ' ce matin' : '';
   const lead = `${LEADS[state.prefs.sort] || LEADS.score}${state.prefs.sort === 'score' ? when : ''}${r.station.country === 'CH' ? ' · Suisse' : ''}`;
   const facts = [
-    `${r.depth} cm${r.measured ? '' : ' (estim.)'}`,
+    `${r.depthFloor ? '≥ ' : ''}${r.depth} cm${r.measured || r.depthFloor ? '' : ' (estim.)'}`,
     `${deg(r.wx.tMinNight)} cette nuit`,
     b?.live && b.source === 'fr' && b.xcTotal && b.xcOpen !== null && b.xcOpen !== undefined ? `${b.xcOpen}/${b.xcTotal} pistes ouvertes` : b?.live && b.kmTotal ? `${Math.round(b.kmOpen || 0)}/${Math.round(b.kmTotal)} km ouverts` : `${r.station.alt} m`
   ];

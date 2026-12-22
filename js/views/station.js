@@ -149,7 +149,7 @@ export function openStation(id) {
     conditions = `<p class="card__sub section">Météo en cours de chargement…</p>${webcamBlock(s, st.webcamsPage)}`;
   } else {
     const kpis = [
-      kpi(`${r.depth} cm`, r.measured ? 'neige mesurée' : 'neige estimée'),
+      kpi(`${r.depthFloor ? '≥ ' : ''}${r.depth} cm`, r.measured ? 'neige mesurée' : r.depthFloor ? 'pistes ouvertes' : 'neige estimée'),
       kpi(`+${wx.fresh72} cm`, `frais sur 72 h`),
       kpi(fmtTemp(wx.tMinNight).replace(' °C', '°'), wx.tMinNight <= -1 ? 'regel cette nuit' : 'pas de regel'),
       kpi(fmtTemp(wx.tMaxToday).replace(' °C', '°'), wx.tMaxToday > 4 ? 'max · neige molle' : 'max du jour'),
