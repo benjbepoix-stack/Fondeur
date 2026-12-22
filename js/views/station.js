@@ -6,7 +6,7 @@ import { fmtTemp } from '../core/score.js';
 import { waxFor } from '../core/wax.js';
 import { weatherLabel } from '../services/weather.js';
 import { durationLabel } from '../services/routes.js';
-import { directionsUrl, shortDate, favButton } from './common.js';
+import { directionsUrl, shortDate, stampLabel, favButton } from './common.js';
 import { rows, getState } from '../main.js';
 
 const dayName = (iso, i) => (i === 0 ? 'Auj.' : new Date(`${iso}T12:00:00`).toLocaleDateString('fr-FR', { weekday: 'short' }).replace('.', ''));
@@ -39,7 +39,15 @@ function waxBlock(wx) {
   </section>`;
 }
 
-export function bulletinBlock(r) {
+/** « Paru hier 16:41 · Mis à jour aujourd’hui 07:00 » sous le titre du bulletin. */
+function datesLine(b, fetchedAt) {
+  const paru = b.publishedAt ? stampLabel(b.publishedAt) : b.snowUpdated ? shortDate(b.snowUpdated) : '';
+  const maj = fetchedAt ? stampLabel(fetchedAt) : '';
+  const parts = [paru && `Paru ${paru}`, maj && `Mis à jour ${maj}`].filter(Boolean);
+  return parts.length ? `<p class="card__sub bulletin__dates">${esc(parts.join(' · '))}</p>` : '';
+}
+
+export function bulletinBlock(r, fetchedAt = getState().bulletins?.fetchedAt) {
   const b = r.bulletin;
   const s = r.station;
   if (!b) {
@@ -49,6 +57,7 @@ export function bulletinBlock(r) {
   }
   if (b.source === 'ch') {
     return `<section class="section card bulletin"><header class="bulletin__head"><h3 class="card__title">Bulletin Suisse Tourisme</h3>${b.live ? '<span class="level is-good">En saison</span>' : '<span class="level is-none">Hors saison</span>'}</header>
+      ${datesLine({}, fetchedAt)}
       <p class="bulletin__summary">${esc(b.summary || '—')}</p>
       <a class="btn btn--soft btn--sm" href="${esc(b.url || s.bulletin)}" target="_blank" rel="noopener">Bulletin détaillé</a></section>`;
   }
@@ -69,6 +78,7 @@ export function bulletinBlock(r) {
   );
   return `<section class="section card bulletin">
     <header class="bulletin__head"><h3 class="card__title">Bulletin des pisteurs</h3>${b.live ? `<span class="level ${b.open ? 'is-good' : 'is-bad'}">${b.open ? 'Ouvert' : 'Fermé'}</span>` : `<span class="level is-none">Pas mis à jour depuis ${b.age ?? '?'} j</span>`}</header>
+    ${datesLine(b, fetchedAt)}
     ${message}
     <dl class="facts">${facts.map(([k, v]) => `<div class="fact"><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>
     ${trails}

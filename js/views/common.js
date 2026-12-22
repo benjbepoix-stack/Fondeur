@@ -20,6 +20,15 @@ export const flag = c => (c === 'CH' ? '🇨🇭' : '🇫🇷');
 
 export const shortDate = iso => (iso ? new Date(`${iso}T12:00:00`).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }).replace('.', '') : '—');
 
+/** « aujourd’hui 16:41 », « hier 07:00 » ou « 19 déc. 16:41 ». */
+export function stampLabel(at) {
+  const d = at instanceof Date ? at : new Date(at);
+  if (Number.isNaN(d.getTime())) return '';
+  const days = Math.round((new Date().setHours(0, 0, 0, 0) - new Date(d).setHours(0, 0, 0, 0)) / 86400000);
+  const day = days === 0 ? 'aujourd’hui' : days === 1 ? 'hier' : d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }).replace('.', '');
+  return `${day} ${d.toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit' })}`;
+}
+
 /** Bouton étoile (favori). */
 export function favButton(id, extra = '') {
   const on = isFavorite(id);

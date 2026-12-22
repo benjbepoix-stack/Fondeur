@@ -113,6 +113,8 @@ def parse_domain(page, rt):
     fall_cm = re.search(r"-\s*(\d+)\s*cm", fall_txt)
     # Date des relevés de neige (dans les données de la page, pas dans le HTML visible).
     stamps = sorted(re.findall(r'updated_at:"(\d{4}-\d{2}-\d{2})T', page))
+    # Parution du bulletin : heure de la dernière saisie de la station (la carte ne date pas le message).
+    published = sorted(re.findall(r'updated_at:"(\d{4}-\d{2}-\d{2}T[\d:]+(?:\+00:00|Z)?)"', page))
 
     # Pistes de ski nordique, par secteur, dans l'ordre de la page.
     by_name = {}
@@ -151,6 +153,7 @@ def parse_domain(page, rt):
         "lastSnowfall": iso_from_fr(fall_txt),
         "lastSnowfallCm": num(fall_cm.group(1)) if fall_cm else None,
         "snowUpdated": stamps[-1] if stamps else None,
+        "publishedAt": published[-1] if published else None,
         # « updated » = jour du relevé si la carte publie un état temps réel des pistes : c'est
         # l'information du jour (l'ancien widget renvoyait la date de la dernière saisie).
         "updated": today if known else (stamps[-1] if stamps else None),

@@ -90,7 +90,7 @@ export async function openSite(id) {
     <div class="segmented fiche-tabs fiche-tabs--2" role="tablist" aria-label="Volets de la fiche">${tabs
       .map(([key, label], i) => `<button type="button" role="tab" id="tab-${key}" aria-controls="panel-${key}" aria-selected="${i === 0}" data-panel-tab="${key}">${label}</button>`)
       .join('')}<span class="fiche-tabs__thumb" aria-hidden="true"></span></div>
-    <div class="fiche-panel" role="tabpanel" id="panel-bulletin" aria-labelledby="tab-bulletin">${bulletinBlock({ station, bulletin: b })}</div>
+    <div class="fiche-panel" role="tabpanel" id="panel-bulletin" aria-labelledby="tab-bulletin">${bulletinBlock({ station, bulletin: b }, data.bulletins?.fetchedAt)}</div>
     <div class="fiche-panel" role="tabpanel" id="panel-forecast" aria-labelledby="tab-forecast" hidden><p class="card__sub section">Prévisions en cours de chargement…</p></div>
     <div class="fiche-cta"><a class="btn btn--primary btn--lg btn--block" href="${esc(directionsUrl(s, origin))}" target="_blank" rel="noopener">Itinéraire${minutes ? ` · ≈ ${esc(durationLabel(minutes))}` : ''}</a></div>`;
   $('#stationContent').scrollTop = 0;
