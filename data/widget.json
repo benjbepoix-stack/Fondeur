@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T19:01:12.881Z",
+ "generatedAt": "2026-12-23T23:46:31.958Z",
  "origin": "Ville-du-Pont",
- "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-23T18:58:04+00:00",
+ "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
+ "bulletinsAt": "2026-12-23T23:43:42+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -10,26 +10,26 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 94,
+   "score": 93,
    "level": "good",
    "verdict": "Excellentes conditions",
    "depth": 65,
    "measured": true,
-   "fresh72": 13,
-   "tMin": -2,
-   "tMax": 0,
+   "fresh72": 10,
+   "tMin": -3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 10,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Bleu",
+    "color": "#2f84d1"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -43,21 +43,21 @@
    "verdict": "Excellentes conditions",
    "depth": 60,
    "measured": true,
-   "fresh72": 11,
-   "tMin": -1,
-   "tMax": 0,
+   "fresh72": 7,
+   "tMin": -2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 7,
    "xcTotal": 29,
    "minutes": 101,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -66,14 +66,14 @@
    "country": "FR",
    "region": "Doubs",
    "alt": 1000,
-   "score": 83,
+   "score": 78,
    "level": "good",
-   "verdict": "Excellentes conditions",
+   "verdict": "Très bonnes conditions",
    "depth": 50,
    "measured": true,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 9,
@@ -84,8 +84,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -94,14 +94,14 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1350,
-   "score": 79,
+   "score": 72,
    "level": "good",
    "verdict": "Très bonnes conditions",
    "depth": 30,
    "measured": true,
-   "fresh72": 14,
+   "fresh72": 12,
    "tMin": -2,
-   "tMax": 0,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 8,
@@ -112,8 +112,8 @@
     "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -122,26 +122,26 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1100,
-   "score": 64,
+   "score": 61,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
-   "fresh72": 16,
-   "tMin": 0,
-   "tMax": 0,
+   "fresh72": 11,
+   "tMin": -2,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 5,
    "xcTotal": 14,
    "minutes": 85,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -150,26 +150,26 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 61,
+   "score": 58,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 27,
    "measured": false,
-   "fresh72": 7,
+   "fresh72": 4,
    "tMin": -3,
-   "tMax": -2,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 88,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Bleu",
+    "color": "#2f84d1"
    },
    "waxPm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -178,14 +178,14 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1000,
-   "score": 60,
+   "score": 53,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
    "fresh72": 12,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 8,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 6,
@@ -201,19 +201,47 @@
    }
   },
   {
+   "id": "ch-vue-des-alpes-tête-de-ran",
+   "name": "Vue des Alpes · Tête de Ran",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1300,
+   "score": 52,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 2,
+   "tMin": -2,
+   "tMax": 4,
+   "kmOpen": 25,
+   "kmTotal": 49,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 59,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-1802",
    "name": "Giron 1000",
    "country": "FR",
    "region": "Ain",
    "alt": 1000,
-   "score": 58,
+   "score": 52,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
-   "fresh72": 9,
+   "fresh72": 8,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 4,
@@ -229,47 +257,19 @@
    }
   },
   {
-   "id": "ch-vue-des-alpes-tête-de-ran",
-   "name": "Vue des Alpes · Tête de Ran",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1300,
-   "score": 57,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": false,
-   "fresh72": 2,
-   "tMin": -2,
-   "tMax": -1,
-   "kmOpen": 25,
-   "kmTotal": 49,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 59,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
    "id": "ch-la-givrine-saint-cergue",
    "name": "La Givrine · Saint-Cergue",
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 41,
+   "score": 37,
    "level": "mid",
    "verdict": "Conditions moyennes",
-   "depth": 15,
+   "depth": 14,
    "measured": false,
-   "fresh72": 9,
-   "tMin": -1,
-   "tMax": 0,
+   "fresh72": 5,
+   "tMin": -2,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -280,8 +280,8 @@
     "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -290,54 +290,26 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 33,
+   "score": 28,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 10,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 4,
    "tMin": -1,
-   "tMax": 0,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 55,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "ch-les-cernets-les-verrières",
-   "name": "Les Cernets · Les Verrières",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1100,
-   "score": 26,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 5,
-   "measured": false,
-   "fresh72": 3,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 39,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -346,22 +318,22 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1050,
-   "score": 26,
+   "score": 23,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 7,
+   "depth": 5,
    "measured": false,
-   "fresh72": 7,
-   "tMin": 0,
-   "tMax": 1,
+   "fresh72": 4,
+   "tMin": -1,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 80,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -379,9 +351,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 10,
    "measured": true,
-   "fresh72": 5,
-   "tMin": 0,
-   "tMax": 1,
+   "fresh72": 4,
+   "tMin": -1,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -392,8 +364,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -407,9 +379,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 11,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 3,
    "tMin": -1,
-   "tMax": 0,
+   "tMax": 5,
    "kmOpen": 0,
    "kmTotal": 45,
    "xcOpen": null,
@@ -420,8 +392,8 @@
     "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -435,9 +407,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 20,
    "measured": true,
-   "fresh72": 8,
-   "tMin": 1,
-   "tMax": 2,
+   "fresh72": 5,
+   "tMin": 0,
+   "tMax": 8,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -461,11 +433,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 13,
+   "depth": 10,
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
-   "tMax": 0,
+   "tMax": 5,
    "kmOpen": 0,
    "kmTotal": 32,
    "xcOpen": null,
@@ -476,8 +448,8 @@
     "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -489,11 +461,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 8,
+   "depth": 7,
    "measured": false,
-   "fresh72": 8,
+   "fresh72": 6,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -519,21 +491,21 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 16,
    "measured": true,
-   "fresh72": 13,
-   "tMin": 0,
-   "tMax": 0,
+   "fresh72": 9,
+   "tMin": -1,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 17,
    "minutes": 80,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -545,11 +517,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 7,
+   "depth": 6,
    "measured": false,
-   "fresh72": 7,
+   "fresh72": 6,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -575,9 +547,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 12,
    "measured": true,
-   "fresh72": 16,
-   "tMin": 0,
-   "tMax": 1,
+   "fresh72": 11,
+   "tMin": -1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -601,23 +573,23 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
-   "fresh72": 16,
-   "tMin": -1,
-   "tMax": 0,
+   "fresh72": 12,
+   "tMin": -2,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 7,
    "minutes": 114,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -631,21 +603,21 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 38,
    "measured": true,
-   "fresh72": 13,
-   "tMin": -1,
-   "tMax": 0,
+   "fresh72": 10,
+   "tMin": -2,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 30,
    "minutes": 116,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -659,21 +631,21 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 8,
    "measured": false,
-   "fresh72": 14,
-   "tMin": 0,
-   "tMax": 1,
+   "fresh72": 12,
+   "tMin": -1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 5,
    "minutes": 158,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -687,9 +659,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": true,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -715,9 +687,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": true,
-   "fresh72": 3,
+   "fresh72": 2,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -728,8 +700,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -743,9 +715,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": true,
-   "fresh72": 4,
+   "fresh72": 3,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -772,8 +744,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 0,
-   "tMax": 1,
+   "tMin": -1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -784,8 +756,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -799,9 +771,9 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 3,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -812,8 +784,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -827,9 +799,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 2,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -840,8 +812,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -855,9 +827,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 3,
    "tMin": 1,
-   "tMax": 2,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -885,12 +857,40 @@
    "measured": true,
    "fresh72": 1,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 12,
    "minutes": 33,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-les-cernets-les-verrières",
+   "name": "Les Cernets · Les Verrières",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1100,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 4,
+   "measured": false,
+   "fresh72": 3,
+   "tMin": -1,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 39,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -911,9 +911,9 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 2,
-   "tMin": 1,
-   "tMax": 2,
+   "fresh72": 1,
+   "tMin": 0,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -939,9 +939,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 2,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -967,9 +967,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 2,
+   "fresh72": 1,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": 0,
    "kmTotal": 66,
    "xcOpen": null,
@@ -980,8 +980,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -995,9 +995,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": true,
-   "fresh72": 3,
+   "fresh72": 2,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1008,8 +1008,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -1024,8 +1024,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 2,
+   "tMin": 0,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1051,9 +1051,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 6,
+   "fresh72": 4,
    "tMin": 1,
-   "tMax": 2,
+   "tMax": 8,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1081,7 +1081,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": 0,
    "kmTotal": 44,
    "xcOpen": null,
@@ -1092,8 +1092,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -1105,11 +1105,11 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": -1,
-   "tMax": 0,
+   "tMax": 5,
    "kmOpen": 0,
    "kmTotal": 27,
    "xcOpen": null,
@@ -1120,8 +1120,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -1137,7 +1137,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -1163,9 +1163,9 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 5,
-   "tMin": 1,
-   "tMax": 2,
+   "fresh72": 4,
+   "tMin": 0,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1193,7 +1193,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 1,
+   "tMax": 6,
    "kmOpen": 0,
    "kmTotal": 19,
    "xcOpen": null,
@@ -1204,8 +1204,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -1221,40 +1221,12 @@
    "measured": false,
    "fresh72": 4,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 21,
    "minutes": 106,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-2185",
-   "name": "Les Crozets",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 900,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 3,
-   "tMin": 1,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 5,
-   "minutes": 117,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -1277,7 +1249,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 2,
+   "tMax": 7,
    "kmOpen": 0,
    "kmTotal": 49,
    "xcOpen": null,
@@ -1304,13 +1276,41 @@
    "depth": 0,
    "measured": false,
    "fresh72": 5,
-   "tMin": 1,
-   "tMax": 2,
+   "tMin": -1,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 3,
    "minutes": 144,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2185",
+   "name": "Les Crozets",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 900,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 3,
+   "tMin": 0,
+   "tMax": 7,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "minutes": 117,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
