@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T11:59:08.627Z",
+ "generatedAt": "2026-12-23T19:01:12.881Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-23T11:55:39+00:00",
+ "bulletinsAt": "2026-12-23T18:58:04+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -15,9 +15,9 @@
    "verdict": "Excellentes conditions",
    "depth": 65,
    "measured": true,
-   "fresh72": 16,
+   "fresh72": 13,
    "tMin": -2,
-   "tMax": -1,
+   "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 10,
@@ -26,34 +26,6 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-2066",
-   "name": "Hautes Combes du Jura",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1200,
-   "score": 87,
-   "level": "good",
-   "verdict": "Excellentes conditions",
-   "depth": 60,
-   "measured": true,
-   "fresh72": 16,
-   "tMin": -1,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 20,
-   "xcTotal": 30,
-   "minutes": 116,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -71,7 +43,7 @@
    "verdict": "Excellentes conditions",
    "depth": 60,
    "measured": true,
-   "fresh72": 13,
+   "fresh72": 11,
    "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
@@ -112,8 +84,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -127,7 +99,7 @@
    "verdict": "Très bonnes conditions",
    "depth": 30,
    "measured": true,
-   "fresh72": 19,
+   "fresh72": 14,
    "tMin": -2,
    "tMax": 0,
    "kmOpen": null,
@@ -145,34 +117,6 @@
    }
   },
   {
-   "id": "ch-le-marchairuz",
-   "name": "Le Marchairuz",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1440,
-   "score": 65,
-   "level": "good",
-   "verdict": "Très bonnes conditions",
-   "depth": 30,
-   "measured": false,
-   "fresh72": 10,
-   "tMin": -3,
-   "tMax": -2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 88,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   }
-  },
-  {
    "id": "fr-2161",
    "name": "Bellefontaine",
    "country": "FR",
@@ -183,7 +127,7 @@
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
-   "fresh72": 18,
+   "fresh72": 16,
    "tMin": 0,
    "tMax": 0,
    "kmOpen": null,
@@ -201,31 +145,31 @@
    }
   },
   {
-   "id": "fr-4774",
-   "name": "Chapelle-des-Bois",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1090,
-   "score": 63,
+   "id": "ch-le-marchairuz",
+   "name": "Le Marchairuz",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1440,
+   "score": 61,
    "level": "mid",
    "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": true,
-   "fresh72": 16,
-   "tMin": 0,
-   "tMax": 0,
+   "depth": 27,
+   "measured": false,
+   "fresh72": 7,
+   "tMin": -3,
+   "tMax": -2,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
-   "xcTotal": 17,
-   "minutes": 80,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 88,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    }
   },
   {
@@ -239,7 +183,7 @@
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
-   "fresh72": 13,
+   "fresh72": 12,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
@@ -247,6 +191,34 @@
    "xcOpen": 6,
    "xcTotal": 13,
    "minutes": 183,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1802",
+   "name": "Giron 1000",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1000,
+   "score": 58,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 9,
+   "tMin": 0,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 4,
+   "xcTotal": 14,
+   "minutes": 146,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -267,7 +239,7 @@
    "verdict": "Conditions correctes",
    "depth": 20,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 2,
    "tMin": -2,
    "tMax": -1,
    "kmOpen": 25,
@@ -285,45 +257,17 @@
    }
   },
   {
-   "id": "fr-1802",
-   "name": "Giron 1000",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1000,
-   "score": 57,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": false,
-   "fresh72": 10,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 4,
-   "xcTotal": 14,
-   "minutes": 146,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "ch-la-givrine-saint-cergue",
    "name": "La Givrine · Saint-Cergue",
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 45,
+   "score": 41,
    "level": "mid",
    "verdict": "Conditions moyennes",
-   "depth": 18,
+   "depth": 15,
    "measured": false,
-   "fresh72": 13,
+   "fresh72": 9,
    "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
@@ -346,10 +290,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 34,
+   "score": 33,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 11,
+   "depth": 10,
    "measured": false,
    "fresh72": 5,
    "tMin": -1,
@@ -366,34 +310,6 @@
    "waxPm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "ch-vallée-de-joux",
-   "name": "Vallée de Joux",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1050,
-   "score": 28,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 8,
-   "measured": false,
-   "fresh72": 7,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 80,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    }
   },
   {
@@ -425,6 +341,34 @@
    }
   },
   {
+   "id": "ch-vallée-de-joux",
+   "name": "Vallée de Joux",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1050,
+   "score": 26,
+   "level": "bad",
+   "verdict": "Conditions médiocres",
+   "depth": 7,
+   "measured": false,
+   "fresh72": 7,
+   "tMin": 0,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 80,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-4405",
    "name": "Les Fourgs · L'Herba",
    "country": "FR",
@@ -435,7 +379,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 10,
    "measured": true,
-   "fresh72": 6,
+   "fresh72": 5,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -461,11 +405,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 12,
+   "depth": 11,
    "measured": false,
    "fresh72": 4,
    "tMin": -1,
-   "tMax": 1,
+   "tMax": 0,
    "kmOpen": 0,
    "kmTotal": 45,
    "xcOpen": null,
@@ -517,7 +461,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 17,
+   "depth": 13,
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
@@ -545,7 +489,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 12,
+   "depth": 8,
    "measured": false,
    "fresh72": 8,
    "tMin": 0,
@@ -565,6 +509,34 @@
    }
   },
   {
+   "id": "fr-4774",
+   "name": "Chapelle-des-Bois",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1090,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 16,
+   "measured": true,
+   "fresh72": 13,
+   "tMin": 0,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 17,
+   "minutes": 80,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
    "id": "fr-1902",
    "name": "Lac des Rouges Truites · Le Bugnon",
    "country": "FR",
@@ -573,9 +545,9 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 10,
+   "depth": 7,
    "measured": false,
-   "fresh72": 8,
+   "fresh72": 7,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
@@ -603,7 +575,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 12,
    "measured": true,
-   "fresh72": 17,
+   "fresh72": 16,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -629,9 +601,9 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 12,
+   "depth": 10,
    "measured": false,
-   "fresh72": 19,
+   "fresh72": 16,
    "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
@@ -639,6 +611,34 @@
    "xcOpen": 0,
    "xcTotal": 7,
    "minutes": 114,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
+   "id": "fr-2066",
+   "name": "Hautes Combes du Jura",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1200,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 38,
+   "measured": true,
+   "fresh72": 13,
+   "tMin": -1,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 30,
+   "minutes": 116,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -657,11 +657,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 9,
+   "depth": 8,
    "measured": false,
-   "fresh72": 18,
+   "fresh72": 14,
    "tMin": 0,
-   "tMax": 0,
+   "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -913,7 +913,7 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 1,
-   "tMax": 3,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -1051,7 +1051,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 7,
+   "fresh72": 6,
    "tMin": 1,
    "tMax": 2,
    "kmOpen": null,
@@ -1217,7 +1217,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 4,
+   "depth": 3,
    "measured": false,
    "fresh72": 4,
    "tMin": 0,
