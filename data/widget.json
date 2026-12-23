@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-23T11:27:54.521Z",
+ "generatedAt": "2026-12-23T11:59:08.627Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-23T11:24:59+00:00",
+ "bulletinsAt": "2026-12-23T11:55:39+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -269,7 +269,7 @@
    "measured": false,
    "fresh72": 3,
    "tMin": -2,
-   "tMax": 0,
+   "tMax": -1,
    "kmOpen": 25,
    "kmTotal": 49,
    "xcOpen": null,
@@ -374,7 +374,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1050,
-   "score": 27,
+   "score": 28,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 8,
@@ -521,7 +521,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
-   "tMax": 1,
+   "tMax": 0,
    "kmOpen": 0,
    "kmTotal": 32,
    "xcOpen": null,
@@ -728,8 +728,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -913,7 +913,7 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 1,
-   "tMax": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -1092,8 +1092,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -1109,7 +1109,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
-   "tMax": 1,
+   "tMax": 0,
    "kmOpen": 0,
    "kmTotal": 27,
    "xcOpen": null,
@@ -1204,8 +1204,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {

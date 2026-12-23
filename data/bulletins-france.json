@@ -2098,7 +2098,7 @@
   },
   "les-estables-mezenc": {
    "name": "Les Estables - Mezenc",
-   "open": false,
+   "open": true,
    "status": "Ouvert",
    "message": "",
    "snowMin": null,
@@ -2113,9 +2113,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "Le Chier",
+    "La Source",
+    "Le Chemin de Ronde",
+    "Coste Belle",
+    "Les Boutières",
+    "Pas de tir Biathlon"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-estables-mezenc"
   },
   "les-moises": {
@@ -3263,5 +3270,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-23T11:27:53+00:00"
+ "fetchedAt": "2026-12-23T11:59:07+00:00"
 }
