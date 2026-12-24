@@ -1269,7 +1269,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nCe matin à 9h à Joux Plane : 3°\nCiel voilé",
+   "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nNordik park ouvert.\nCe matin à 9h à Joux Plane : 3°\nCiel voilé",
    "snowMin": 125.0,
    "snowMax": 125.0,
    "snowReports": [
@@ -3261,5 +3261,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T09:43:35+00:00"
+ "fetchedAt": "2026-12-24T09:48:40+00:00"
 }
