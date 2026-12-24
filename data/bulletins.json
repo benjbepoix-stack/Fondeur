@@ -973,11 +973,20 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
+  "Crans - Montana": {
+   "place": "Crans-Montana – Valais",
+   "noSeason": false,
+   "summary": "4.1/18.4 km Classique, fermées · 4.1/18.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 4.1,
+   "kmTotal": 18.4,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
+   "summary": "1.3/4.5 km Classique, bonnes · 1.3/4.5 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 1.3,
    "kmTotal": 4.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
@@ -990,15 +999,6 @@
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
-  "Crans - Montana": {
-   "place": "Crans-Montana – Valais",
-   "noSeason": false,
-   "summary": "4.1/18.4 km Classique, fermées · 4.1/18.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 4.1,
-   "kmTotal": 18.4,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
@@ -1217,5 +1217,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:45:48+00:00"
+ "fetchedAt": "2026-12-24T07:50:48+00:00"
 }
