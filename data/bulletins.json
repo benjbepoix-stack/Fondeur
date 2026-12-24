@@ -368,7 +368,7 @@
    "name": "Giron 1000",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "",
+   "message": "Le damage du jour a été effectué hier soir à la dameuse sur le même tracé que la veille afin de remettre la surface homogène des pistes. La raquette, le ski de rando sont toujours possibles. Le snowtubing et la piste de luge sont ouvertes",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1218,5 +1218,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T06:05:48+00:00"
+ "fetchedAt": "2026-12-24T06:10:47+00:00"
 }
