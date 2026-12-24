@@ -1920,7 +1920,7 @@
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
    "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 65.0,
    "snowMax": 65.0,
@@ -3023,5 +3023,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T06:58:42+00:00"
+ "fetchedAt": "2026-12-24T07:03:41+00:00"
 }
