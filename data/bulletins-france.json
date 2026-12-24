@@ -1267,7 +1267,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Seul le lac a pu être damé pour le moment mais les pistes sont ouvertes et praticables.\nCe matin à 9h à Joux Plane : 3°\nCiel voilé",
+   "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nCe matin à 9h à Joux Plane : 3°\nCiel voilé",
    "snowMin": 125.0,
    "snowMax": 125.0,
    "snowReports": [
@@ -2540,7 +2540,7 @@
    "name": "Domaine nordique Peisey-Vallandry",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Départ du centre nordique à skis. Il fait -4°C le 23/12/2026\nOuverture partielle du Cassinet",
+   "message": "Départ du centre nordique à skis. Il fait -6°C le 24/12/2026\nOuverture partielle du Cassinet\n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2560,7 +2560,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 7,
    "xcTotal": 14,
    "openTrails": [
     "Zone ludique",
@@ -2568,7 +2568,8 @@
     "Les dzirpes",
     "La Gouille",
     "Le Vigerand",
-    "Le Tumelet"
+    "Le Tumelet",
+    "Le Mône"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/peisey-vallandry"
   },
@@ -3247,5 +3248,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T08:48:42+00:00"
+ "fetchedAt": "2026-12-24T08:53:43+00:00"
 }
