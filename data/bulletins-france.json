@@ -2412,7 +2412,7 @@
    "name": "Nâves",
    "open": false,
    "status": "Ouvre de 09h30 à 16h15",
-   "message": "Pistes damées le 24.12 partout sauf retour des raisses \nBeauregard, fermée.\nConditions excellentes \n-6 degrés à 00h30\nRisque avalanche 2 puis 3/5",
+   "message": "Pistes damées le 24.12 partout sauf retour des raisses \nBeauregard, fermée.\nConditions excellentes \n-6 degrés à 00h30\nRisque avalanche 2 puis 3/5\nneige: -3",
    "snowMin": 40.0,
    "snowMax": 110.0,
    "snowReports": [
@@ -3210,5 +3210,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T08:13:41+00:00"
+ "fetchedAt": "2026-12-24T08:18:40+00:00"
 }
