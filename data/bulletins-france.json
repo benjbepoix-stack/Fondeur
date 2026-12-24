@@ -542,7 +542,7 @@
   },
   "chamrousse": {
    "name": "Chamrousse",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": null,
@@ -557,9 +557,26 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 16,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "Lièvre",
+    "Conversation",
+    "Stade",
+    "Boucle École",
+    "Patinette",
+    "Salinière",
+    "Liaison Fond Froide",
+    "Brimbelles",
+    "Lièvre Patineur Haut",
+    "Lièvre Patineur Bas",
+    "Boardercross Nordique",
+    "Astragale Partie Haute",
+    "Accès Parking Bas",
+    "Accès Parking Haut",
+    "Liaison Chamrousse 1750",
+    "Liaison Chamrousse 1650"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chamrousse"
   },
   "chichilianne": {
@@ -3033,5 +3050,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T07:53:40+00:00"
+ "fetchedAt": "2026-12-24T07:58:41+00:00"
 }
