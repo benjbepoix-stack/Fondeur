@@ -5,7 +5,7 @@
    "name": "Agy",
    "open": true,
    "status": "Ouvert",
-   "message": "",
+   "message": "Venez profiter des belles conditions avant le réveillon !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3106,7 +3106,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "",
+   "message": "24 décembre 2026 : Site partiellement ouvert, damé du jour, en tarif réduit",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3210,5 +3210,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T08:08:39+00:00"
+ "fetchedAt": "2026-12-24T08:13:41+00:00"
 }
