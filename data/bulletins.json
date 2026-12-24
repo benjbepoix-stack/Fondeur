@@ -1135,9 +1135,9 @@
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "11.2/39.3 km Classique, bonnes à praticables · 18.8/42.8 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 11.2,
-   "kmTotal": 39.3,
+   "summary": "11.3/37.2 km Classique, bonnes à praticables · 18.9/46.3 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 11.3,
+   "kmTotal": 37.2,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   },
@@ -1250,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T09:00:48+00:00"
+ "fetchedAt": "2026-12-24T09:05:48+00:00"
 }

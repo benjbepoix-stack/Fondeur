@@ -1761,9 +1761,9 @@
   },
   "le-chioula": {
    "name": "Domaine nordique du Chioula",
-   "open": false,
+   "open": true,
    "status": "",
-   "message": "OUVERTURE EN PREPARATION",
+   "message": "..",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1776,9 +1776,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 14,
-   "openTrails": [],
+   "openTrails": [
+    "IGLOO",
+    "LA FOUNT",
+    "LE TETRAS",
+    "L'ORRY",
+    "LA CABANE",
+    "L'ASSALADOU",
+    "L'ESTIVE"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-chioula"
   },
   "le-desert-d-entremont": {
@@ -2478,11 +2486,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 10,
+   "xcOpen": 11,
    "xcTotal": 13,
    "openTrails": [
     "Plampinet",
     "Champ-Bellet <> Lame",
+    "La Forestière",
     "Les Planchettes",
     "Les Iscles",
     "Fortville <> Clapières",
@@ -3252,5 +3261,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T09:03:42+00:00"
+ "fetchedAt": "2026-12-24T09:08:39+00:00"
 }
