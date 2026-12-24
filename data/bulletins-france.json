@@ -1568,7 +1568,7 @@
    "name": "Lans en Vercors",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "",
+   "message": "80 % du domaine des Allières damé et tracé.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3023,5 +3023,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T07:08:40+00:00"
+ "fetchedAt": "2026-12-24T07:13:38+00:00"
 }

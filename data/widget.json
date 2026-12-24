@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T07:08:40.820Z",
+ "generatedAt": "2026-12-24T07:13:39.105Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-24T07:05:49+00:00",
+ "bulletinsAt": "2026-12-24T07:10:47+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -94,7 +94,7 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1350,
-   "score": 72,
+   "score": 73,
    "level": "good",
    "verdict": "Très bonnes conditions",
    "depth": 30,
@@ -150,7 +150,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 56,
+   "score": 57,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 26,
@@ -178,7 +178,7 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1000,
-   "score": 53,
+   "score": 54,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
@@ -194,34 +194,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-vue-des-alpes-tête-de-ran",
-   "name": "Vue des Alpes · Tête de Ran",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1300,
-   "score": 52,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": -2,
-   "tMax": 4,
-   "kmOpen": 25,
-   "kmTotal": 49,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 59,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -250,6 +222,34 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-vue-des-alpes-tête-de-ran",
+   "name": "Vue des Alpes · Tête de Ran",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1300,
+   "score": 51,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": -2,
+   "tMax": 5,
+   "kmOpen": 25,
+   "kmTotal": 49,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 59,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -290,7 +290,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 28,
+   "score": 27,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 10,
@@ -397,27 +397,27 @@
    }
   },
   {
-   "id": "ch-mont-soleil-mont-crosin",
-   "name": "Mont-Soleil · Mont-Crosin",
-   "country": "CH",
-   "region": "Berne",
-   "alt": 1250,
+   "id": "fr-2195",
+   "name": "Foncine-le-Haut",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 950,
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 6,
+   "depth": 5,
    "measured": false,
-   "fresh72": 0,
-   "tMin": -1,
-   "tMax": 5,
-   "kmOpen": 0,
-   "kmTotal": 32,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 73,
+   "fresh72": 1,
+   "tMin": 0,
+   "tMax": 6,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 20,
+   "minutes": 78,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -433,7 +433,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 16,
+   "depth": 8,
    "measured": true,
    "fresh72": 2,
    "tMin": -1,
@@ -489,11 +489,11 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 8,
+   "depth": 7,
    "measured": false,
    "fresh72": 5,
    "tMin": -2,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -558,34 +558,6 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-2195",
-   "name": "Foncine-le-Haut",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 950,
-   "score": 14,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 5,
-   "measured": false,
-   "fresh72": 1,
-   "tMin": 0,
-   "tMax": 6,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 20,
-   "minutes": 78,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -689,7 +661,7 @@
    "measured": true,
    "fresh72": 1,
    "tMin": 0,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -717,7 +689,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -1,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -773,7 +745,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -801,7 +773,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
-   "tMax": 7,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1041,6 +1013,34 @@
    }
   },
   {
+   "id": "ch-mont-soleil-mont-crosin",
+   "name": "Mont-Soleil · Mont-Crosin",
+   "country": "CH",
+   "region": "Berne",
+   "alt": 1250,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 3,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": -1,
+   "tMax": 5,
+   "kmOpen": 0,
+   "kmTotal": 32,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 73,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-les-breuleux",
    "name": "Les Breuleux",
    "country": "CH",
@@ -1105,7 +1105,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 2,
+   "depth": 1,
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
@@ -1165,7 +1165,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": 0,
-   "tMax": 7,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1305,7 +1305,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": -1,
-   "tMax": 7,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,

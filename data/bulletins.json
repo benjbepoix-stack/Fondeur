@@ -116,28 +116,28 @@
    "name": "Chapelle-des-Bois",
    "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "",
-   "snowMin": 11.0,
-   "snowMax": 20.0,
+   "message": "Bonjour !\nSite ouvert avec un damage au plan lisse cette nuit. Départ compliqué jusqu'à la ferme de la beurrière (500m après le départ) ensuite l'enneigement est légèrement mieux. Possibilité de faire une boucle en prenant chalet pin jusqu'à la Sauge et revenir par le début de Pré d'Haut. Jobez et Combe verte ouverte en entier. Possibilité d'une boucle sur le secteur sud en faisant Norbière et retour par l'aller Les Mortes.\nConditions avec très faible enneigement : prenez vos skis cailloux.\nSoyez prudents dans les descentes. \n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski. \n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées. \n\nBonne journée",
+   "snowMin": 5.0,
+   "snowMax": 10.0,
    "snowReports": [
     {
      "name": "Station Départ des pistes",
      "alt": 1090,
-     "snow": 11.0,
+     "snow": 5.0,
      "quality": ""
     },
     {
      "name": "Station Haut des pistes",
      "alt": 1274,
-     "snow": 20.0,
+     "snow": 10.0,
      "quality": ""
     }
    ],
    "quality": "",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 3.0,
-   "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T07:14:05+00:00",
+   "snowUpdated": "2026-12-24",
+   "publishedAt": "2026-12-24T07:07:34+00:00",
    "updated": "2026-12-24",
    "lastGrooming": null,
    "kmOpen": null,
@@ -151,7 +151,7 @@
    "name": "Pré Poncet",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous,\nLa Citadelle a été repassée au rouleau uniquement. Nous essayons de garder le neige le plus possible et attendons le froid avant de damer de nouveau.\nTracé pour le ski classic du Laitelet montée, jusqu'à la Jaique et descente jusqu'à Grande Verrière.\nHauteur de neige en bas des pistes: 20 cm \nBonnes vacances et bon ski.",
+   "message": "Bonjour à tous,\nLa dameuse est passée sur la partie haute du Pré Poncet: du Laitelet à la Jaique, descente de la Petite Verrière + Griffon.\nLes autres pistes ont été damées au rouleau. La faivre reste fermée.\nAttention dans les descentes de la Gentiane et Petite Verrière, quelques cailloux refont surface, de la signalétique a été mise en place a cet effet mais restez prudents!\nTracé pour le ski classic du Laitelet montée, jusqu'à la Jaique et descente jusqu'à Grande Verrière.\nBonnes vacances et bon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -736,7 +736,7 @@
    "name": "Mouthe - Chez Liadet",
    "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Domaine ouvert. 10cm a 25cm de neige fraiche au dessus de 1100m. Pas de nouvelles chute de neige cette nuit. Pistes repassées au lisseur motoneige. Pistes raquettes ouvertes.",
+   "message": "Domaine ouvert uniquement pour piste raquettes, parc ludique et luge accessible pour les familles. La fraîcheur revenue hier maintient le manteau neigeux. Par sécurité, nous conseillons un départ du pré Poncet pour faire du ski. Bonne balade aujourd'hui et bon réveillon de Noel.",
    "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -1107,8 +1107,8 @@
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "8.2/39.3 km Classique, praticables · 9.8/42.8 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 8.2,
+   "summary": "11.2/39.3 km Classique, bonnes à praticables · 18.8/42.8 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 11.2,
    "kmTotal": 39.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
@@ -1222,5 +1222,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:05:49+00:00"
+ "fetchedAt": "2026-12-24T07:10:47+00:00"
 }
