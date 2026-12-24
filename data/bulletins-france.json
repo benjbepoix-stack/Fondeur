@@ -2299,9 +2299,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 4,
    "xcTotal": 8,
    "openTrails": [
+    "Planellet",
     "Le Maz",
     "Le Lait",
     "Livraz"
@@ -3261,5 +3262,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T09:48:40+00:00"
+ "fetchedAt": "2026-12-24T09:53:43+00:00"
 }
