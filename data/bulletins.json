@@ -372,7 +372,7 @@
    "name": "Giron 1000",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Le damage du jour a été effectué hier soir à la dameuse sur le même tracé que la veille afin de remettre la surface homogène des pistes. La raquette, le ski de rando sont toujours possibles. Le snowtubing et la piste de luge sont ouvertes",
+   "message": "Le damage du jour a été effectué hier soir à la dameuse sur le même tracé que la veille afin de remettre la surface homogène des pistes.Plan lisse uniquement . La raquette, le ski de rando sont toujours possibles. Le snowtubing et la piste de luge sont ouvertes",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -649,7 +649,7 @@
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres par le passage des dames et la piste noire : Noire de Divonne\n\nHâte de vous retrouvez sur les skis !",
+   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres par le passage des dames \n\nHâte de vous retrouvez sur les skis !",
    "snowMin": 35.0,
    "snowMax": 65.0,
    "snowReports": [
@@ -675,7 +675,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 10,
+   "xcOpen": 8,
    "xcTotal": 20,
    "openTrails": [
     "Plateau",
@@ -683,10 +683,8 @@
     "Petite Grand",
     "Puthod",
     "Girantette",
-    "Pillarde",
     "Grande Grand",
     "Alain Girod (Vattay)",
-    "Noire de Divonne",
     "Piste d'entraînement"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine"
@@ -1014,15 +1012,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
-  "Glacier 3000": {
-   "place": "Les Diablerets – Canton de Vaud",
-   "noSeason": false,
-   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 7.0,
-   "kmTotal": 7.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
-  },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
@@ -1032,14 +1021,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
-  "Anzère": {
-   "place": "Anzère – Valais",
+  "Glacier 3000": {
+   "place": "Les Diablerets – Canton de Vaud",
    "noSeason": false,
-   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
+   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 7.0,
+   "kmTotal": 7.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -1049,6 +1038,15 @@
    "kmTotal": 3.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+  },
+  "Anzère": {
+   "place": "Anzère – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
@@ -1122,6 +1120,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
   },
+  "Vue des Alpes/Tête de Ran": {
+   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+   "noSeason": false,
+   "summary": "25.0/48.5 km Classique, bonnes à praticables · 25.0/48.5 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 25.0,
+   "kmTotal": 48.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
+  },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
    "noSeason": false,
@@ -1167,14 +1174,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-genevez-208/"
   },
-  "Vue des Alpes/Tête de Ran": {
-   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+  "Prés-d'Orvin-Chasseral": {
+   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "25.0/48.5 km Classique, bonnes à praticables · 25.0/48.5 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 25.0,
-   "kmTotal": 48.5,
+   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 49.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
   "Mont-Soleil - Mont-Crosin": {
    "place": "Tramelan – Jura & Trois-Lacs",
@@ -1193,15 +1200,6 @@
    "kmTotal": 45.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
-  },
-  "Prés-d'Orvin-Chasseral": {
-   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
-   "noSeason": false,
-   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 49.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
   "Nordic Région Gibloux": {
    "place": "Les Monts de Riaz – Région de Fribourg",
@@ -1222,5 +1220,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:30:49+00:00"
+ "fetchedAt": "2026-12-24T07:35:49+00:00"
 }

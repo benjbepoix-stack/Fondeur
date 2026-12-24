@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T07:33:41.807Z",
+ "generatedAt": "2026-12-24T07:38:46.351Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-24T07:30:49+00:00",
+ "bulletinsAt": "2026-12-24T07:35:49+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -20,7 +20,7 @@
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 10,
+   "xcOpen": 8,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {

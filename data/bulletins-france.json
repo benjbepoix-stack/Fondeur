@@ -2159,7 +2159,7 @@
    "name": "Megève",
    "open": true,
    "status": "Ouvre de 09h00 à 16h30",
-   "message": "Ouverture partielle tarif réduit\n\nTarif:\nAdulte: 7.50\nEnfant: 5",
+   "message": "Ouverture partielle tarif réduit\n\nTarifs:\nAdulte: 7.50 €\nEnfant: 5 €",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -3033,5 +3033,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T07:33:40+00:00"
+ "fetchedAt": "2026-12-24T07:38:45+00:00"
 }
