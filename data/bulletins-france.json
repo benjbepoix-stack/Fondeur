@@ -319,7 +319,7 @@
   },
   "bessans": {
    "name": "Bessans",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
@@ -334,9 +334,25 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 15,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "Verneys",
+    "Vincendières",
+    "Barmette",
+    "Duvallon",
+    "Rois Mages",
+    "Rocher du château",
+    "Pré de l'Huile",
+    "Marathon",
+    "Esseillon",
+    "Traribon",
+    "Arc",
+    "P'tit Diable",
+    "Travérole",
+    "Petit-Bonheur",
+    "Sallanches-Fauvettes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bessans"
   },
   "beuil-valberg": {
@@ -3090,7 +3106,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "23 décembre 2026 : Site partiellement ouvert, damé du jour, en tarif réduit",
+   "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3194,5 +3210,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T08:03:39+00:00"
+ "fetchedAt": "2026-12-24T08:08:39+00:00"
 }
