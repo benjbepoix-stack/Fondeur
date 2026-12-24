@@ -40,27 +40,32 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "La piste du Grand Remblai ouvre ce mardi 22 décembre avec 30 cm de neige à la pige.\nElle a été préparée hier en plan lisse et damée tôt ce matin.\nContent de vous revoir sur les skis !\nLe chemin Blanc qui monte au Risoux a été raclé de nouveau ce matin. Merci de rouler doucement ! \n Paiement par CB Impossible. Vous pouvez prendre votre pass en ligne ou au chalet info ENB, au village. \nOuverture partielle des itinéraires raquettes depuis la porte du village de Bellefontaine.",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce jeudi 24 décembre 2026. \nNous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \n Il a gelé cette nuit, mais les nuages sont de retour ce matin et la température remonte (5°C) \nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nBON NOËL A TOUS",
+   "snowMin": 25.0,
+   "snowMax": 25.0,
+   "snowReports": [
+    {
+     "name": "Secteur du Risoux",
+     "alt": 1200,
+     "snow": 25.0,
+     "quality": "Dure"
+    }
+   ],
+   "quality": "Dure",
+   "lastSnowfall": "2026-12-22",
+   "lastSnowfallCm": 30.0,
+   "snowUpdated": "2026-12-24",
+   "publishedAt": "2026-12-24T06:42:27+00:00",
    "updated": "2026-12-24",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 3,
    "xcTotal": 14,
    "openTrails": [
     "Les Tourbières",
     "La Pierre Levée (grande)",
-    "Le Grand Remblai",
-    "Les Baganiers - ski",
-    "La Feuilat"
+    "Le Grand Remblai"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine"
   },
@@ -1218,5 +1223,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T06:40:48+00:00"
+ "fetchedAt": "2026-12-24T06:45:48+00:00"
 }
