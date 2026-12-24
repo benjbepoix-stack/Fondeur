@@ -52,7 +52,7 @@
   "alpe-du-grand-serre": {
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
-   "status": "",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Pistes nordiques damées et tracées, non jalonnées, en accès libre et gratuit. Attention, manque de neige pour certaines portions en forêt.",
    "snowMin": null,
    "snowMax": null,
@@ -352,7 +352,7 @@
   "bleymard-mont-lozere": {
    "name": "Bleymard Mont Lozère",
    "open": false,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -625,7 +625,7 @@
   },
   "col-de-la-loge": {
    "name": "Col de la Loge",
-   "open": true,
+   "open": false,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
@@ -640,12 +640,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 0,
    "xcTotal": 8,
-   "openTrails": [
-    "La Montagnette",
-    "La Pigne"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/col-de-la-loge"
   },
   "col-de-marcieu": {
@@ -714,7 +711,7 @@
   "cretes-du-forez": {
    "name": "Cretes du Forez",
    "open": false,
-   "status": "Ouvert",
+   "status": "Hors période d'exploitation",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1178,7 +1175,7 @@
   "haut-champsaur": {
    "name": "Haut Champsaur",
    "open": false,
-   "status": "Ouvert",
+   "status": "Ouvre de 10h00 à 15h00",
    "message": "La perturbation a fait plouf....On a tout pris, mais il y avait pas grand chose à se mettre sous la spatule ! 2 à 3 cm à la base de loisirs d'Orcières. Overt uniquement sur un anneau de 200ml en neige de culture. Plan lisse et trace repris chaque jour.",
    "snowMin": null,
    "snowMax": null,
@@ -1548,7 +1545,7 @@
   "laguiole": {
    "name": "Laguiole",
    "open": false,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1996,7 +1993,7 @@
   "les-estables-mezenc": {
    "name": "Les Estables - Mezenc",
    "open": true,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3021,10 +3018,10 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 5,
+   "xcTotal": 3,
    "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-23T23:46:30+00:00"
+ "fetchedAt": "2026-12-24T05:59:38+00:00"
 }
