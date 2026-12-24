@@ -920,10 +920,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 8,
    "xcTotal": 29,
    "openTrails": [
     "Liaison La Combe du Vert (2)",
+    "Liaison La Darbella La Serra",
     "Les Logettes",
     "Les Tuffes",
     "Liaison La Combe du Vert (1)",
@@ -1135,8 +1136,8 @@
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "11.3/37.2 km Classique, bonnes à praticables · 18.9/46.3 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 11.3,
+   "summary": "11.2/37.2 km Classique, bonnes à praticables · 18.8/46.3 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 11.2,
    "kmTotal": 37.2,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
@@ -1250,5 +1251,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T09:05:48+00:00"
+ "fetchedAt": "2026-12-24T09:10:47+00:00"
 }
