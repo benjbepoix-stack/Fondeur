@@ -704,11 +704,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 9,
    "xcTotal": 20,
    "openTrails": [
+    "Plateau",
+    "Louvatières",
     "Petite Grand",
     "Puthod",
+    "Girantette",
+    "Pillarde",
     "Grande Grand",
     "Alain Girod (Vattay)",
     "Piste d'entraînement"
@@ -1246,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T08:35:46+00:00"
+ "fetchedAt": "2026-12-24T08:40:48+00:00"
 }
