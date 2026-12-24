@@ -60,10 +60,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 2,
    "xcTotal": 14,
    "openTrails": [
-    "Les Tourbières",
     "La Pierre Levée (grande)",
     "Le Grand Remblai"
    ],
@@ -1223,5 +1222,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T06:45:48+00:00"
+ "fetchedAt": "2026-12-24T06:50:47+00:00"
 }

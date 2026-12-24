@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T06:48:38.843Z",
+ "generatedAt": "2026-12-24T06:53:37.521Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-24T06:45:48+00:00",
+ "bulletinsAt": "2026-12-24T06:50:47+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -122,7 +122,7 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1100,
-   "score": 63,
+   "score": 62,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 25,
@@ -132,7 +132,7 @@
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 2,
    "xcTotal": 14,
    "minutes": 85,
    "waxAm": {
