@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-24T08:58:43.655Z",
+ "generatedAt": "2026-12-24T09:03:43.114Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-24T08:55:48+00:00",
+ "bulletinsAt": "2026-12-24T09:00:48+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -346,10 +346,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1180,
-   "score": 28,
+   "score": 27,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
    "fresh72": 2,
    "tMin": -1,
@@ -555,34 +555,6 @@
    "xcOpen": 0,
    "xcTotal": 20,
    "minutes": 78,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1902",
-   "name": "Lac des Rouges Truites · Le Bugnon",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 950,
-   "score": 14,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 5,
-   "measured": false,
-   "fresh72": 1,
-   "tMin": 0,
-   "tMax": 6,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 83,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -1153,6 +1125,34 @@
    }
   },
   {
+   "id": "fr-1902",
+   "name": "Lac des Rouges Truites · Le Bugnon",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 950,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 4,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 0,
+   "tMax": 6,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "minutes": 83,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-2778",
    "name": "Saint-Pierre · Trémontagne",
    "country": "FR",
@@ -1247,7 +1247,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": 0,
    "tMax": 7,
    "kmOpen": null,

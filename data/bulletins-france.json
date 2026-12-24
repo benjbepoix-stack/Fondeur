@@ -988,7 +988,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1243,8 +1243,8 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": false,
-   "status": "Ouvre de 10h00 à 15h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 15h00",
    "message": "La perturbation a fait plouf....On a tout pris, mais il y avait pas grand chose à se mettre sous la spatule ! 2 à 3 cm à la base de loisirs d'Orcières. Overt uniquement sur un anneau de 200ml en neige de culture. Plan lisse et trace repris chaque jour.",
    "snowMin": null,
    "snowMax": null,
@@ -1258,9 +1258,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Branquet"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
@@ -1760,7 +1762,7 @@
   "le-chioula": {
    "name": "Domaine nordique du Chioula",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "",
    "message": "OUVERTURE EN PREPARATION",
    "snowMin": null,
    "snowMax": null,
@@ -2456,7 +2458,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "C’est les vacances, et visiblement, notre dameuse a décidé d’en profiter pour prendre un peu de repos… 😴❄️\nPas d’inquiétude : nos mécanos sont sur le pont et font tout leur possible pour la sortir de sa léthargie au plus vite ! D'ici là, profitez des sensations « neige naturelle » demain matin sur les pistes. ⛷️🏔️",
+   "message": "Et voilà, un beau damage dans la nuit et c'est reparti !\nDavantage de pistes ouvertes pour plus de plaisir \nOn chausse les skis et à de suite !",
    "snowMin": 55.0,
    "snowMax": 55.0,
    "snowReports": [
@@ -3205,8 +3207,8 @@
   },
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
-   "open": false,
-   "status": "Ouvre de 10h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3220,9 +3222,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Marsenche"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-saint-pancrace"
   },
   "xonrupt": {
@@ -3248,5 +3252,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T08:58:42+00:00"
+ "fetchedAt": "2026-12-24T09:03:42+00:00"
 }
