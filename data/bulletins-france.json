@@ -475,7 +475,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 12h15",
+   "status": "Ouvre de 13h15 à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -1245,7 +1245,7 @@
    "name": "Haut Champsaur",
    "open": true,
    "status": "Ouvert jusqu'à 15h00",
-   "message": "La perturbation a fait plouf....On a tout pris, mais il y avait pas grand chose à se mettre sous la spatule ! 2 à 3 cm à la base de loisirs d'Orcières. Overt uniquement sur un anneau de 200ml en neige de culture. Plan lisse et trace repris chaque jour.",
+   "message": "Gardons le moral avec ce soleil qui revient et les nuages qui passent leur chemin...La douceur s'installe pour notre réveillon et pendant qqls jours. Tous aux balcon ! \nHaut Champsaur : OUVERT 200ml damé tracé chaque jour. Accueil nordique avec location de matériel pour vous servir et L'O2 Aréa pour une restauration de qualité. Les itinéraires raquettes sont balisés et légèrement enneigés, de quoi se perdre le long du Drac\nToute l'équipe s'associe pour vous souhaiter un Joyeux Noêl !.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2871,7 +2871,7 @@
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "La saison est lancée. \n\ndamage d'environ 10 km de piste en plan lisse \n\nA bientôt sur les pistes",
+   "message": "La saison est lancée. \n\ndamage d'environ 13 km de piste uniquement en plan lisse \n\nA bientôt sur les pistes",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -2891,12 +2891,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 5,
    "xcTotal": 10,
    "openTrails": [
     "Maison Méane",
     "Le Pont Rouge",
     "Malboisset",
+    "Le Lauzanier",
     "Lacroix"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-paul-sur-ubaye-larche"
@@ -3262,5 +3263,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T09:58:38+00:00"
+ "fetchedAt": "2026-12-24T12:03:48+00:00"
 }
