@@ -973,6 +973,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
+  },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
    "noSeason": false,
@@ -1009,15 +1018,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
   "Glacier 3000": {
    "place": "Les Diablerets – Canton de Vaud",
    "noSeason": false,
@@ -1027,15 +1027,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
-  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -1044,6 +1035,15 @@
    "kmTotal": 3.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+  },
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/3.6 km Classique, pas de données · 0.0/3.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
@@ -1217,5 +1217,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:40:48+00:00"
+ "fetchedAt": "2026-12-24T07:45:48+00:00"
 }
