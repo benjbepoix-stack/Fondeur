@@ -1014,8 +1014,8 @@
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
-   "summary": "4.1/18.4 km Classique, fermées · 4.1/18.4 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 4.1,
+   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
@@ -1246,5 +1246,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T08:15:49+00:00"
+ "fetchedAt": "2026-12-24T08:20:49+00:00"
 }
