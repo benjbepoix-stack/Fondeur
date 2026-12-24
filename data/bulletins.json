@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce jeudi 24 décembre 2026. \nNous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \n Il a gelé cette nuit, mais les nuages sont de retour ce matin et la température remonte (5°C) \nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nBON NOËL A TOUS",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -114,8 +114,8 @@
   },
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
-   "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour !\nSite ouvert avec un damage au plan lisse cette nuit. Départ compliqué jusqu'à la ferme de la beurrière (500m après le départ) ensuite l'enneigement est légèrement mieux. Possibilité de faire une boucle en prenant chalet pin jusqu'à la Sauge et revenir par le début de Pré d'Haut. Jobez et Combe verte ouverte en entier. Possibilité d'une boucle sur le secteur sud en faisant Norbière et retour par l'aller Les Mortes.\nConditions avec très faible enneigement : prenez vos skis cailloux.\nSoyez prudents dans les descentes. \n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski. \n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées. \n\nBonne journée",
    "snowMin": 5.0,
    "snowMax": 10.0,
@@ -142,15 +142,23 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "Jobez",
+    "La Norbière",
+    "Combe Verte",
+    "Chalet Pin",
+    "Les Mortes",
+    "Le Pré d'Haut",
+    "Greffier"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois"
   },
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous,\nLa dameuse est passée sur la partie haute du Pré Poncet: du Laitelet à la Jaique, descente de la Petite Verrière + Griffon.\nLes autres pistes ont été damées au rouleau. La faivre reste fermée.\nAttention dans les descentes de la Gentiane et Petite Verrière, quelques cailloux refont surface, de la signalétique a été mise en place a cet effet mais restez prudents!\nTracé pour le ski classic du Laitelet montée, jusqu'à la Jaique et descente jusqu'à Grande Verrière.\nBonnes vacances et bon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -217,7 +225,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le domaine est ouvert à 100 % !\nAttention toutefois sur les différents pistes de ski de fond où l'épaisseur de neige est juste.",
    "snowMin": 15.0,
    "snowMax": 30.0,
@@ -260,8 +268,8 @@
   },
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert dans son ensemble ! De nombreuses pistes de ski pour tous les niveaux, au départ de chacun de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Tous les parcours raquettes sont ouverts !",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -306,9 +314,30 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 20,
    "xcTotal": 30,
-   "openTrails": [],
+   "openTrails": [
+    "Liaison L'Anquerne - Les Mouilles",
+    "Les Bisons",
+    "La Mya",
+    "La Terre Blanche",
+    "La Combe Froide",
+    "La Ramble",
+    "Malatrait",
+    "Les Closettes",
+    "Liaison la Regarde d'en bas",
+    "Les Forêts Monts",
+    "Les Tourbières",
+    "Liaison La Burdine",
+    "La Combe à la Chèvre",
+    "La Futaie",
+    "Liaison La Regarde d'en haut",
+    "Multi-activités Lajoux",
+    "Les Molunes",
+    "Cariche",
+    "Les Mouilles",
+    "Liaison Les Mouilles - L'Anquerne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes"
   },
   "foncine-le-haut": {
@@ -371,7 +400,7 @@
   "giron-1000": {
    "name": "Giron 1000",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le damage du jour a été effectué hier soir à la dameuse sur le même tracé que la veille afin de remettre la surface homogène des pistes.Plan lisse uniquement . La raquette, le ski de rando sont toujours possibles. Le snowtubing et la piste de luge sont ouvertes",
    "snowMin": null,
    "snowMax": null,
@@ -648,7 +677,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres par le passage des dames \n\nHâte de vous retrouvez sur les skis !",
    "snowMin": 35.0,
    "snowMax": 65.0,
@@ -730,7 +759,7 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Domaine ouvert uniquement pour piste raquettes, parc ludique et luge accessible pour les familles. La fraîcheur revenue hier maintient le manteau neigeux. Par sécurité, nous conseillons un départ du pré Poncet pour faire du ski. Bonne balade aujourd'hui et bon réveillon de Noel.",
    "snowMin": 10.0,
    "snowMax": 30.0,
@@ -787,7 +816,7 @@
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Pistes vertes damées au rouleau en plan lisse. Pas de trace en classique. Accès tarif réduit. \nPiste de luge ouverte.\n\nTestez l'activité biathlon laser sur le site de La Praille le lundi 28 décembre à 14H.\nInscriptions et renseignements via le lien ci-dessous : \nhttps://www.hautbugey-tourisme.com/fete-manifestations/initiation-biathlon-et-tirs-a-la-carabine-laser/",
    "snowMin": null,
    "snowMax": null,
@@ -860,7 +889,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. (env. 24km)\nOuverture du massif du Massacre. Départ depuis \"La Frasse\" , Piste La Dolarde, Les Logettes, Les Tuffes\nEquipements routiers obligatoires.",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -967,8 +996,8 @@
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "1.3/4.5 km Classique, bonnes · 1.3/4.5 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 1.3,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
    "kmTotal": 4.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
@@ -1018,15 +1047,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
-  "Glacier 3000": {
-   "place": "Les Diablerets – Canton de Vaud",
-   "noSeason": false,
-   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 7.0,
-   "kmTotal": 7.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
-  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -1035,6 +1055,15 @@
    "kmTotal": 3.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+  },
+  "Glacier 3000": {
+   "place": "Les Diablerets – Canton de Vaud",
+   "noSeason": false,
+   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 7.0,
+   "kmTotal": 7.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -1217,5 +1246,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:55:49+00:00"
+ "fetchedAt": "2026-12-24T08:00:49+00:00"
 }
