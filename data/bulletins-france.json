@@ -53,7 +53,7 @@
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Pistes nordiques damées et tracées, non jalonnées, en accès libre et gratuit. Attention, manque de neige pour certaines portions en forêt.",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -227,8 +227,8 @@
   },
   "beauregard": {
    "name": "Beauregard",
-   "open": false,
-   "status": "Ouvre de 08h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -249,9 +249,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "beauregard",
+    "le nant",
+    "le lachat",
+    "sous colomban",
+    "poutassets",
+    "le plateau",
+    "vonezin",
+    "les crulets",
+    "vargne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/beauregard"
   },
   "beldina-les-sept-laux-prapouel": {
@@ -3023,5 +3033,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T07:28:42+00:00"
+ "fetchedAt": "2026-12-24T07:33:40+00:00"
 }
