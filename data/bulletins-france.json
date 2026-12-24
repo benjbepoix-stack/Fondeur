@@ -1583,7 +1583,7 @@
   "la-ruchere-saint-christophe-sur-guiers": {
    "name": "La Ruchère (Saint Christophe sur Guiers)",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3261,5 +3261,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-24T09:38:39+00:00"
+ "fetchedAt": "2026-12-24T09:43:35+00:00"
 }
