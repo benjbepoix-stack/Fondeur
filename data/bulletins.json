@@ -1089,7 +1089,7 @@
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
    "noSeason": false,
-   "summary": "3.7/12.0 km Classique, fermées · 3.7/12.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "3.7/12.0 km Classique, praticables · 3.7/12.0 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 3.7,
    "kmTotal": 12.0,
    "snow": null,
@@ -1222,5 +1222,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-chaux-de-fonds-75/"
   }
  },
- "fetchedAt": "2026-12-24T07:15:48+00:00"
+ "fetchedAt": "2026-12-24T07:20:48+00:00"
 }
