@@ -475,7 +475,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 12h15",
+   "status": "Ouvre de 13h15 à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -1785,7 +1785,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 8,
    "xcTotal": 14,
    "openTrails": [
     "IGLOO",
@@ -1793,6 +1793,7 @@
     "LE TETRAS",
     "L'ORRY",
     "LA CABANE",
+    "LES ABETS",
     "L'ASSALADOU",
     "L'ESTIVE"
    ],
@@ -2142,7 +2143,7 @@
     "La Source",
     "Le Chemin de Ronde",
     "Coste Belle",
-    "Les Boutières",
+    "Les Airelles",
     "Pas de tir Biathlon"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-estables-mezenc"
@@ -2504,12 +2505,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 11,
+   "xcOpen": 10,
    "xcTotal": 13,
    "openTrails": [
     "Plampinet",
     "Champ-Bellet <> Lame",
-    "La Forestière",
     "Les Planchettes",
     "Les Iscles",
     "Fortville <> Clapières",
@@ -3303,5 +3303,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-25T10:23:59+00:00"
+ "fetchedAt": "2026-12-25T11:55:44+00:00"
 }
