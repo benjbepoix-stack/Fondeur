@@ -5,7 +5,7 @@
    "name": "Agy",
    "open": true,
    "status": "Ouvert",
-   "message": "Joyeux Noël !",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2042,7 +2042,7 @@
   "les-moises": {
    "name": "Domaine nordique des Moises",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le Foyer nordique et les itinéraires piétons sont ouverts tous les jours jusque 16h30, hormis le 25/12 et le 01/01.",
    "snowMin": 0.0,
    "snowMax": 20.0,
@@ -2312,7 +2312,7 @@
    "name": "Nâves",
    "open": false,
    "status": "Ouvre demain de 09h30 à 16h15",
-   "message": "Pistes damées le 24.12 au soir sur tout le domaine\nVent sur Carolet\nBeauregard, fermée.\nConditions excellentes \n+3 degrés à 23h30\nRisque avalanche 2 puis 3/5\nneige: -3",
+   "message": "Pistes damées le 25.12 au soir sur tout le domaine \nConditions excellentes \n+5 degrés à 20h30\nRisque avalanche 2/5\nneige: -3",
    "snowMin": 35.0,
    "snowMax": 105.0,
    "snowReports": [
@@ -3057,5 +3057,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-25T17:44:31+00:00"
+ "fetchedAt": "2026-12-25T22:52:27+00:00"
 }
