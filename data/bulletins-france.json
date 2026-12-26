@@ -722,6 +722,12 @@
      "quality": ""
     },
     {
+     "name": "Station Col de Rousset - Station",
+     "alt": 1250,
+     "snow": 25.0,
+     "quality": ""
+    },
+    {
      "name": "Station Espace Biathlon R. Poirée - Station",
      "alt": 1100,
      "snow": 20.0,
@@ -1365,11 +1371,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 11,
+   "xcOpen": 9,
    "xcTotal": 11,
    "openTrails": [
     "Roybon",
-    "La Coinchette",
     "Pot du Loup",
     "Oscar Piste famille",
     "Col d’Herbouilly",
@@ -1377,8 +1382,7 @@
     "Roche Rousse",
     "La Royale",
     "Pas de la Sambue",
-    "Plaine d'Herbouilly",
-    "Hervé Lapierre"
+    "Plaine d'Herbouilly"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/herbouilly"
   },
@@ -3245,5 +3249,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:24:21+00:00"
+ "fetchedAt": "2026-12-26T08:29:26+00:00"
 }
