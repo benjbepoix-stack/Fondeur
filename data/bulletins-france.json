@@ -1233,8 +1233,8 @@
   },
   "haut-vercors-correncon-en-vercors": {
    "name": "Haut Vercors (Corrençon en Vercors)",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Hors période d'exploitation",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1248,15 +1248,22 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 6,
-   "openTrails": [],
+   "openTrails": [
+    "Malaterre",
+    "Combe de Fer",
+    "Charmeyennes",
+    "Champ de la Bataille",
+    "Frier du Bois",
+    "Pierre Copante"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-vercors-correncon-en-vercors"
   },
   "haut-vercors-villard-de-lans": {
    "name": "Haut Vercors (Villard de Lans)",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1270,9 +1277,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Valchevrière",
+    "La Forestiére",
+    "Bordennet",
+    "Loubet",
+    "Malaterre",
+    "Château Julien",
+    "Toboggan"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-vercors-villard-de-lans"
   },
   "herbouilly": {
@@ -3065,5 +3080,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T16:21:27+00:00"
+ "fetchedAt": "2026-12-26T20:53:15+00:00"
 }

@@ -815,9 +815,9 @@
   },
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
-   "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
-   "message": "Pistes vertes damées au rouleau en plan lisse. Pas de trace en classique. Accès tarif réduit. \nPiste de luge ouverte.\n\nTestez l'activité biathlon laser sur le site de La Praille le lundi 28 décembre à 14H.\nInscriptions et renseignements via le lien ci-dessous : \nhttps://www.hautbugey-tourisme.com/fete-manifestations/initiation-biathlon-et-tirs-a-la-carabine-laser/",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "Domaine nordique fermé compte tenu du faible enneigement.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -830,16 +830,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 0,
    "xcTotal": 13,
-   "openTrails": [
-    "Liaz d'Amont",
-    "Crêtes",
-    "La Renon",
-    "Ferme Guichard A/R",
-    "Mazières",
-    "Le Marais"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville"
   },
   "plateau-du-russey": {
@@ -1247,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T16:18:30+00:00"
+ "fetchedAt": "2026-12-26T20:50:04+00:00"
 }
