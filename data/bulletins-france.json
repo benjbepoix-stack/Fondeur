@@ -2512,13 +2512,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 8,
    "xcTotal": 13,
    "openTrails": [
     "Champ-Bellet <> Lame",
     "Les Planchettes",
     "Les Iscles",
-    "Fortville <> Clapières",
     "Les Arras",
     "Boucle Gratuite",
     "Les Clapières",
@@ -3307,5 +3306,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T09:34:26+00:00"
+ "fetchedAt": "2026-12-26T09:39:25+00:00"
 }
