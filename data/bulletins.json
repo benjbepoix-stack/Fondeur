@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce jeudi 24 décembre 2026. \nNous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \n Il a gelé cette nuit, mais les nuages sont de retour ce matin et la température remonte (5°C) \nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nBON NOËL A TOUS",
+   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce samedi 26 décembre sous le soleil ! \nCe matin la piste est gelée et glissante.\nLa température va monter jusqu’à 10°C après-midi et la trace va se détendre progressivement et même se détériorer\nAttention ; nous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \nLe chemin Blanc qui monte au Risoux est très bien déneigé, quelques parties sont glacées, mais ça monte bien ! Merci de rouler doucement.\n Si vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n’y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
    "snowMin": 25.0,
    "snowMax": 25.0,
    "snowReports": [
@@ -54,8 +54,8 @@
    "quality": "Dure",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 30.0,
-   "snowUpdated": "2026-12-24",
-   "publishedAt": "2026-12-24T06:42:27+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T06:48:08+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -116,7 +116,7 @@
    "name": "Chapelle-des-Bois",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour !\nSite ouvert avec un damage au plan lisse cette nuit. Départ compliqué jusqu'à la ferme de la beurrière (500m après le départ) ensuite l'enneigement est légèrement mieux. Possibilité de faire une boucle en prenant chalet pin jusqu'à la Sauge et revenir par le début de Pré d'Haut. Jobez et Combe verte ouverte en entier. Possibilité d'une boucle sur le secteur sud en faisant Norbière et retour par l'aller Les Mortes.\nConditions avec très faible enneigement avec des ouvertures partielles sur certaines pistes : prenez vos skis cailloux.\nSoyez prudents dans les descentes. \n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski. \n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées. \n\nBonne journée",
+   "message": "Bonjour,\nDomaine fermé, les conditions ne sont pas bonnes pour permettre d'ouvrir les pistes. \n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski. \n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées. \n\nBonne journée",
    "snowMin": 5.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -393,7 +393,7 @@
    "name": "Giron 1000",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Joyeux Noël à toutes et à tous ! 🎄❄️\n\n​Pour célébrer ce 25 décembre, toutes les pistes de ski de fond nordique sont ouvertes à Giron !\n\n Le damage a été effectué à la dameuse hier soir en plan lisse , et le damage du Cottin a également été fait hier.\n\n​À noter : la partie sur la route n'a pas été re damée afin de préserver la sous-couche, et par manque de neige, la machine n'a pas été repassée pour éviter de l'abîmer. Restez simplement vigilants sur deux petites parties (magouilla et la platière ) ; pour le reste, c'est un vrai régal.\n\n​Passez un très joyeux Noël et bonnes traces !",
+   "message": "☀️ OUVERTURE DES PISTES À GIRON – AUJOURD’HUI ! ❄️\n\nLa journée s’annonce ensoleillée et pleine de belles sensations ! 🌞\n\nAu programme : \n🛷 Piste de luge\n 🛟 Snowtubing \n🎿 Ski de fond\n 🏔️ Ski nordique \n🥾 Raquettes\n\n⚠️ Petit rappel : le damage n’a pas été refait depuis hier, les pistes sont donc dans les mêmes conditions qu’hier.\n\nLe soleil sera au rendez-vous, alors n’hésitez plus et venez profiter de la neige et du grand air ! ☀️❄️\n\nOn vous attend nombreux à Giron pour une belle journée hivernale ! \n\nÀ très vite sur les pistes !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1009,15 +1009,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 5.7,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
    "noSeason": false,
@@ -1036,6 +1027,33 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 5.7,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
+  },
+  "Anzère": {
+   "place": "Anzère – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+  },
+  "Glacier 3000": {
+   "place": "Les Diablerets – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/7.0 km Classique, pas de données · 0.0/7.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 7.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
+  },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
    "noSeason": false,
@@ -1044,15 +1062,6 @@
    "kmTotal": 3.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
-  },
-  "Glacier 3000": {
-   "place": "Les Diablerets – Canton de Vaud",
-   "noSeason": false,
-   "summary": "7.0/7.0 km Classique, bonnes · 7.0/7.0 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 7.0,
-   "kmTotal": 7.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/glacier-3000-188/"
   },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
@@ -1072,14 +1081,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
-  "Vichères - Bavon": {
-   "place": "Liddes – Valais",
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
    "noSeason": false,
-   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
+   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 8.6,
+   "kmTotal": 3.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
   "Charmey.ch": {
    "place": "Charmey – Région de Fribourg",
@@ -1090,23 +1099,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
+  "Vichères - Bavon": {
+   "place": "Liddes – Valais",
    "noSeason": false,
-   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
+   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 3.0,
+   "kmTotal": 8.6,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
-  "La Fouly": {
-   "place": "La Fouly – Valais",
-   "noSeason": false,
-   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 9.9,
-   "kmTotal": 10.3,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
@@ -1117,6 +1117,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
   },
+  "La Fouly": {
+   "place": "La Fouly – Valais",
+   "noSeason": false,
+   "summary": "9.9/10.3 km Classique, bonnes · 9.9/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 9.9,
+   "kmTotal": 10.3,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
@@ -1125,15 +1134,6 @@
    "kmTotal": 35.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
-  },
-  "Anzère": {
-   "place": "Anzère – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
   "Bugnenets - Savagnières": {
    "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
@@ -1153,14 +1153,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-genevez-208/"
   },
-  "Prés-d'Orvin-Chasseral": {
-   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
+  "Vue des Alpes/Tête de Ran": {
+   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 49.0,
+   "summary": "17.0/48.5 km Classique, praticables · 17.0/48.5 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 17.0,
+   "kmTotal": 48.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
   },
   "Mont-Soleil - Mont-Crosin": {
    "place": "Tramelan – Jura & Trois-Lacs",
@@ -1180,14 +1180,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
   },
-  "Vue des Alpes/Tête de Ran": {
-   "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
+  "Prés-d'Orvin-Chasseral": {
+   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "17.0/48.5 km Classique, praticables à bonnes · 17.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 17.0,
-   "kmTotal": 48.5,
+   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 49.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
   "Vallée de La Sagne": {
    "place": "La Sagne – Jura & Trois-Lacs",
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T02:56:48+00:00"
+ "fetchedAt": "2026-12-26T07:13:15+00:00"
 }
