@@ -238,7 +238,11 @@ def explore(offline=None):
 
 
 def main():
-    offline = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--offline" else None
+    # --jura-only : ne relève que le Jura et la Suisse (relevés rapprochés) ; les autres massifs,
+    # en consultation, sont relevés à part, moins souvent (ils prennent les trois quarts du temps).
+    jura_only = "--jura-only" in sys.argv
+    args = [a for a in sys.argv[1:] if a != "--jura-only"]
+    offline = args[1] if len(args) > 1 and args[0] == "--offline" else None
     data = {"source": "Nordic France · Suisse Tourisme", "france": {}, "suisse": {}}
     try:
         data["france"] = france(slugs_of("stations.json", "stations"), offline)
@@ -268,7 +272,8 @@ def main():
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=1)
-    explore(offline)
+    if not jura_only:
+        explore(offline)
     if unchanged:
         print(f"Bulletins inchangés, date de relevé mise à jour : {len(data['france'])} sites FR, {len(data['suisse'])} sites CH.")
     else:
