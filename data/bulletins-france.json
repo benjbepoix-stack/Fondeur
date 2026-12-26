@@ -984,7 +984,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1241,8 +1241,8 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": false,
-   "status": "Ouvre de 10h00 à 15h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 15h00",
    "message": "Gardons le moral avec ce soleil qui revient et les nuages qui passent leur chemin...La douceur s'installe pour notre réveillon et pendant qqls jours. Tous aux balcon ! \nHaut Champsaur : OUVERT 200ml damé tracé chaque jour. Accueil nordique avec location de matériel pour vous servir et L'O2 Aréa pour une restauration de qualité. Les itinéraires raquettes sont balisés et légèrement enneigés, de quoi se perdre le long du Drac\nToute l'équipe s'associe pour vous souhaiter un Joyeux Noêl !.",
    "snowMin": null,
    "snowMax": null,
@@ -1256,9 +1256,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Branquet"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
@@ -3241,8 +3243,8 @@
   },
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
-   "open": false,
-   "status": "Ouvre de 10h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3256,9 +3258,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Marsenche"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-saint-pancrace"
   },
   "xonrupt": {
@@ -3284,5 +3288,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:59:21+00:00"
+ "fetchedAt": "2026-12-26T09:04:24+00:00"
 }

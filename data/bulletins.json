@@ -714,43 +714,46 @@
   },
   "morbier": {
    "name": "Morbier",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Essai de damage en plan lisse sur Glacier et variante (4km).... Accès libre car conditions encore assez limitées,: skis cailloux et pratique prudente vu l'état et l'enneigement ... Raquettes possibles sur le haut du secteur.",
-   "snowMin": 3.0,
-   "snowMax": 21.0,
+   "snowMin": 0.0,
+   "snowMax": 14.0,
    "snowReports": [
     {
      "name": "Secteur Plaine des Marais",
      "alt": 925,
-     "snow": 3.0,
+     "snow": 0.0,
      "quality": "Lourde"
     },
     {
      "name": "Secteur Hte Combe",
      "alt": 1035,
-     "snow": 10.0,
-     "quality": "Humide"
+     "snow": 6.0,
+     "quality": "Croûtée"
     },
     {
      "name": "Secteur Glacier",
      "alt": 1080,
-     "snow": 21.0,
-     "quality": "Fraîche"
+     "snow": 14.0,
+     "quality": "Damée"
     }
    ],
    "quality": "Lourde",
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T08:06:09+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T08:59:01+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 12,
-   "openTrails": [],
+   "openTrails": [
+    "Le Petit Glacier",
+    "Le Glacier"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier"
   },
   "mouthe": {
@@ -1244,5 +1247,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T08:55:56+00:00"
+ "fetchedAt": "2026-12-26T09:00:58+00:00"
 }
