@@ -1765,7 +1765,7 @@
    "name": "Le Grand-Bornand",
    "open": false,
    "status": "Ouvre de 09h00 à 16h30",
-   "message": "Ouverture du domaine nordique dès le sam 12/12 de 09h à 16h30\nA partir du 19/12 : ouverture de la piste de Terret ainsi que le chalet d'accueil + Parcours d'apprentissage de la coupe du monde (1.5km)\nSecteur Lormay et les Plans ouvert.(8KM)\nTarif 12 € adulte et 5,50€ jeune.",
+   "message": "Ouverture du domaine nordique dès le sam 12/12 de 09h à 16h30\nA partir du 19/12 : ouverture de la piste de Terret ainsi que le chalet d'accueil + Parcours d'apprentissage de la coupe du monde (1.5km)\nSecteur Lormay et les Plans ouvert.(11KM)\nTarif 12 € adulte et 5,50€ jeune.",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -1773,14 +1773,14 @@
      "name": "Station",
      "alt": 1100,
      "snow": 20.0,
-     "quality": "Variable"
+     "quality": "Damée"
     }
    ],
-   "quality": "Variable",
+   "quality": "Damée",
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-24",
-   "publishedAt": "2026-12-24T12:20:12+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T07:17:36+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3064,5 +3064,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T07:16:38+00:00"
+ "fetchedAt": "2026-12-26T07:24:26+00:00"
 }
