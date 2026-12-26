@@ -2471,7 +2471,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Joyeux Noël à tous !\nLa magie a opéré et nous bénéficions toujours d’un bon enneigement !\nRendez-vous sur nos pistes !!",
+   "message": "Malgré la douceur des températures, nos pistes sont ouvertes et leur majorité a pu être damée dans la nuit !!\nProfitez des Combes avant qu'elles ne fondent !!",
    "snowMin": 55.0,
    "snowMax": 55.0,
    "snowReports": [
@@ -2716,12 +2716,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 5,
    "openTrails": [
     "Gerlon",
     "Perdrix",
-    "Isertan",
     "Rocher Blanc",
     "Choucas"
    ],
@@ -3285,5 +3284,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:34:18+00:00"
+ "fetchedAt": "2026-12-26T08:39:26+00:00"
 }
