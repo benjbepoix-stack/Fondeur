@@ -1000,14 +1000,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
-  "Grimentz-Zinal /Anniviers": {
-   "place": "Grimentz – Valais",
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 13.0,
-   "kmTotal": 13.0,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
@@ -1036,14 +1036,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
+  "Grimentz-Zinal /Anniviers": {
+   "place": "Grimentz – Valais",
    "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
+   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 13.0,
+   "kmTotal": 13.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
   "Glacier 3000": {
    "place": "Les Diablerets – Canton de Vaud",
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T07:45:59+00:00"
+ "fetchedAt": "2026-12-26T07:50:57+00:00"
 }

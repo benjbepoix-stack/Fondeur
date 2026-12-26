@@ -429,7 +429,7 @@
    "name": "Brison Solaison",
    "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Toute l'équipe de Solaiz' vous souhaite un joyeux noël et vous attend pour le décrassage (nous sommes ouverts tous les jours)",
+   "message": "",
    "snowMin": 30.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -3074,5 +3074,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T07:49:20+00:00"
+ "fetchedAt": "2026-12-26T07:54:23+00:00"
 }
