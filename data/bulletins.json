@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce samedi 26 décembre sous le soleil ! \nCe matin la piste est gelée et glissante.\nLa température va monter jusqu’à 10°C après-midi et la trace va se détendre progressivement et même se détériorer\nAttention ; nous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \nLe chemin Blanc qui monte au Risoux est très bien déneigé, quelques parties sont glacées, mais ça monte bien ! Merci de rouler doucement.\n Si vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n’y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -150,7 +150,7 @@
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous,\nLa dameuse est passée sur la partie haute du Pré Poncet: du Laitelet à la Jaique, descente de la Petite Verrière \nLes autres pistes ont été damées au rouleau. La faivre reste fermée.\nAttention dans les descentes de la Gentiane et Petite Verrière, quelques cailloux refont surface, de la signalétique a été mise en place a cet effet mais restez prudents! Idem sur la Sauge.\nTracé pour le ski classic du Laitelet montée, jusqu'à la Jaique et descente jusqu'à Grande Verrière.\nBonnes vacances et bon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -217,7 +217,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le domaine est ouvert à 100 % !\nAttention toutefois sur les différents pistes de ski de fond où l'épaisseur de neige est juste.",
    "snowMin": 15.0,
    "snowMax": 30.0,
@@ -261,7 +261,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert dans son ensemble ! De nombreuses pistes de ski pour tous les niveaux, au départ de chacun de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Tous les parcours raquettes sont ouverts !",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -392,7 +392,7 @@
   "giron-1000": {
    "name": "Giron 1000",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "☀️ OUVERTURE DES PISTES À GIRON – AUJOURD’HUI ! ❄️\n\nLa journée s’annonce ensoleillée et pleine de belles sensations ! 🌞\n\nAu programme : \n🛷 Piste de luge\n 🛟 Snowtubing \n🎿 Ski de fond\n 🏔️ Ski nordique \n🥾 Raquettes\n\n⚠️ Petit rappel : le damage n’a pas été refait depuis hier, les pistes sont donc dans les mêmes conditions qu’hier.\n\nLe soleil sera au rendez-vous, alors n’hésitez plus et venez profiter de la neige et du grand air ! ☀️❄️\n\nOn vous attend nombreux à Giron pour une belle journée hivernale ! \n\nÀ très vite sur les pistes !",
    "snowMin": null,
    "snowMax": null,
@@ -635,7 +635,7 @@
   "metabief-mont-d-or": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Ouverture partielle depuis le chalet de la Roulette (depuis Rochejean route de la Boissaude)\nParking au chalet de la Roulette départ pistes 200 m plus haut.\nTrès faible enneigement PRUDENCE.\nPas de trace de classique plan lisse uniquement.",
    "snowMin": 0.0,
    "snowMax": 20.0,
@@ -670,7 +670,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames \n\nHâte de vous retrouvez sur les skis",
    "snowMin": 35.0,
    "snowMax": 65.0,
@@ -813,7 +813,7 @@
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Pistes vertes damées au rouleau en plan lisse. Pas de trace en classique. Accès tarif réduit. \nPiste de luge ouverte.\n\nTestez l'activité biathlon laser sur le site de La Praille le lundi 28 décembre à 14H.\nInscriptions et renseignements via le lien ci-dessous : \nhttps://www.hautbugey-tourisme.com/fete-manifestations/initiation-biathlon-et-tirs-a-la-carabine-laser/",
    "snowMin": null,
    "snowMax": null,
@@ -886,7 +886,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. (env. 24km)\nOuverture du massif du Massacre. Départ depuis \"La Frasse\" , Piste La Dolarde, Les Logettes, Les Tuffes\nEquipements routiers obligatoires.",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -1009,6 +1009,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
+  "Grimentz-Zinal /Anniviers": {
+   "place": "Grimentz – Valais",
+   "noSeason": false,
+   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 13.0,
+   "kmTotal": 13.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
+  },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
    "noSeason": false,
@@ -1035,15 +1044,6 @@
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
-  "Grimentz-Zinal /Anniviers": {
-   "place": "Grimentz – Valais",
-   "noSeason": false,
-   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 13.0,
-   "kmTotal": 13.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
   "Glacier 3000": {
    "place": "Les Diablerets – Canton de Vaud",
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T07:55:55+00:00"
+ "fetchedAt": "2026-12-26T08:00:57+00:00"
 }
