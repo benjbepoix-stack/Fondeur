@@ -976,8 +976,8 @@
   "Thyon - 4 Vallées": {
    "place": "Les Collons Thyon – Valais",
    "noSeason": false,
-   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 10.7,
+   "summary": "5.0/20.6 km Classique, bonnes · 5.0/20.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 5.0,
    "kmTotal": 20.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
@@ -1021,8 +1021,8 @@
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
    "noSeason": false,
-   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 5.7,
+   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T08:25:59+00:00"
+ "fetchedAt": "2026-12-26T08:30:57+00:00"
 }

@@ -541,14 +541,14 @@
      "name": "Station",
      "alt": 1460,
      "snow": 55.0,
-     "quality": "Poudreuse"
+     "quality": "Douce"
     }
    ],
-   "quality": "Poudreuse",
+   "quality": "Douce",
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-21T08:15:07+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T08:26:56+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -712,7 +712,7 @@
    "open": false,
    "status": "Aucune information",
    "message": "",
-   "snowMin": 20.0,
+   "snowMin": 13.0,
    "snowMax": 45.0,
    "snowReports": [
     {
@@ -730,7 +730,7 @@
     {
      "name": "Station Espace Biathlon R. Poirée - Station",
      "alt": 1100,
-     "snow": 20.0,
+     "snow": 13.0,
      "quality": ""
     },
     {
@@ -2424,8 +2424,8 @@
   },
   "naves": {
    "name": "Nâves",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h15",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h15",
    "message": "Pistes damées le 25.12 au soir sur tout le domaine \nConditions excellentes \n+5 degrés à 20h30\nRisque avalanche 2/5\nneige: -3",
    "snowMin": 35.0,
    "snowMax": 105.0,
@@ -2452,15 +2452,25 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "2. Dottan",
+    "3. Les Raisses",
+    "4. Grand Plan",
+    "5. Boarder Cross nordique",
+    "6. Les Terreaux",
+    "7. Les Thuiles",
+    "8. Bozon",
+    "9. Carolet",
+    "10. Beauregard"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/naves"
   },
   "nevache": {
    "name": "Domaine nordique de Nevache",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "Joyeux Noël à tous !\nLa magie a opéré et nous bénéficions toujours d’un bon enneigement !\nRendez-vous sur nos pistes !!",
    "snowMin": 55.0,
    "snowMax": 55.0,
@@ -2481,9 +2491,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 13,
-   "openTrails": [],
+   "openTrails": [
+    "Champ-Bellet <> Lame",
+    "Les Planchettes",
+    "Les Iscles",
+    "Fortville <> Clapières",
+    "Les Arras",
+    "Boucle Gratuite",
+    "Les Clapières",
+    "Les Combes",
+    "La Source"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nevache"
   },
   "pailherols-en-carlades": {
@@ -2758,8 +2778,8 @@
   },
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -2780,9 +2800,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Tour de la Pousterle",
+    "Tournoux - La Rochaille",
+    "Les Petites Têtes",
+    "Les Charbonnières"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/puy-saint-vincent"
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
@@ -3043,8 +3068,8 @@
   },
   "val-des-pres": {
    "name": "Val des Prés",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -3065,9 +3090,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "Les Iscles",
+    "La Draye Haute",
+    "La Draye (Les Alberts - Le Rosier)",
+    "Le Mas du Rosier",
+    "La Petite Pinatelle",
+    "Piste gratuite",
+    "Les Amoureux",
+    "La Plaine des Alberts",
+    "La Draye (Le Rosier - Val des Prés)"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-des-pres"
   },
   "valgaudemar": {
@@ -3194,9 +3229,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 5,
    "xcTotal": 5,
    "openTrails": [
+    "Boucle du camping",
     "Les Lides",
     "Haut du Moulin",
     "Rocher d'escalade",
@@ -3249,5 +3285,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:29:26+00:00"
+ "fetchedAt": "2026-12-26T08:34:18+00:00"
 }
