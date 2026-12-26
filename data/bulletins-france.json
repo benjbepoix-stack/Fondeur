@@ -227,8 +227,8 @@
   },
   "beauregard": {
    "name": "Beauregard",
-   "open": false,
-   "status": "Ouvre de 08h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -249,9 +249,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "beauregard",
+    "le nant",
+    "le lachat",
+    "sous colomban",
+    "poutassets",
+    "le plateau",
+    "vonezin",
+    "les crulets",
+    "vargne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/beauregard"
   },
   "beldina-les-sept-laux-prapouel": {
@@ -3064,5 +3074,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T07:29:16+00:00"
+ "fetchedAt": "2026-12-26T07:34:21+00:00"
 }

@@ -671,7 +671,7 @@
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous !\nJoyeux noël !!!!\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames \n\nHâte de vous retrouvez sur les skis",
+   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleues : Puthod, Girantette et Pillarde avec un retour par le passage des dames ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames \n\nHâte de vous retrouvez sur les skis",
    "snowMin": 35.0,
    "snowMax": 65.0,
    "snowReports": [
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T07:25:57+00:00"
+ "fetchedAt": "2026-12-26T07:30:59+00:00"
 }
