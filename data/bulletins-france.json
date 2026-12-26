@@ -1640,7 +1640,7 @@
    "name": "Lans en Vercors",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Domaine des Allières damé",
+   "message": "Nordique Les Allières : ouvert (dernier damage effectué le 25 décembre 2026 au soir). Montée damée et fraisée hier soir, conditions correctes.\n\nBonne glisse à toutes et à tous ! 🏔️🎿",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3042,21 +3042,21 @@
    "open": false,
    "status": "Ouvre de 09h30 à 16h30",
    "message": "",
-   "snowMin": 20.0,
-   "snowMax": 20.0,
+   "snowMin": 15.0,
+   "snowMax": 15.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1370,
-     "snow": 20.0,
-     "quality": "Fraîche"
+     "snow": 15.0,
+     "quality": "Damée"
     }
    ],
-   "quality": "Fraîche",
+   "quality": "Damée",
    "lastSnowfall": "2026-12-20",
    "lastSnowfallCm": 25.0,
-   "snowUpdated": "2026-12-22",
-   "publishedAt": "2026-12-22T09:17:38+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T08:20:38+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3245,5 +3245,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:19:17+00:00"
+ "fetchedAt": "2026-12-26T08:24:21+00:00"
 }
