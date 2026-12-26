@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-26T08:09:26.681Z",
+ "generatedAt": "2026-12-26T08:14:31.403Z",
  "origin": "Ville-du-Pont",
  "summary": "Redoux : neige molle l’après-midi.",
- "bulletinsAt": "2026-12-26T08:06:01+00:00",
+ "bulletinsAt": "2026-12-26T08:10:59+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -50,7 +50,7 @@
    "kmTotal": null,
    "xcOpen": 8,
    "xcTotal": 29,
-   "minutes": 98,
+   "minutes": 101,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -78,7 +78,7 @@
    "kmTotal": null,
    "xcOpen": 20,
    "xcTotal": 30,
-   "minutes": 118,
+   "minutes": 116,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -106,7 +106,7 @@
    "kmTotal": null,
    "xcOpen": 8,
    "xcTotal": 8,
-   "minutes": 190,
+   "minutes": 171,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -134,7 +134,7 @@
    "kmTotal": null,
    "xcOpen": 9,
    "xcTotal": 10,
-   "minutes": 71,
+   "minutes": 73,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -162,7 +162,7 @@
    "kmTotal": null,
    "xcOpen": 6,
    "xcTotal": 13,
-   "minutes": 193,
+   "minutes": 183,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -218,7 +218,7 @@
    "kmTotal": null,
    "xcOpen": 5,
    "xcTotal": 14,
-   "minutes": 149,
+   "minutes": 146,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -246,7 +246,7 @@
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 78,
+   "minutes": 88,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -274,7 +274,7 @@
    "kmTotal": 49,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 43,
+   "minutes": 59,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -302,7 +302,7 @@
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 100,
+   "minutes": 104,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -330,7 +330,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 10,
-   "minutes": 46,
+   "minutes": 50,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -358,7 +358,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 17,
-   "minutes": 78,
+   "minutes": 80,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -386,7 +386,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 12,
-   "minutes": 85,
+   "minutes": 89,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -414,7 +414,7 @@
    "kmTotal": 45,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 20,
+   "minutes": 47,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -442,7 +442,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 13,
-   "minutes": 7,
+   "minutes": 18,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -470,7 +470,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 7,
-   "minutes": 8,
+   "minutes": 21,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -498,7 +498,35 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 4,
-   "minutes": 9,
+   "minutes": 23,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1881",
+   "name": "Pontarlier · Larmont · Verrières-de-Joux",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1050,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 12,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 31,
+   "minutes": 24,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -526,35 +554,7 @@
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 12,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1854",
-   "name": "Arc-sous-Cicon",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 12,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 16,
+   "minutes": 25,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -582,63 +582,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 18,
-   "minutes": 16,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-les-cernets-les-verrières",
-   "name": "Les Cernets · Les Verrières",
-   "country": "CH",
-   "region": "Neuchâtel",
-   "alt": 1100,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Pas assez de neige",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": -1,
-   "tMax": 8,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 16,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1881",
-   "name": "Pontarlier · Larmont · Verrières-de-Joux",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1050,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 12,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 31,
-   "minutes": 17,
+   "minutes": 32,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -666,10 +610,66 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 10,
-   "minutes": 19,
+   "minutes": 32,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1854",
+   "name": "Arc-sous-Cicon",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 12,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 33,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-les-cernets-les-verrières",
+   "name": "Les Cernets · Les Verrières",
+   "country": "CH",
+   "region": "Neuchâtel",
+   "alt": 1100,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": -1,
+   "tMax": 8,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 39,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -694,63 +694,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 11,
-   "minutes": 28,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-sainte-croix-les-rasses",
-   "name": "Sainte-Croix · Les Rasses",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1180,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Pas assez de neige",
-   "depth": 4,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 4,
-   "tMax": 10,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 29,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1897",
-   "name": "Plateau du Russey",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 12,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 30,
+   "minutes": 42,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -778,7 +722,7 @@
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 45,
+   "minutes": 44,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -789,24 +733,52 @@
    }
   },
   {
-   "id": "fr-1990",
-   "name": "Haute Joux",
+   "id": "fr-1897",
+   "name": "Plateau du Russey",
    "country": "FR",
-   "region": "Jura",
-   "alt": 900,
+   "region": "Doubs",
+   "alt": 950,
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 4,
-   "tMax": 14,
+   "tMin": 3,
+   "tMax": 12,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 32,
-   "minutes": 59,
+   "xcTotal": 14,
+   "minutes": 46,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-sainte-croix-les-rasses",
+   "name": "Sainte-Croix · Les Rasses",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1180,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 4,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 4,
+   "tMax": 10,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 55,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -845,24 +817,24 @@
    }
   },
   {
-   "id": "ch-franches-montagnes-saignelégier",
-   "name": "Franches-Montagnes · Saignelégier",
-   "country": "CH",
-   "region": "Jura (CH)",
-   "alt": 1000,
+   "id": "fr-1990",
+   "name": "Haute Joux",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 900,
    "score": 10,
    "level": "bad",
-   "verdict": "Pas assez de neige",
+   "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
-   "tMax": 13,
+   "tMin": 4,
+   "tMax": 14,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 70,
+   "xcOpen": 0,
+   "xcTotal": 32,
+   "minutes": 67,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -890,7 +862,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 20,
-   "minutes": 74,
+   "minutes": 78,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -918,10 +890,38 @@
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 75,
+   "minutes": 80,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-franches-montagnes-saignelégier",
+   "name": "Franches-Montagnes · Saignelégier",
+   "country": "CH",
+   "region": "Jura (CH)",
+   "alt": 1000,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 13,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 81,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -946,7 +946,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 14,
-   "minutes": 85,
+   "minutes": 83,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -974,38 +974,10 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 7,
-   "minutes": 94,
+   "minutes": 90,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1974",
-   "name": "Longchaumois · Le Rosset",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1150,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 3,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 6,
-   "tMax": 12,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 7,
-   "minutes": 108,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1030,7 +1002,35 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 21,
-   "minutes": 109,
+   "minutes": 106,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1974",
+   "name": "Longchaumois · Le Rosset",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1150,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 3,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 6,
+   "tMax": 12,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
+   "minutes": 114,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1058,7 +1058,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 5,
-   "minutes": 118,
+   "minutes": 117,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1086,7 +1086,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 3,
-   "minutes": 147,
+   "minutes": 144,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1114,7 +1114,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 5,
-   "minutes": 169,
+   "minutes": 158,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1142,7 +1142,7 @@
    "kmTotal": 66,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 34,
+   "minutes": 47,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1170,7 +1170,7 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 13,
-   "minutes": 54,
+   "minutes": 63,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -1198,35 +1198,7 @@
    "kmTotal": 44,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 66,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-bugnenets-savagnières",
-   "name": "Bugnenets · Savagnières",
-   "country": "CH",
-   "region": "Berne",
-   "alt": 1150,
-   "score": 8,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 12,
-   "kmOpen": 0,
-   "kmTotal": 27,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 57,
+   "minutes": 75,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1254,7 +1226,35 @@
    "kmTotal": 32,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 63,
+   "minutes": 73,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-bugnenets-savagnières",
+   "name": "Bugnenets · Savagnières",
+   "country": "CH",
+   "region": "Berne",
+   "alt": 1150,
+   "score": 8,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 12,
+   "kmOpen": 0,
+   "kmTotal": 27,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 78,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1282,7 +1282,7 @@
    "kmTotal": 19,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 82,
+   "minutes": 92,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1310,7 +1310,7 @@
    "kmTotal": 49,
    "xcOpen": null,
    "xcTotal": null,
-   "minutes": 83,
+   "minutes": 134,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"

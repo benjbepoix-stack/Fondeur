@@ -2914,21 +2914,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Les trois portes sont ouvertes avec un damage partiel notamment sur St François. Belles conditions sur la majeure partie du domaine cependant. \nBon ski !",
-   "snowMin": 55.0,
-   "snowMax": 55.0,
+   "snowMin": 53.0,
+   "snowMax": 53.0,
    "snowReports": [
     {
      "name": "Piste",
      "alt": 1400,
-     "snow": 55.0,
-     "quality": "Fraîche"
+     "snow": 53.0,
+     "quality": "Dure"
     }
    ],
-   "quality": "Fraîche",
+   "quality": "Dure",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T09:27:52+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T08:13:39+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3245,5 +3245,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:09:26+00:00"
+ "fetchedAt": "2026-12-26T08:14:30+00:00"
 }
