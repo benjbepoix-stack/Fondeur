@@ -3219,14 +3219,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 2,
    "xcTotal": 17,
    "openTrails": [
-    "Grande Onde",
-    "Le Verger",
-    "Petite Onde",
     "Le Camping",
-    "Le Ranch",
     "Stade d'initiation"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/vallouise"
@@ -3306,5 +3302,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T09:59:25+00:00"
+ "fetchedAt": "2026-12-26T11:24:45+00:00"
 }
