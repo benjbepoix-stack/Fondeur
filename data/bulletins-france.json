@@ -3018,7 +3018,7 @@
    "name": "Domaine nordique de Serre Chevalier",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "➡ *SERRE CHEVALIER*\n\n*Dernier damage* : Le 24/12/2026 soir\n\nBonjour à tous,\nLe domaine reste ouvert mais les conditions sont très acrobatiques. Il y a eu un faible regel nocturne, ce qui a suffit à vernir le dessus des pistes damées d'hier soir...\nAttention glissades! Les conditions seront meilleures d'ici la fin de matinée, en attendant que ça se réchauffe, prudence...\n\nMême scénario pour les pistes piétons...\n\n*Pistes ouvertes* (15.9 km) :\n🔵 La Guisane (partielle)\n🔵 La Chalp\n🔴 Le Pré des Granges\n🔴 Les Abeillers\n\n*Plus de détails* : https://nordic-live.com/domaine/serre-chevalier",
+   "message": "➡ *SERRE CHEVALIER*\n\n*Dernier damage* : Le 24/12/2026 soir\n\nBonjour à tous,\nLe domaine reste ouvert mais les conditions sont très acrobatiques. Il y a eu un faible regel nocturne, ce qui a suffit à vernir le dessus des pistes damées d'hier soir...\nAttention glissades! Les conditions seront meilleures d'ici la fin de matinée, en attendant que ça se réchauffe, prudence...\n\nMême scénario pour les pistes piétons...\n\n*Pistes ouvertes* (15.9 km) :\n🔵 La Guisane (partielle)\n\n🔴 Le Pré des Granges\n🔴 Les Abeillers\n\n*Plus de détails* : https://nordic-live.com/domaine/serre-chevalier",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3284,5 +3284,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:49:17+00:00"
+ "fetchedAt": "2026-12-26T08:54:21+00:00"
 }
