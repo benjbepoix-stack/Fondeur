@@ -292,7 +292,7 @@
    "name": "Bellevaux - Les Mouilles",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bien chers fondeurs,\nPAS DE PISTES DAMEES. \nLe soleil est là !\nSnack et bar ouvert de 9h à 17h .\nBelle journée",
    "snowMin": 5.0,
    "snowMax": 5.0,
    "snowReports": [
@@ -3284,5 +3284,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:39:26+00:00"
+ "fetchedAt": "2026-12-26T08:44:18+00:00"
 }
