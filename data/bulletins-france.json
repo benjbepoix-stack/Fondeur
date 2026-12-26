@@ -1595,7 +1595,7 @@
   },
   "la-ruchere-saint-christophe-sur-guiers": {
    "name": "La Ruchère (Saint Christophe sur Guiers)",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
@@ -1610,9 +1610,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "La Bleu"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/la-ruchere-saint-christophe-sur-guiers"
   },
   "lac-blanc": {
@@ -3305,5 +3307,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T09:24:25+00:00"
+ "fetchedAt": "2026-12-26T09:29:24+00:00"
 }
