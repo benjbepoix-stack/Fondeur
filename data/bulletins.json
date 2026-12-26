@@ -635,10 +635,10 @@
   "metabief-mont-d-or": {
    "name": "Métabief - Mont d'Or",
    "open": false,
-   "status": "Domaine fermé",
-   "message": "",
+   "status": "Ouvre de 09h00 à 17h00",
+   "message": "Ouverture partielle depuis le chalet de la Roulette (depuis Rochejean route de la Boissaude)\nParking au chalet de la Roulette départ pistes 200 m plus haut.\nTrès faible enneigement PRUDENCE.\nPas de trace de classique plan lisse uniquement.",
    "snowMin": 0.0,
-   "snowMax": 0.0,
+   "snowMax": 20.0,
    "snowReports": [
     {
      "name": "Secteur Métabief",
@@ -649,15 +649,15 @@
     {
      "name": "Secteur Mont d'Or",
      "alt": 1430,
-     "snow": 0.0,
+     "snow": 20.0,
      "quality": ""
     }
    ],
    "quality": "",
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-21T13:00:45+00:00",
+   "snowUpdated": "2026-12-26",
+   "publishedAt": "2026-12-26T07:43:51+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T07:40:57+00:00"
+ "fetchedAt": "2026-12-26T07:45:59+00:00"
 }
