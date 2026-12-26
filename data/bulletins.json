@@ -757,7 +757,7 @@
    "name": "Mouthe - Chez Liadet",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Le secteur reste enneigé mais pas suffisamment pour ouvrir. Les pistes raquettes , luge , espace ludique reste praticable sous votre propre responsabilité. Pour les skieurs nous vous proposons des pistes entretenues ( 35km) au depart du préponcet. Bonne journée",
+   "message": "Le secteur reste enneigé mais pas suffisamment pour ouvrir. Les pistes raquettes, luge, espace ludique reste praticable sous votre propre responsabilité. Pour les skieurs nous vous proposons des pistes entretenues ( 35km) au depart du préponcet. Bonne journée",
    "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -1244,5 +1244,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T07:21:01+00:00"
+ "fetchedAt": "2026-12-26T07:25:57+00:00"
 }
