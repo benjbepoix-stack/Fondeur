@@ -1584,7 +1584,7 @@
    "name": "Lans en Vercors",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "80 % du domaine des Allières damé et tracé.",
+   "message": "Domaine des Allières damé",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2024,7 +2024,7 @@
    "name": "Les Estables - Mezenc",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "",
+   "message": "Tarif en prestation réduite.\nTrès belle journée ensoleillée.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3074,5 +3074,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T07:54:23+00:00"
+ "fetchedAt": "2026-12-26T07:59:20+00:00"
 }
