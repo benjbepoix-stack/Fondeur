@@ -1260,13 +1260,13 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
    "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nNordik park ouvert.\nCe matin à 9h à Joux Plane : 8°\nBeau",
-   "snowMin": 125.0,
-   "snowMax": 125.0,
+   "snowMin": 100.0,
+   "snowMax": 100.0,
    "snowReports": [
     {
      "name": "Secteur Joux Plane",
      "alt": 1700,
-     "snow": 125.0,
+     "snow": 100.0,
      "quality": "Fraîche"
     }
    ],
@@ -1274,7 +1274,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T08:01:18+00:00",
+   "publishedAt": "2026-12-26T08:05:45+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3245,5 +3245,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T08:04:24+00:00"
+ "fetchedAt": "2026-12-26T08:09:26+00:00"
 }
