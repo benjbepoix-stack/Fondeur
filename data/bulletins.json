@@ -716,7 +716,7 @@
    "name": "Morbier",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Essai de damage en plan lisse sur Glacier et variante (4km).... Accès libre car conditions encore assez limitées,: skis cailloux et pratique prudente vu l'état et l'enneigement ... Raquettes possibles sur le haut du secteur.",
+   "message": "Essai de damage en plan lisse sur Petit Glacier. Conditions assez limitées,: skis cailloux et pratique prudente vu l'état et l'enneigement ... Raquettes possibles sur le haut du secteur. Salle Hors sac ouverte de 9 à 17h au stade des Marais.",
    "snowMin": 0.0,
    "snowMax": 14.0,
    "snowReports": [
@@ -1247,5 +1247,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-26T09:00:58+00:00"
+ "fetchedAt": "2026-12-26T09:06:00+00:00"
 }
