@@ -1775,7 +1775,7 @@
    "name": "Le Grand-Bornand",
    "open": false,
    "status": "Ouvre de 09h00 à 16h30",
-   "message": "Ouverture du domaine nordique dès le sam 12/12 de 09h à 16h30\nA partir du 19/12 : ouverture de la piste de Terret ainsi que le chalet d'accueil + Parcours d'apprentissage de la coupe du monde (1.5km)\nSecteur Lormay et les Plans ouvert.(11KM)\nTarif 12 € adulte et 5,50€ jeune.",
+   "message": "Ouverture du domaine nordique dès le sam 12/12 de 09h à 16h30\nA partir du 19/12 : ouverture de la piste de Terret ainsi que le chalet d'accueil + Parcours d'apprentissage de la coupe du monde (1.5km)\nSecteur Lormay et les Plans ouvert.(12KM)\nTarif 12 € adulte et 5,50€ jeune.",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -1790,7 +1790,7 @@
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 20.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T07:17:36+00:00",
+   "publishedAt": "2026-12-26T07:37:52+00:00",
    "updated": "2026-12-26",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2430,7 +2430,7 @@
    "name": "Domaine nordique Peisey-Vallandry",
    "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Départ du centre nordique à skis. Il fait 1° C le 25/12/2026\nOuverture partielle du Cassinet\n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
+   "message": "Départ du centre nordique à skis. Il fait -2° C le 26/12/2026\nOuverture partielle du Cassinet\n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 0.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2982,7 +2982,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": false,
    "status": "Ouvre de 09h00 à 16h00",
-   "message": "25 décembre 2026 : Site partiellement ouvert, damé du jour, en tarif réduit. \nVent fort ce matin, attention aux branches et feuilles sur les pistes\nAttention glace au niveau de la digue qui longe l'Onde\nConditions chaudes : 11°C à 8h30",
+   "message": "26 décembre 2026 : Site partiellement ouvert. Damé du jour du chalet nordique au pont de Gérendoine. Tarif réduit à 5€\nAprès le fort vent d'hier, il reste des branches et feuilles sur les pistes. Le nettoyage des pistes se poursuit aujourd'hui. \nAttention glace au niveau de la digue qui longe l'Onde\nTempérature au chalet nordique : -2°C à 8h30",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3074,5 +3074,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-26T07:39:18+00:00"
+ "fetchedAt": "2026-12-26T07:44:17+00:00"
 }
