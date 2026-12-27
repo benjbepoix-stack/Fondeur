@@ -2195,10 +2195,16 @@
    "name": "Domaine nordique des Moises",
    "open": false,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Le Foyer nordique et les itinéraires piétons sont ouverts tous les jours jusque 16h30, hormis le 25/12 et le 01/01.",
+   "message": "Le Foyer nordique et les itinéraires piétons sont ouverts tous les jours jusque 16h30.",
    "snowMin": 0.0,
-   "snowMax": 20.0,
+   "snowMax": 15.0,
    "snowReports": [
+    {
+     "name": "Sommet Mont Forchat",
+     "alt": 1539,
+     "snow": 15.0,
+     "quality": "Dure"
+    },
     {
      "name": "Station des Moises (Foyer nordique)",
      "alt": 1075,
@@ -2206,29 +2212,23 @@
      "quality": "Humide"
     },
     {
+     "name": "Station du Col du Feu (Trécout)",
+     "alt": 1200,
+     "snow": 0.0,
+     "quality": "Humide"
+    },
+    {
      "name": "Station des Habères (La Frastaz)",
      "alt": 1100,
      "snow": 3.0,
-     "quality": "Humide"
-    },
-    {
-     "name": "Station du Col du Feu (Trécout)",
-     "alt": 1200,
-     "snow": 2.0,
-     "quality": "Humide"
-    },
-    {
-     "name": "Sommet Mont Forchat",
-     "alt": 1539,
-     "snow": 20.0,
-     "quality": "Humide"
+     "quality": "Dure"
     }
    ],
-   "quality": "Humide",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 1.0,
-   "snowUpdated": "2026-12-25",
-   "publishedAt": "2026-12-25T09:08:54+00:00",
+   "quality": "Dure",
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": 0.0,
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T13:18:27+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2685,7 +2685,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 20,
    "xcTotal": 21,
    "openTrails": [
     "LE PRAT",
@@ -2695,9 +2695,11 @@
     "LE BOSC",
     "LOU CAMI",
     "LA PASTORALE",
+    "ZEN",
     "PIPARLAN",
     "GISPET",
     "LE RIOU",
+    "CHATEAU D'EAU",
     "BOUCLE D'ENTRAINEMENT",
     "LE PASTOU",
     "L'ESTAGNOL",
@@ -3090,13 +3092,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 5,
    "xcTotal": 21,
    "openTrails": [
     "La Guisane",
-    "La Chalp",
     "Le Pré des Granges",
-    "Les Abeillers",
+    "La Lili",
     "La Verte",
     "La Rouge"
    ],
@@ -3340,5 +3341,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T12:34:10+00:00"
+ "fetchedAt": "2026-12-27T13:34:04+00:00"
 }
