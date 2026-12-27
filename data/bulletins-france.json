@@ -141,7 +141,7 @@
   },
   "autrans-meaudre-en-vercors": {
    "name": "Autrans-Méaudre en Vercors",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
@@ -156,9 +156,25 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 15,
    "xcTotal": 25,
-   "openTrails": [],
+   "openTrails": [
+    "Les Éperouses",
+    "Centre Nordique vers Jean Babois",
+    "Espace d'Apprentissage Centre Nordique",
+    "Jean Babois vers Gève Montée",
+    "Ludipark Centre Nordique",
+    "Tour du P'tit Bois",
+    "L'Écureuil",
+    "Le Lac",
+    "La Panoramique",
+    "La Petite Scandinave",
+    "Gève vers Jean Babois Descente",
+    "De Gève au Centre Nordique",
+    "Les Fées",
+    "La Vira Gros Jean",
+    "Zone d'apprentissage"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/autrans-meaudre-en-vercors"
   },
   "bagenelles": {
@@ -496,13 +512,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 9,
    "openTrails": [
     "Le Gibera",
     "Le Savare",
     "Liaison Cervières - Le Laus",
-    "La Pinatelle",
     "Le Cancel"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/cervieres-col-d-izoard"
@@ -1023,11 +1038,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 2,
    "xcTotal": 10,
    "openTrails": [
     "Boucle d'initiation",
-    "Tovachet",
     "Libertour"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/espace-nordique-du-grand-coin"
@@ -1293,13 +1307,13 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
    "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nNordik park ouvert.\nCe matin à 9h à Joux Plane : -1°\nneige",
-   "snowMin": 100.0,
-   "snowMax": 100.0,
+   "snowMin": 95.0,
+   "snowMax": 95.0,
    "snowReports": [
     {
      "name": "Secteur Joux Plane",
      "alt": 1700,
-     "snow": 100.0,
+     "snow": 95.0,
      "quality": "Fraîche"
     }
    ],
@@ -1307,7 +1321,7 @@
    "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T07:51:19+00:00",
+   "publishedAt": "2026-12-27T09:48:23+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2627,7 +2641,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 8,
    "xcTotal": 14,
    "openTrails": [
     "Zone ludique",
@@ -2636,7 +2650,8 @@
     "La Gouille",
     "Le Vigerand",
     "Le Tumelet",
-    "Le Mône"
+    "Le Mône",
+    "L'épinerie"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/peisey-vallandry"
   },
@@ -3325,5 +3340,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T09:29:04+00:00"
+ "fetchedAt": "2026-12-27T10:34:07+00:00"
 }
