@@ -560,8 +560,8 @@
     }
    ],
    "quality": "Douce",
-   "lastSnowfall": "2026-12-21",
-   "lastSnowfallCm": 5.0,
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": 2.0,
    "snowUpdated": "2026-12-26",
    "publishedAt": "2026-12-26T08:26:56+00:00",
    "updated": "2026-12-27",
@@ -1702,7 +1702,7 @@
    "name": "Lans en Vercors",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Nordique Les Allières : ouvert (dernier damage effectué le 26 décembre 2026 au soir). Montée damée. Attention : présence de cailloux et de terre par endroits.\n\nBonne glisse à toutes et à tous ! 🏔️🎿",
+   "message": "Nordique Les Allières : ouvert (dernier damage effectué le 26 décembre 2026 au soir). Liaison plus compliquée niveau enneigement. Attention : présence de cailloux et de terre par endroits. Conditions encore correctes sur le plateau.\n\nBonne glisse à toutes et à tous ! 🏔️🎿",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2121,7 +2121,7 @@
    "name": "Les Contamines Montjoie",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "A partir de samedi 19/12, ouverture partielle du domaine.\nUne boucle de 1.20 km a été damée et tracée en classique.\nEn attendant les prochaines chutes de neige, un tarif réduit vous est proposé :\nAdulte : 6€ - Senior: 4€ - Enfant - 15 ans: 3€ - Moins de 5 ans: gratuit.\nAu plaisir de vous voir glisser chez nous!",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3340,5 +3340,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T11:34:11+00:00"
+ "fetchedAt": "2026-12-27T12:34:10+00:00"
 }
