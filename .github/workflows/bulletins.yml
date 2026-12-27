@@ -76,7 +76,14 @@ jobs:
             git add data/bulletins.json
             for f in data/bulletins-france.json data/widget.json; do [ -f "$f" ] && git add "$f"; done
             git commit -q -m "Bulletins nordiques $(date -u +%Y-%m-%dT%H:%MZ)"
-            git pull -q --rebase --autostash origin "${GITHUB_REF_NAME}" && git push -q
+            # Conflit avec un autre commit (relais qui se chevauchent, fusion) : on abandonne ce
+            # relevé et on repart de la branche distante, le suivant republiera des données fraîches.
+            if ! { git pull -q --rebase --autostash origin "${GITHUB_REF_NAME}" && git push -q; }; then
+              echo "::warning::Publication en conflit, relevé abandonné"
+              git rebase --abort 2>/dev/null || true
+              git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard FETCH_HEAD
+              return 1
+            fi
           }
           releve || true
           saison || exit 0
