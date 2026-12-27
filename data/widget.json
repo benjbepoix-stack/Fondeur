@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T14:30:56.394Z",
+ "generatedAt": "2026-12-27T14:49:06.842Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-27T14:30:55+00:00",
+ "bulletinsAt": "2026-12-27T14:45:54+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -741,7 +741,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 3,
+   "depth": 4,
    "measured": false,
    "fresh72": 1,
    "tMin": 0,

@@ -1280,8 +1280,8 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "open": false,
+   "status": "Ouvre demain de 10h00 à 15h00",
    "message": "Joyeux Noêl pour tous et beaucoup d'espoir pour les prévisions météorologiques...Une perturbation arrive avant la fin d'année. Suivant les modèles elle devrait être importante ! \nA suivre ....\nEn attendant, un peu de ski et beaucoup de plaisir à gambader sur notre territoire d'exception...Avec le soleil, milles merveilles à découvrir, juste prendre le temps d'ouvrir vos chakras.\n\nHaut Champsaur : 200ml autour du petit lac devant le restaurant L'O2 Area....Accueil et location sur place ouvert de 10 à 15h. Accès gratuit.\nValgaudemar : Fermé. Prolonger la digestion par une belle promenade ! A vos baskets.\n\nBelle journée",
    "snowMin": null,
    "snowMax": null,
@@ -1295,11 +1295,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 7,
-   "openTrails": [
-    "Branquet"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
@@ -2872,8 +2870,8 @@
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
-   "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 15h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2887,11 +2885,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 2,
-   "openTrails": [
-    "Stade de biathlon"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/queyras-arvieux-ceillac-molines-st-veran-abries"
   },
   "ratery": {
@@ -2959,8 +2955,8 @@
    "quality": "",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-19",
-   "publishedAt": "2026-12-19T09:08:05+00:00",
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T14:27:46+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3269,7 +3265,7 @@
   "villar-d-arene": {
    "name": "Villar d'Arene",
    "open": true,
-   "status": "Ouvert jusqu'à 15h30",
+   "status": "Ouvre demain de 09h00 à 15h30",
    "message": "Le domaine est ouvert entièrement !\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
@@ -3283,14 +3279,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 1,
    "xcTotal": 5,
    "openTrails": [
-    "Boucle du camping",
-    "Les Lides",
-    "Haut du Moulin",
-    "Rocher d'escalade",
-    "Pont des Brebis"
+    "Boucle du camping"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-d-arene"
   },
@@ -3341,5 +3333,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T13:38:17+00:00"
+ "fetchedAt": "2026-12-27T14:49:05+00:00"
 }
