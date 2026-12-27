@@ -751,14 +751,21 @@
    "open": false,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "snowMin": 15.0,
+   "snowMax": 15.0,
+   "snowReports": [
+    {
+     "name": "Station La Chalp de Crévoux",
+     "alt": 1650,
+     "snow": 15.0,
+     "quality": "Damée"
+    }
+   ],
+   "quality": "Damée",
+   "lastSnowfall": "2026-12-20",
+   "lastSnowfallCm": 15.0,
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T07:49:59+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1216,7 +1223,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": false,
    "status": "Ouvre de 09h00 à 16h30",
-   "message": "",
+   "message": "Toutes les pistes ouvertes à Joux-Plane sont damées.\nNordik park ouvert.\nCe matin à 9h à Joux Plane : -1°\nneige",
    "snowMin": 100.0,
    "snowMax": 100.0,
    "snowReports": [
@@ -1228,10 +1235,10 @@
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T13:36:14+00:00",
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": null,
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T07:51:19+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2053,7 +2060,7 @@
    "name": "Les Estables - Mezenc",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Tarif en prestation réduite.\nTrès belle journée ensoleillée.",
+   "message": "Tarif en prestation réduite.\nPetit damage en quad, attention au gel et au manque de neige.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2220,8 +2227,8 @@
     }
    ],
    "quality": "Humide",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 1.0,
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": null,
    "snowUpdated": "2026-12-22",
    "publishedAt": "2026-12-22T08:03:45+00:00",
    "updated": "2026-12-27",
@@ -3106,5 +3113,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T07:49:28+00:00"
+ "fetchedAt": "2026-12-27T07:54:26+00:00"
 }
