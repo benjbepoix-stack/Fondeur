@@ -917,7 +917,7 @@
   },
   "domaine-nordique-d-avoriaz": {
    "name": "Domaine nordique d'Avoriaz",
-   "open": false,
+   "open": true,
    "status": "Aucune information",
    "message": "",
    "snowMin": null,
@@ -932,9 +932,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "CHAPELLE",
+    "AVOREAZ",
+    "JOUX VERTE",
+    "PROCLOU"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-d-avoriaz"
   },
   "domaine-nordique-du-val-d-ambin-val-cenis-bramans": {
@@ -3265,5 +3270,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T08:19:24+00:00"
+ "fetchedAt": "2026-12-27T08:24:19+00:00"
 }
