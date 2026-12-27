@@ -1,5 +1,5 @@
 {
- "source": "Nordic France · Suisse Tourisme",
+ "source": "Espace Nordique Jurassien · Nordic France · Suisse Tourisme",
  "france": {
   "arc-sous-cicon": {
    "name": "Arc Sous Cicon",
@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce samedi 26 décembre sous le soleil ! \nCe matin la piste est gelée et glissante.\nLa température va monter jusqu’à 10°C après-midi et la trace va se détendre progressivement et même se détériorer\nAttention ; nous vous conseillons vivement, depuis la porte d’entrée, de prendre à gauche la montée du Grand Remblai où il y a déjà quelques cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres. \nLe chemin Blanc qui monte au Risoux est très bien déneigé, quelques parties sont glacées, mais ça monte bien ! Merci de rouler doucement.\n Si vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h 30 ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n’y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
+   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce dimanche 27 décembre. Temps couvert avec de très faibles chutes de neiges en tout début de matinée.\nAttention ; nous vous conseillons vivement, depuis la porte d'entrée, de prendre à gauche la montée du Grand Remblai où il y a des cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n'y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
    "snowMin": 25.0,
    "snowMax": 25.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 30.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T06:48:08+00:00",
+   "publishedAt": "2026-12-27T06:33:01+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -66,7 +66,8 @@
     "La Pierre Levée (grande)",
     "Le Grand Remblai"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine",
+   "messageSource": "ENJ"
   },
   "belleydoux": {
    "name": "Belleydoux",
@@ -116,7 +117,7 @@
    "name": "Chapelle-des-Bois",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour,\nDomaine fermé, les conditions ne sont pas bonnes pour permettre d'ouvrir les pistes. \n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski. \n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées. \n\nBonne journée",
+   "message": "Bonjour,\nDomaine fermé, les conditions ne sont pas bonnes pour permettre d'ouvrir les pistes.\n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
    "snowMin": 5.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -137,7 +138,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 3.0,
    "snowUpdated": "2026-12-24",
-   "publishedAt": "2026-12-24T07:07:34+00:00",
+   "publishedAt": "2026-12-26T07:09:27+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -145,13 +146,14 @@
    "xcOpen": 0,
    "xcTotal": 17,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois",
+   "messageSource": "ENJ"
   },
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid..\nsoyez prudents dans les descentes\nBon ski.",
+   "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid... soyez prudents dans les descentes\nBon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -172,7 +174,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-22",
-   "publishedAt": "2026-12-22T07:10:08+00:00",
+   "publishedAt": "2026-12-27T07:15:38+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -190,7 +192,8 @@
     "Le Verdet",
     "Les Gentianes"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet",
+   "messageSource": "ENJ"
   },
   "combe-saint-pierre-plateau-de-maiche": {
    "name": "Combe Saint-Pierre / Plateau de Maiche",
@@ -262,7 +265,7 @@
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Le domaine nordique des Hautes-Combes est ouvert dans son ensemble ! De nombreuses pistes de ski pour tous les niveaux, au départ de chacun de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Tous les parcours raquettes sont ouverts !",
+   "message": "Le domaine nordique des Hautes-Combes est ouvert dans son ensemble ! De nombreuses pistes de ski pour tous les niveaux, au départ de chacun de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Tous les parcours raquettes sont ouverts !\nAttention au plus bas des pistes la couche de neige n'est pas très épaisse.\nBonne glisse ou bonne randonnée !",
    "snowMin": 10.0,
    "snowMax": 60.0,
    "snowReports": [
@@ -301,7 +304,7 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T07:56:43+00:00",
+   "publishedAt": "2026-12-27T08:06:37+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -329,7 +332,8 @@
     "Les Mouilles",
     "Liaison Les Mouilles - L'Anquerne"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
+   "messageSource": "ENJ"
   },
   "foncine-le-haut": {
    "name": "Foncine-le-Haut",
@@ -392,7 +396,7 @@
    "name": "Giron 1000",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour à tous ! \n\n​La station est ouverte aujourd'hui !\n\n​Activités disponibles :\n​● Ski\n​●Bouée et piste de snowtubing\n​● Piste de luge\n​● Raquettes et ski de rando nordique possibles\n\n​⚠️ Point sur les parcours :\n\n La première à droite est fermée. Pour faire la boucle de la verte et de la bleue, merci de passer par Maison Forestière.\n\n​ Conditions du jour :\n\n La météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\n Soyez prudents sur le tracé !\n\n​Merci à vous et excellente journée à tous !",
+   "message": "Bonjour à tous !\n\nLa station est ouverte aujourd'hui !\n\nActivités disponibles :\n● Ski\n●Bouée et piste de snowtubing\n● Piste de luge\n● Raquettes et ski de rando nordique possibles\n\n⚠️ Point sur les parcours :\n\nLa première à droite est fermée. Pour faire la boucle de la verte et de la bleue, merci de passer par Maison Forestière.\n\nConditions du jour :\n\nLa météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\nSoyez prudents sur le tracé !\n\nMerci à vous et excellente journée à tous !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -400,7 +404,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-27T07:14:35+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -412,13 +416,14 @@
     "Les Abrans",
     "Les Avalanches"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000",
+   "messageSource": "ENJ"
   },
   "grand-pontarlier": {
    "name": "Grand Pontarlier",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bonjour,\nLe faible manteau neigeux ne permet pas d'effectuer un essai de damage (5cm pied des pistes). Dans ces conditions, le site reste fermé non sécurisé jusqu'à nouvelle ordre, en attendant les prochaines précipitations prévues fin de semaine prochaine.\nJoyeux Noël à tous...\nLe pisteur",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -426,7 +431,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-24T07:12:50+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -434,13 +439,14 @@
    "xcOpen": 0,
    "xcTotal": 31,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/grand-pontarlier"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/grand-pontarlier",
+   "messageSource": "ENJ"
   },
   "haute-joux": {
    "name": "Haute-Joux",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bonjour,\n\nIl n'aura pas neigé ce qui était annoncé initialement. Trop juste pour proposer une piste de qualité. On attendra la prochaine chutes.\n\nEn attendant bonnes fêtes de fin d'année à toutes et tous.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -448,7 +454,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-23T07:04:55+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -456,7 +462,8 @@
    "xcOpen": 0,
    "xcTotal": 32,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haute-joux"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haute-joux",
+   "messageSource": "ENJ"
   },
   "la-chaux-de-gilley": {
    "name": "La Chaux-de-Gilley - Cernay Blanche",
@@ -497,7 +504,7 @@
    "name": "Lac des Rouges Truites",
    "open": false,
    "status": "Domaine fermé",
-   "message": "L'enneigement est encore trop faible pour ouvrir le domaine nordique. Merci pour votre compréhension !",
+   "message": "Nous attendons des chutes de neige plus conséquentes pour ouvrir. Passez une belle journée!",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -505,7 +512,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-21T08:29:28+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -513,7 +520,8 @@
    "xcOpen": 0,
    "xcTotal": 14,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lac-des-rouges-truites"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lac-des-rouges-truites",
+   "messageSource": "ENJ"
   },
   "le-haut-saugeais-blanc": {
    "name": "Le Haut Saugeais Blanc",
@@ -554,7 +562,7 @@
    "name": "Les Crozets - Terre d’Émeraude",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Domaine fermé",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -562,7 +570,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-22T07:21:46+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -570,13 +578,14 @@
    "xcOpen": 0,
    "xcTotal": 5,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-crozets-terre-d-emeraude"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-crozets-terre-d-emeraude",
+   "messageSource": "ENJ"
   },
   "les-fourgs": {
    "name": "Les Fourgs - Herba",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Une légère chute de neige est venue blanchir le paysage, un test au rouleau a été effectué mais hélas il ne s'est pas avéré concluant, il manque encore de neige. Les sites restent donc fermés pour le moment en attendant les prochaines chutes qui ont l'espère seront plus conséquentes. En attendant nous vous souhaitons de bonnes fêtes de Noël.",
    "snowMin": 5.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -597,7 +606,7 @@
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-21T12:59:29+00:00",
+   "publishedAt": "2026-12-24T07:11:33+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -605,7 +614,8 @@
    "xcOpen": 0,
    "xcTotal": 11,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-fourgs"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-fourgs",
+   "messageSource": "ENJ"
   },
   "longchaumois": {
    "name": "Longchaumois",
@@ -633,7 +643,7 @@
    "name": "Métabief - Mont d'Or",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Secteur fermé.\nLes invertions de temperatures ne nous permettent pas de maintenir les pistes ouvertes",
+   "message": "Secteur fermé.\nLes invertions de températures ne nous permettent pas de maintenir les pistes ouvertes",
    "snowMin": 0.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -654,7 +664,7 @@
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T07:29:06+00:00",
+   "publishedAt": "2026-12-27T07:17:22+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -662,13 +672,14 @@
    "xcOpen": 0,
    "xcTotal": 10,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/metabief-mont-d-or"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/metabief-mont-d-or",
+   "messageSource": "ENJ"
   },
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; Une piste bleue : Puthod, ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames \n\nHâte de vous retrouvez sur les skis",
+   "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; Une piste bleue : Puthod, ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 35.0,
    "snowMax": 65.0,
    "snowReports": [
@@ -689,7 +700,7 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": 1.0,
    "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T07:33:45+00:00",
+   "publishedAt": "2026-12-27T08:18:59+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -704,13 +715,14 @@
     "Grande Grand",
     "Alain Girod (Vattay)"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine",
+   "messageSource": "ENJ"
   },
   "morbier": {
    "name": "Morbier",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Essai de damage en plan lisse sur Petit Glacier. Conditions assez limitées,: skis cailloux et pratique prudente vu l'état et l'enneigement ... Raquettes possibles sur le haut du secteur. Salle Hors sac ouverte de 9 à 17h au stade des Marais.",
+   "message": "Dimanche, faibles chutes de neige en fin de nuit puis l'après midi . Ouverture du secteur Glacier à tarif réduit: pistes du Petit et Grand Glacier et Les Bornes raquettes . Damage plan lisse tracté refait..\nAttention : conditions limitées par le faible enneigement (16 cm).. Soyez prudents, skis cailloux recommandés.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h.\nBelle semaine, en attendant les nouvelles chutes jeudi prochain !",
    "snowMin": 0.0,
    "snowMax": 14.0,
    "snowReports": [
@@ -737,7 +749,7 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": 2.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T08:59:01+00:00",
+   "publishedAt": "2026-12-26T18:53:41+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -748,13 +760,14 @@
     "Le Petit Glacier",
     "Le Glacier"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier",
+   "messageSource": "ENJ"
   },
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Le secteur reste enneigé mais pas suffisamment pour ouvrir. Les pistes raquettes, luge, espace ludique reste praticable sous votre propre responsabilité. Pour les skieurs nous vous proposons des pistes entretenues ( 35km) au depart du préponcet. Bonne journée",
+   "message": "Le secteur reste enneigé mais pas suffisamment pour ouvrir. Les pistes raquettes , luge , espace ludique reste praticable sous votre propre responsabilité. Pour les skieurs nous vous proposons des pistes entretenues (35km) au départ du pré-poncet. Bonne journée.",
    "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -775,7 +788,7 @@
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 20.0,
    "snowUpdated": "2026-12-22",
-   "publishedAt": "2026-12-22T07:22:20+00:00",
+   "publishedAt": "2026-12-26T07:17:34+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -783,7 +796,8 @@
    "xcOpen": 0,
    "xcTotal": 7,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe",
+   "messageSource": "ENJ"
   },
   "nanchez": {
    "name": "Nanchez",
@@ -811,7 +825,7 @@
    "name": "Plateau d'Hauteville",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Domaine nordique fermé compte tenu du faible enneigement.",
+   "message": "Station fermée en alpin et en nordique.\n\nTestez l'activité biathlon laser sur le site de La Praille le lundi 28 décembre à 14H.\nInscriptions et renseignements via le lien ci-dessous :\nhttps://www.hautbugey-tourisme.com/fete-manifestations/initiation-biathlon-et-tirs-a-la-carabine-laser/",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -819,7 +833,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-26T20:26:04+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -827,7 +841,8 @@
    "xcOpen": 0,
    "xcTotal": 13,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville",
+   "messageSource": "ENJ"
   },
   "plateau-du-russey": {
    "name": "Plateau du Russey",
@@ -863,7 +878,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2026-12-21T08:29:04+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -871,13 +886,14 @@
    "xcOpen": 0,
    "xcTotal": 7,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-pierre-tremontagne"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-pierre-tremontagne",
+   "messageSource": "ENJ"
   },
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. (env. 24km)\nOuverture du massif du Massacre. Départ depuis \"La Frasse\" , Piste La Dolarde, Les Logettes, Les Tuffes\nEquipements routiers obligatoires.",
+   "message": "Bonjour à tous, aujourd'hui, Secteur du Massacre : ouvert au départ de la Frasse . Piste La Dolarde, Les Tuffes, Les Logettes\nSecteur Risoux : ouvert avec un départ depuis la Combe du Vert et les Combettes. Equipements obligatoires pour monter. Bon ski à tous!",
    "snowMin": 30.0,
    "snowMax": 60.0,
    "snowReports": [
@@ -898,7 +914,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T05:38:10+00:00",
+   "publishedAt": "2026-12-27T07:49:32+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -914,7 +930,8 @@
     "La Pierre Levée (petite)",
     "Le Crêt des Sauges"
    ],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses",
+   "messageSource": "ENJ"
   },
   "val-de-morteau": {
    "name": "Val de Morteau",
@@ -1233,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T09:10:54+00:00"
+ "fetchedAt": "2026-12-27T09:15:59+00:00"
 }
