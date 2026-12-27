@@ -241,8 +241,8 @@
     }
    ],
    "quality": "Douce",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 3.0,
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": 2.0,
    "snowUpdated": "2026-12-25",
    "publishedAt": "2026-12-25T07:13:15+00:00",
    "updated": "2026-12-27",
@@ -1961,8 +1961,8 @@
   },
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
-   "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 60.0,
    "snowMax": 60.0,
@@ -1983,9 +1983,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Le Gollet d'en bas",
+    "Les Ascets",
+    "Bellavarde",
+    "Le Plateau",
+    "L'Endryre",
+    "La Vincent VITTOZ"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-confins-la-clusaz"
   },
   "les-contamines-montjoie": {
@@ -2533,8 +2540,8 @@
   },
   "plateau-des-glieres": {
    "name": "Les Glières",
-   "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 40.0,
@@ -2547,17 +2554,24 @@
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 20.0,
+   "lastSnowfall": "2026-12-27",
+   "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-23",
    "publishedAt": "2026-12-23T10:52:12+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "Les Rennes",
+    "Les Frêtes",
+    "Dran",
+    "Québlette",
+    "Les Mouilles",
+    "Le P'tit bois"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-des-glieres"
   },
   "pralognan-la-vanoise": {
@@ -3080,5 +3094,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T00:43:23+00:00"
+ "fetchedAt": "2026-12-27T07:10:56+00:00"
 }
