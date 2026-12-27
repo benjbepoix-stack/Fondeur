@@ -1661,7 +1661,7 @@
    "name": "Lans en Vercors",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Nordique Les Allières : ouvert (dernier damage effectué le 25 décembre 2026 au soir). Montée damée et fraisée hier soir, conditions correctes.\n\nBonne glisse à toutes et à tous ! 🏔️🎿",
+   "message": "Nordique Les Allières : ouvert (dernier damage effectué le 26 décembre 2026 au soir). Montée damée. Attention : présence de cailloux et de terre par endroits.\n\nBonne glisse à toutes et à tous ! 🏔️🎿",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3165,7 +3165,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "",
+   "message": "27 décembre 2026 : Site en tarif réduit car partiellement ouvert. Damé du jour du chalet nordique au pont de Gérendoine et stade.\nAttention glace avant d'entrer dans le verger et au niveau de la digue qui longe l'Onde.",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3265,5 +3265,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T08:04:24+00:00"
+ "fetchedAt": "2026-12-27T08:09:23+00:00"
 }

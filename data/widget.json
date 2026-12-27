@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T08:04:25.960Z",
+ "generatedAt": "2026-12-27T08:09:24.196Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-27T08:00:59+00:00",
+ "bulletinsAt": "2026-12-27T08:05:57+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -20,7 +20,7 @@
    "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 20,
+   "xcOpen": 19,
    "xcTotal": 30,
    "minutes": 116,
    "waxAm": {
@@ -48,7 +48,7 @@
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 6,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {

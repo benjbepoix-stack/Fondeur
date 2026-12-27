@@ -306,7 +306,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 20,
+   "xcOpen": 19,
    "xcTotal": 30,
    "openTrails": [
     "Liaison L'Anquerne - Les Mouilles",
@@ -320,7 +320,6 @@
     "Liaison la Regarde d'en bas",
     "Les Forêts Monts",
     "Les Tourbières",
-    "Liaison La Burdine",
     "La Combe à la Chèvre",
     "La Futaie",
     "Liaison La Regarde d'en haut",
@@ -695,7 +694,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 6,
    "xcTotal": 20,
    "openTrails": [
     "Plateau",
@@ -703,8 +702,7 @@
     "Petite Grand",
     "Puthod",
     "Grande Grand",
-    "Alain Girod (Vattay)",
-    "Piste d'entraînement"
+    "Alain Girod (Vattay)"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine"
   },
@@ -1227,5 +1225,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T08:00:59+00:00"
+ "fetchedAt": "2026-12-27T08:05:57+00:00"
 }
