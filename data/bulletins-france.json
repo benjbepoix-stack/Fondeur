@@ -3012,7 +3012,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": false,
    "status": "Ouvre de 09h00 à 16h00",
-   "message": "26 décembre 2026 : Site partiellement ouvert. Damé du jour du chalet nordique au pont de Gérendoine. Tarif réduit à 5€\nAprès le fort vent d'hier, il reste des branches et feuilles sur les pistes. Le nettoyage des pistes se poursuit aujourd'hui. \nAttention glace au niveau de la digue qui longe l'Onde\nTempérature au chalet nordique : -2°C à 8h30",
+   "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3104,5 +3104,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T07:34:25+00:00"
+ "fetchedAt": "2026-12-27T07:39:26+00:00"
 }
