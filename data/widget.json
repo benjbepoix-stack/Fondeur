@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T07:10:57.986Z",
+ "generatedAt": "2026-12-27T07:19:24.061Z",
  "origin": "Ville-du-Pont",
  "summary": "Glisse correcte ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-27T07:07:19+00:00",
+ "bulletinsAt": "2026-12-27T07:16:00+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -89,34 +89,6 @@
    }
   },
   {
-   "id": "fr-1802",
-   "name": "Giron 1000",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1000,
-   "score": 55,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 6,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 4,
-   "xcTotal": 14,
-   "minutes": 146,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1775",
    "name": "Sur-Lyand · Grand Colombier",
    "country": "FR",
@@ -138,6 +110,34 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1802",
+   "name": "Giron 1000",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1000,
+   "score": 53,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 6,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 3,
+   "xcTotal": 14,
+   "minutes": 146,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",

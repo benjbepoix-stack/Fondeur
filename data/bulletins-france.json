@@ -1975,7 +1975,7 @@
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-22",
+   "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-26",
    "publishedAt": "2026-12-26T07:10:21+00:00",
@@ -3094,5 +3094,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T07:10:56+00:00"
+ "fetchedAt": "2026-12-27T07:19:23+00:00"
 }

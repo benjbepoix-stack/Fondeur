@@ -151,7 +151,7 @@
    "name": "Pré Poncet",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous,\nLa dameuse est passée sur la partie haute du Pré Poncet: du Laitelet à la Jaique, descente de la Petite Verrière \nLes autres pistes ont été damées au rouleau. La faivre reste fermée.\nAttention dans les descentes de la Gentiane et Petite Verrière, quelques cailloux refont surface, de la signalétique a été mise en place a cet effet mais restez prudents! Idem sur la Sauge.\nTracé pour le ski classic du Laitelet montée, jusqu'à la Jaique et descente jusqu'à Grande Verrière.\nBonnes vacances et bon ski.",
+   "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid..\nsoyez prudents dans les descentes\nBon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -393,7 +393,7 @@
    "name": "Giron 1000",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous ! \n\n​La station est ouverte aujourd'hui !\n\n​Activités disponibles :\n​● Ski\n​●Bouée et piste de snowtubing\n​● Piste de luge\n​● Raquettes et ski de rando nordique possibles\n\n​⚠️ Point sur les parcours :\n\n La première à droite est fermée. Pour faire la boucle de la rouge, de la verte et de la bleue, merci de passer par Maison Forestière.\n\n​ Conditions du jour :\n\n La météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\n Soyez prudents sur le tracé !\n\n​Merci à vous et excellente journée à tous !",
+   "message": "Bonjour à tous ! \n\n​La station est ouverte aujourd'hui !\n\n​Activités disponibles :\n​● Ski\n​●Bouée et piste de snowtubing\n​● Piste de luge\n​● Raquettes et ski de rando nordique possibles\n\n​⚠️ Point sur les parcours :\n\n La première à droite est fermée. Pour faire la boucle de la verte et de la bleue, merci de passer par Maison Forestière.\n\n​ Conditions du jour :\n\n La météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\n Soyez prudents sur le tracé !\n\n​Merci à vous et excellente journée à tous !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -406,11 +406,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 3,
    "xcTotal": 14,
    "openTrails": [
     "Maison Forestière",
-    "Liaison Bichette",
     "Les Abrans",
     "Les Avalanches"
    ],
@@ -1007,8 +1006,8 @@
   "Les Mosses - La Lécherette": {
    "place": "Les Mosses – Canton de Vaud",
    "noSeason": false,
-   "summary": "39.0/39.0 km Classique, bonnes · 39.0/39.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 39.0,
+   "summary": "0.0/39.0 km Classique, bonnes · 0.0/39.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
    "kmTotal": 39.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
@@ -1230,5 +1229,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T07:07:19+00:00"
+ "fetchedAt": "2026-12-27T07:16:00+00:00"
 }
