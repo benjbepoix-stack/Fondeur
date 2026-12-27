@@ -2938,21 +2938,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Les trois portes sont ouvertes, nous avons de bonnes\nconditions sur la majeure partie du domaine\ncependant l’enneigement est bien plus faible autour\nde la porte de St François. Tout le bas des pistes\nautour du foyer de St François est faiblement enneigé\nLe plateau sud est ouvert avec de bonnes conditions.\nBon ski.",
-   "snowMin": 53.0,
-   "snowMax": 53.0,
+   "snowMin": 48.0,
+   "snowMax": 48.0,
    "snowReports": [
     {
      "name": "Piste",
      "alt": 1400,
-     "snow": 53.0,
-     "quality": "Dure"
+     "snow": 48.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Dure",
+   "quality": "Fraîche",
    "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": 0.0,
-   "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T08:13:39+00:00",
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T08:14:29+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3014,7 +3014,7 @@
    "name": "Domaine nordique de Serre Chevalier",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "",
+   "message": "➡ *SERRE CHEVALIER*\n\n*Dernier damage* : Le 26/12/2026 soir\n\nBonjour,\nAujourd'hui nous vous proposons les même pistes qu'hier. Nous avons la petite boucle verte 💚 la Lili ouverte en plus (et gratuite).\n\nNous restons donc en tarif plein aujourd'hui, proposant plus de 15 km de pistes 😎\nBelle journée!\n\n*Pistes ouvertes* :\n💚 la Lili ouverte \n🔵 La Guisane (partielle)\n🔵 La Chalp (partielle)\n🔴 Le Pré des Granges\n🔴 Les Abeillers\n\n*Plus de détails* : https://nordic-live.com/domaine/serre-chevalier",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3265,5 +3265,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T08:14:30+00:00"
+ "fetchedAt": "2026-12-27T08:19:24+00:00"
 }
