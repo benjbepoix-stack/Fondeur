@@ -903,12 +903,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 7,
    "xcTotal": 29,
    "openTrails": [
     "Liaison La Combe du Vert (2)",
     "Les Logettes",
     "Les Tuffes",
+    "Liaison La Combe du Vert (1)",
     "La Dolarde",
     "La Pierre Levée (petite)",
     "Le Crêt des Sauges"
@@ -1232,5 +1233,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T08:45:52+00:00"
+ "fetchedAt": "2026-12-27T08:50:54+00:00"
 }
