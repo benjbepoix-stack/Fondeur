@@ -227,8 +227,8 @@
   },
   "beauregard": {
    "name": "Beauregard",
-   "open": false,
-   "status": "Ouvre de 08h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -249,9 +249,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "beauregard",
+    "le nant",
+    "le lachat",
+    "sous colomban",
+    "poutassets",
+    "le plateau",
+    "vonezin",
+    "les crulets",
+    "vargne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/beauregard"
   },
   "beldina-les-sept-laux-prapouel": {
@@ -2341,7 +2351,7 @@
    "name": "Nâves",
    "open": false,
    "status": "Ouvre de 09h30 à 16h15",
-   "message": "Pistes damées le 25.12 au soir sur tout le domaine \nConditions excellentes \n+5 degrés à 20h30\nRisque avalanche 2/5\nneige: -3",
+   "message": "Pistes damées le 26.12 au soir : dottan, raisses, grand plan, boarder cross, terreaux, thuiles, beauregard (sauf fin accès refuge)\nConditions excellentes \n\nRisque avalanche 2/5",
    "snowMin": 35.0,
    "snowMax": 105.0,
    "snowReports": [
@@ -3094,5 +3104,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T07:29:26+00:00"
+ "fetchedAt": "2026-12-27T07:34:25+00:00"
 }

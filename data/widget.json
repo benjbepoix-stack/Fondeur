@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T07:29:26.911Z",
+ "generatedAt": "2026-12-27T07:34:26.616Z",
  "origin": "Ville-du-Pont",
  "summary": "Glisse correcte ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-27T07:26:01+00:00",
+ "bulletinsAt": "2026-12-27T07:30:57+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -285,34 +285,6 @@
    }
   },
   {
-   "id": "fr-3857",
-   "name": "Métabief · Mont d'Or",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1050,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 10,
-   "measured": true,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 7,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 10,
-   "minutes": 50,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-4774",
    "name": "Chapelle-des-Bois",
    "country": "FR",
@@ -334,6 +306,34 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-3857",
+   "name": "Métabief · Mont d'Or",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1050,
+   "score": 14,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 8,
+   "measured": true,
+   "fresh72": 0,
+   "tMin": 1,
+   "tMax": 7,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 10,
+   "minutes": 50,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
