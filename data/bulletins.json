@@ -221,7 +221,7 @@
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": true,
    "status": "Ouvre demain de 09h00 à 17h00",
-   "message": "SUR-LYAND : CONDITIONS DU DIMANCHE 27 DÉCEMBRE ❄️\n\nTout est ouvert ! ✅\n\nLes conditions sont moyennes et la neige est très gelée ce matin 🧊\n\n⚠️ Soyez attentifs : certains secteurs déneigent, notamment des virages de la piste rouge. Nous y avons remis de la neige à la pelle, mais cela ne suffira pas vu l'enneigement actuel.\n\nAdaptez votre vitesse, et bonne glisse à tous ! ⛷️",
+   "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -1250,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T16:45:54+00:00"
+ "fetchedAt": "2026-12-27T17:00:56+00:00"
 }
