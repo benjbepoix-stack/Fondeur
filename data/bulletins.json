@@ -875,7 +875,7 @@
   },
   "station-des-rousses": {
    "name": "Station des Rousses",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. (env. 24km)\nOuverture du massif du Massacre. Départ depuis \"La Frasse\" , Piste La Dolarde, Les Logettes, Les Tuffes\nEquipements routiers obligatoires.",
    "snowMin": 30.0,
@@ -903,9 +903,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 29,
-   "openTrails": [],
+   "openTrails": [
+    "Les Tuffes",
+    "La Dolarde"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses"
   },
   "val-de-morteau": {
@@ -1225,5 +1228,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T08:05:57+00:00"
+ "fetchedAt": "2026-12-27T08:11:01+00:00"
 }
