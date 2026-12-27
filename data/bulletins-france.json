@@ -567,7 +567,7 @@
   },
   "chamrousse": {
    "name": "Chamrousse",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": null,
@@ -582,9 +582,27 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 17,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "Lièvre",
+    "Conversation",
+    "Stade",
+    "Boucle École",
+    "Patinette",
+    "Salinière",
+    "Liaison Fond Froide",
+    "Brimbelles",
+    "Lièvre Patineur Haut",
+    "Lièvre Patineur Bas",
+    "Boardercross Nordique",
+    "Astragale Partie Haute",
+    "Astragale Partie Basse",
+    "Accès Parking Bas",
+    "Accès Parking Haut",
+    "Liaison Chamrousse 1750",
+    "Liaison Chamrousse 1650"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chamrousse"
   },
   "chichilianne": {
@@ -991,7 +1009,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1248,8 +1266,8 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": false,
-   "status": "Ouvre de 10h00 à 15h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 15h00",
    "message": "Joyeux Noêl pour tous et beaucoup d'espoir pour les prévisions météorologiques...Une perturbation arrive avant la fin d'année. Suivant les modèles elle devrait être importante ! \nA suivre ....\nEn attendant, un peu de ski et beaucoup de plaisir à gambader sur notre territoire d'exception...Avec le soleil, milles merveilles à découvrir, juste prendre le temps d'ouvrir vos chakras.\n\nHaut Champsaur : 200ml autour du petit lac devant le restaurant L'O2 Area....Accueil et location sur place ouvert de 10 à 15h. Accès gratuit.\nValgaudemar : Fermé. Prolonger la digestion par une belle promenade ! A vos baskets.\n\nBelle journée",
    "snowMin": null,
    "snowMax": null,
@@ -1263,9 +1281,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Branquet"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
@@ -1401,10 +1421,10 @@
     "Oscar Piste famille",
     "Col d’Herbouilly",
     "Montagne Russes",
-    "Roche Rousse",
     "La Royale",
     "Pas de la Sambue",
-    "Plaine d'Herbouilly"
+    "Plaine d'Herbouilly",
+    "Hervé Lapierre"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/herbouilly"
   },
@@ -2146,10 +2166,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 5,
    "xcTotal": 9,
    "openTrails": [
-    "Le Chier",
     "La Source",
     "Le Chemin de Ronde",
     "Coste Belle",
@@ -2449,8 +2468,8 @@
   },
   "naves": {
    "name": "Nâves",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h15",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h15",
    "message": "Pistes damées le 26.12 au soir : dottan, raisses, grand plan, boarder cross, terreaux, thuiles, beauregard (sauf fin accès refuge)\nConditions excellentes \n\nRisque avalanche 2/5",
    "snowMin": 35.0,
    "snowMax": 105.0,
@@ -2477,15 +2496,25 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "2. Dottan",
+    "3. Les Raisses",
+    "4. Grand Plan",
+    "5. Boarder Cross nordique",
+    "6. Les Terreaux",
+    "7. Les Thuiles",
+    "8. Bozon",
+    "9. Carolet",
+    "10. Beauregard"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/naves"
   },
   "nevache": {
    "name": "Domaine nordique de Nevache",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "Malgré la douceur des températures, nos pistes sont ouvertes et leur majorité a pu être damée dans la nuit !!\nProfitez des Combes avant qu'elles ne fondent !!",
    "snowMin": 55.0,
    "snowMax": 55.0,
@@ -2506,9 +2535,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 13,
-   "openTrails": [],
+   "openTrails": [
+    "Champ-Bellet <> Lame",
+    "Les Planchettes",
+    "Les Iscles",
+    "Les Arras",
+    "Boucle Gratuite",
+    "La Source"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nevache"
   },
   "pailherols-en-carlades": {
@@ -2670,14 +2706,14 @@
      "name": "Station",
      "alt": 1450,
      "snow": 40.0,
-     "quality": "Damée"
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Damée",
+   "quality": "Fraîche",
    "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-23",
-   "publishedAt": "2026-12-23T10:52:12+00:00",
+   "snowUpdated": "2026-12-27",
+   "publishedAt": "2026-12-27T08:49:25+00:00",
    "updated": "2026-12-27",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2785,8 +2821,8 @@
   },
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -2807,9 +2843,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Tour de la Pousterle",
+    "Tournoux - La Rochaille",
+    "Les Petites Têtes",
+    "Les Charbonnières"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/puy-saint-vincent"
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
@@ -3070,8 +3111,8 @@
   },
   "val-des-pres": {
    "name": "Val des Prés",
-   "open": false,
-   "status": "Ouvre de 09h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -3092,9 +3133,18 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 8,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "Les Iscles",
+    "La Draye Haute",
+    "La Draye (Les Alberts - Le Rosier)",
+    "Le Mas du Rosier",
+    "Piste gratuite",
+    "Les Amoureux",
+    "La Plaine des Alberts",
+    "La Draye (Le Rosier - Val des Prés)"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-des-pres"
   },
   "valgaudemar": {
@@ -3217,9 +3267,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 5,
    "xcTotal": 5,
    "openTrails": [
+    "Boucle du camping",
     "Les Lides",
     "Haut du Moulin",
     "Rocher d'escalade",
@@ -3229,8 +3280,8 @@
   },
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
-   "open": false,
-   "status": "Ouvre de 10h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3244,9 +3295,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Marsenche"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-saint-pancrace"
   },
   "xonrupt": {
@@ -3272,5 +3325,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T08:29:47+00:00"
+ "fetchedAt": "2026-12-27T09:29:04+00:00"
 }
