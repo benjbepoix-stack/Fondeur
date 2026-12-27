@@ -4,49 +4,72 @@
 name: Bulletins nordiques
 on:
   schedule:
-    # En saison (novembre à avril), heure de Paris (hiver comme été) :
-    # toutes les 5 min de 6 h à 11 h, puis toutes les heures.
-    # GitHub laisse tomber une bonne partie des déclenchements programmés : le matin, la
-    # première exécution qui part reste donc en route et relève elle-même toutes les 5 min
-    # jusqu'à 11 h (voir « Relever et publier ») ; les déclenchements suivants servent de relais.
-    - cron: "*/5 6-10 * 11,12,1-4 *"
-      timezone: "Europe/Paris"
-    - cron: "7 0-5,11-23 * 11,12,1-4 *"
+    # Filet de sécurité seulement : GitHub ne lance qu'une petite partie des déclenchements
+    # programmés (4 par jour constatés fin décembre 2026). Le rythme réel vient de la boucle
+    # ci-dessous, qui tourne sans arrêt en saison et se relance elle-même avant la limite
+    # de 6 h d'une exécution. Ces déclenchements ne servent qu'à la redémarrer si la chaîne casse.
+    - cron: "7 * * 11,12,1-4 *"
       timezone: "Europe/Paris"
     - cron: "17 7 * 5-10 *"                  # hors saison : une fois par jour
       timezone: "Europe/Paris"
   workflow_dispatch:
+    inputs:
+      relais:
+        description: "Relance par la boucle elle-même (ne pas cocher à la main)"
+        type: boolean
+        default: false
 permissions:
   contents: write
-concurrency:
-  group: bulletins
-  cancel-in-progress: false
+  actions: write   # relancer la boucle (workflow_dispatch) avant la limite de durée
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 330   # la boucle du matin dure au plus de 6 h à 11 h
+    timeout-minutes: 350   # limite GitHub : 360 min ; la boucle se relance avant
     steps:
+      - name: Une seule boucle à la fois
+        # Un déclenchement programmé qui tombe pendant la boucle s'arrête aussitôt (la plus
+        # ancienne exécution garde la main). Le relais lancé par la boucle passe toujours.
+        id: seul
+        if: ${{ !inputs.relais }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh api "repos/${GITHUB_REPOSITORY}/actions/workflows/bulletins.yml/runs?status=in_progress&per_page=20" --jq "[.workflow_runs[] | select(.id < ${GITHUB_RUN_ID})] | length" || echo 0)
+          if [ "${n:-0}" -gt 0 ]; then echo "Une boucle tourne déjà."; echo "occupe=1" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/checkout@v4
+        if: steps.seul.outputs.occupe != '1'
       - uses: actions/setup-python@v5
+        if: steps.seul.outputs.occupe != '1'
         with:
           python-version: "3.12"
       - uses: actions/setup-node@v4
+        if: steps.seul.outputs.occupe != '1'
         with:
           node-version: "22"
       - name: Relever et publier
+        if: steps.seul.outputs.occupe != '1'
         # Un relevé = bulletins + données des widgets (même calcul que l'app, modules js/core ;
         # un échec météo ne bloque pas les bulletins), puis commit à chaque relevé réussi (même si
         # le contenu est identique au précédent) : la date « relevés le... » affichée dans l'app et
         # les widgets doit refléter la dernière vérification réussie, pas le dernier changement.
-        # Entre 6 h et 11 h (Paris), l'exécution enchaîne un relevé toutes les 5 min jusqu'à 11 h.
+        # En saison (novembre à avril), heure de Paris : un relevé toutes les 5 min de 6 h à 11 h,
+        # toutes les 15 min de 11 h à 20 h, toutes les heures la nuit. Les autres massifs
+        # (consultation, lents à relever) une fois par heure seulement.
         env:
           TZ: Europe/Paris
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "fondeur-bot"
           git config user.email "fondeur-bot@users.noreply.github.com"
-          matin() { h=$(date +%H); [ "${h#0}" -ge 6 ] && [ "${h#0}" -lt 11 ]; }
+          debut=$(date +%s)
+          saison() { m=$(date +%m); m=${m#0}; [ "$m" -ge 11 ] || [ "$m" -le 4 ]; }
+          pas() { h=$(date +%H); h=${h#0}; if [ "$h" -ge 6 ] && [ "$h" -lt 11 ]; then echo 300; elif [ "$h" -ge 11 ] && [ "$h" -lt 20 ]; then echo 900; else echo 3600; fi; }
+          dernier_explore=0
           releve() {
-            if ! timeout 600 python3 tools/fetch_bulletins.py; then echo "::warning::Relevé des bulletins en échec"; return 1; fi
+            opt=--jura-only
+            if [ $(( $(date +%s) - dernier_explore )) -ge 3300 ]; then opt=""; fi
+            if ! timeout 600 python3 tools/fetch_bulletins.py $opt; then echo "::warning::Relevé des bulletins en échec"; return 1; fi
+            [ -z "$opt" ] && dernier_explore=$(date +%s)
             timeout 600 node tools/build_widget.mjs || echo "::warning::Données des widgets non recalculées"
             git add -N data/widget.json data/bulletins-france.json 2>/dev/null || true
             if git diff --quiet -- data/bulletins.json data/bulletins-france.json data/widget.json; then echo "Rien à committer."; return 0; fi
@@ -55,9 +78,17 @@ jobs:
             git commit -q -m "Bulletins nordiques $(date -u +%Y-%m-%dT%H:%MZ)"
             git pull -q --rebase --autostash origin "${GITHUB_REF_NAME}" && git push -q
           }
-          releve || { matin || exit 1; }
-          while matin; do
-            sleep $(( 300 - $(date +%s) % 300 ))
-            matin || break
+          releve || true
+          saison || exit 0
+          while :; do
+            p=$(pas)
+            attente=$(( p - $(date +%s) % p ))
+            # Plus de 5 h 15 de boucle : on passe le relais à une nouvelle exécution plutôt que
+            # d'atteindre la limite de 6 h (elle attendra la fin de celle-ci, file « bulletins »).
+            if [ $(( $(date +%s) + attente - debut )) -ge 18900 ]; then
+              gh workflow run bulletins.yml --ref "${GITHUB_REF_NAME}" -f relais=true || echo "::warning::Relance impossible : le prochain déclenchement programmé reprendra"
+              exit 0
+            fi
+            sleep "$attente"
             releve || true
           done

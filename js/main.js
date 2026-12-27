@@ -111,6 +111,21 @@ function filtersLabel() {
   return [origin, TRAVEL_LABELS[p.travel] || `≤ ${p.travel} min`, COUNTRY_LABELS[p.country], SORT_LABELS[p.sort]].filter(Boolean).join(' · ');
 }
 
+/**
+ * « Notes actualisées … » : une note n'est pas plus fraîche que la plus ancienne de ses
+ * deux sources (bulletins, météo), c'est donc cette heure-là qu'on affiche.
+ */
+function updatedLabel() {
+  const times = [state.bulletins?.fetchedAt, state.weatherAt].filter(Boolean).map(t => new Date(t));
+  if (!times.length) return { text: '', stale: false };
+  const at = new Date(Math.min(...times));
+  const day = d => d.toLocaleDateString('fr-FR');
+  const now = new Date();
+  const yesterday = new Date(now.getTime() - 864e5);
+  const when = day(at) === day(now) ? "aujourd'hui" : day(at) === day(yesterday) ? 'hier' : `le ${at.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' })}`;
+  return { text: `Notes actualisées ${when} à ${hhmm(at)}`, stale: now - at > 3 * 3600e3 };
+}
+
 function render() {
   const list = rows();
   const view = state.prefs.view;
@@ -123,6 +138,9 @@ function render() {
   $('#mapView').hidden = view !== 'map';
   $('#filtersLabel').textContent = filtersLabel();
   $('#mood').textContent = generalState(scored());
+  const updated = updatedLabel();
+  $('#updatedAt').textContent = updated.text;
+  $('#updatedAt').classList.toggle('updated--stale', updated.stale);
   if (view === 'list') renderList(list, state);
   else renderMap(list, state);
   const at = state.weatherAt ? hhmm(state.weatherAt) : null;
