@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce dimanche 27 décembre. Temps couvert avec de très faibles chutes de neiges en tout début de matinée.\nAttention ; nous vous conseillons vivement, depuis la porte d'entrée, de prendre à gauche la montée du Grand Remblai où il y a des cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n'y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -152,7 +152,7 @@
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid... soyez prudents dans les descentes\nBon ski.",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -220,7 +220,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "SUR-LYAND : CONDITIONS DU DIMANCHE 27 DÉCEMBRE ❄️\n\nTout est ouvert ! ✅\n\nLes conditions sont moyennes et la neige est très gelée ce matin 🧊\n\n⚠️ Soyez attentifs : certains secteurs déneigent, notamment des virages de la piste rouge. Nous y avons remis de la neige à la pelle, mais cela ne suffira pas vu l'enneigement actuel.\n\nAdaptez votre vitesse, et bonne glisse à tous ! ⛷️",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -264,7 +264,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert dans son ensemble ! De nombreuses pistes de ski pour tous les niveaux, au départ de chacun de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Tous les parcours raquettes sont ouverts !\nAttention au plus bas des pistes la couche de neige n'est pas très épaisse.\nBonne glisse ou bonne randonnée !",
    "snowMin": 10.0,
    "snowMax": 60.0,
@@ -395,7 +395,7 @@
   "giron-1000": {
    "name": "Giron 1000",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLa station est ouverte aujourd'hui !\n\nActivités disponibles :\n● Ski\n●Bouée et piste de snowtubing\n● Piste de luge\n● Raquettes et ski de rando nordique possibles\n\n⚠️ Point sur les parcours :\n\nLa première à droite est fermée. Pour faire la boucle de la verte et de la bleue, merci de passer par Maison Forestière.\n\nConditions du jour :\n\nLa météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\nSoyez prudents sur le tracé !\n\nMerci à vous et excellente journée à tous !",
    "snowMin": null,
    "snowMax": null,
@@ -678,7 +678,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert dans d'excellentes conditions hivernales ! Avec deux pistes vertes : Alain Girod et Plateau; Une piste bleue : Puthod, ;Trois pistes rouges : Petite grand, Grande grand et les Louvatieres retour par le passage des dames\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 35.0,
    "snowMax": 65.0,
@@ -721,7 +721,7 @@
   "morbier": {
    "name": "Morbier",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Dimanche, faibles chutes de neige en fin de nuit puis l'après midi . Ouverture du secteur Glacier à tarif réduit: pistes du Petit et Grand Glacier et Les Bornes raquettes . Damage plan lisse tracté refait..\nAttention : conditions limitées par le faible enneigement (16 cm).. Soyez prudents, skis cailloux recommandés.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h.\nBelle semaine, en attendant les nouvelles chutes jeudi prochain !",
    "snowMin": 0.0,
    "snowMax": 14.0,
@@ -892,7 +892,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous, aujourd'hui, Secteur du Massacre : ouvert au départ de la Frasse . Piste La Dolarde, Les Tuffes, Les Logettes\nSecteur Risoux : ouvert avec un départ depuis la Combe du Vert et les Combettes. Equipements obligatoires pour monter. Bon ski à tous!",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -1250,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T15:45:54+00:00"
+ "fetchedAt": "2026-12-27T16:00:58+00:00"
 }
