@@ -591,8 +591,8 @@
   },
   "col-d-ornon": {
    "name": "Col d'Ornon",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -606,9 +606,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 4,
-   "openTrails": [],
+   "openTrails": [
+    "La Verte",
+    "La Bleu"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/col-d-ornon"
   },
   "col-de-la-llose": {
@@ -3105,5 +3108,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T18:52:58+00:00"
+ "fetchedAt": "2026-12-27T20:03:43+00:00"
 }
