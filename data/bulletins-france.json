@@ -932,12 +932,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 6,
    "xcTotal": 7,
    "openTrails": [
+    "SERAUSSAIX",
     "CHAPELLE",
     "AVOREAZ",
     "JOUX VERTE",
+    "CREUX DE LA JOUX",
     "PROCLOU"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-d-avoriaz"
@@ -2131,7 +2133,7 @@
    "name": "Les Estables - Mezenc",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Tarif en prestation réduite.\nPetit damage en quad, attention au gel et au manque de neige.",
+   "message": "Tarif en prestation mini.\nPetit damage en quad, attention au gel et au manque de neige.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2557,7 +2559,7 @@
    "name": "Domaine nordique Peisey-Vallandry",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Départ du centre nordique à skis. Il fait -2° C le 26/12/2026\nOuverture partielle du Cassinet\n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
+   "message": "Départ du centre nordique à skis. Il fait 1° C le 27/12/2026\nOuverture partielle du Cassinet. L'Epinerie en prévision d'ouverture. \n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 0.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -3270,5 +3272,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-27T08:24:19+00:00"
+ "fetchedAt": "2026-12-27T08:29:47+00:00"
 }
