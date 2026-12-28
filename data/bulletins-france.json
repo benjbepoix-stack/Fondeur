@@ -491,7 +491,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvre de 13h15 à 16h00",
+   "status": "Ouvert jusqu'à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -2601,7 +2601,7 @@
    "name": "Domaine nordique Peisey-Vallandry",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Départ du centre nordique à skis. Il fait -3° C le 28/12/2026\n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
+   "message": "Il fait -3° C le 28/12/2026. \n\nLes Nocturnes aura lieu ce soir (le 28) - nous sommes ouvertes jusqu'à 19h. Location possible jusqu'à 18h. Les pistes ouvertes ce soir sont L'Eau Salée, La Croë, Les Dzirpes. Lampe frontale et pass obligatoire. \n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 0.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2796,7 +2796,7 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 4,
-   "xcTotal": 18,
+   "xcTotal": 14,
    "openTrails": [
     "Voie blanche des plateaux",
     "Espace Igloo",
@@ -2937,7 +2937,7 @@
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "La saison est lancée. \n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n\nA bientôt sur les pistes",
+   "message": "La glisse est excellente\n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n\nA bientôt sur les pistes",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -3333,5 +3333,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-28T11:49:27+00:00"
+ "fetchedAt": "2026-12-28T12:49:26+00:00"
 }
