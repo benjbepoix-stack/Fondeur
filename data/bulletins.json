@@ -722,7 +722,7 @@
    "name": "Morbier",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Dimanche, faibles chutes de neige en fin de nuit puis l'après midi . Ouverture du secteur Glacier à tarif réduit: pistes du Petit et Grand Glacier et Les Bornes raquettes . Damage plan lisse tracté refait..\nAttention : conditions limitées par le faible enneigement (16 cm).. Soyez prudents, skis cailloux recommandés.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h.\nBelle semaine, en attendant les nouvelles chutes jeudi prochain !",
+   "message": "Ouverture du secteur Glacier : Conditions acceptables sur Petit + Les Bornes raquettes . Damage plan lisse tracté renouvelé chaque jour, avec ré-enneigement ponctuel..\nAttention : conditions limitées par le faible enneigement (15 cm).. Soyez prudents, skis cailloux recommandés.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h.\nLuge possible à la Hte Combe et Piste bouées ouverte aux Gentianes, près de l'alpin.\nBelle semaine, en attendant les nouvelles chutes jeudi prochain !",
    "snowMin": 0.0,
    "snowMax": 14.0,
    "snowReports": [
@@ -749,7 +749,7 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": 2.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T18:53:41+00:00",
+   "publishedAt": "2026-12-27T23:22:09+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1250,5 +1250,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-27T23:00:50+00:00"
+ "fetchedAt": "2026-12-28T00:00:51+00:00"
 }

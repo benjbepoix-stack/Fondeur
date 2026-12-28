@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-27T23:03:38.249Z",
+ "generatedAt": "2026-12-28T00:03:35.580Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-27T23:00:50+00:00",
+ "bulletinsAt": "2026-12-28T00:00:51+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -689,7 +689,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -829,7 +829,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": 0,
    "kmTotal": 44,
    "xcOpen": null,
@@ -1109,7 +1109,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1323,15 +1323,6 @@
  ],
  "races": [
   {
-   "id": "risouxloppet",
-   "name": "La Risouxloppet",
-   "location": "Chaux-Neuve (Doubs)",
-   "date": "2026-12-27",
-   "confirmed": false,
-   "circuit": null,
-   "group": "jura"
-  },
-  {
    "id": "alpe-huez-ski",
    "name": "Alpe d’Huez Ski Marathon",
    "location": "Alpe d’Huez (Isère)",
@@ -1393,6 +1384,15 @@
    "confirmed": false,
    "circuit": "Marathon Ski Tour",
    "group": "alpes-nord"
+  },
+  {
+   "id": "marathon-forez",
+   "name": "Marathon du Forez",
+   "location": "Col des Pradeaux, Monts du Forez (Puy-de-Dôme/Loire)",
+   "date": "2027-01-31",
+   "confirmed": false,
+   "circuit": null,
+   "group": "massif-central"
   }
  ]
 }
