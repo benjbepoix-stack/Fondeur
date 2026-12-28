@@ -1059,15 +1059,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
    "noSeason": false,
@@ -1076,6 +1067,15 @@
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
+  },
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
@@ -1240,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T16:00:56+00:00"
+ "fetchedAt": "2026-12-28T16:15:55+00:00"
 }
