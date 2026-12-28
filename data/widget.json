@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T06:11:03.708Z",
+ "generatedAt": "2026-12-28T06:16:02.923Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-28T06:11:02+00:00",
+ "bulletinsAt": "2026-12-28T06:16:02+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -110,34 +110,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1802",
-   "name": "Giron 1000",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1000,
-   "score": 56,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 20,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 3,
-   "xcTotal": 14,
-   "minutes": 146,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1199,6 +1171,34 @@
    "xcOpen": 0,
    "xcTotal": 3,
    "minutes": 144,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1802",
+   "name": "Giron 1000",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1000,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 2,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "minutes": 146,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"

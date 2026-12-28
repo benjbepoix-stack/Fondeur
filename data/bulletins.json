@@ -394,9 +394,9 @@
   },
   "giron-1000": {
    "name": "Giron 1000",
-   "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous !\n\nLa station est ouverte aujourd'hui !\n\nActivités disponibles :\n● Ski\n●Bouée et piste de snowtubing\n● Piste de luge\n● Raquettes et ski de rando nordique possibles\n\n⚠️ Point sur les parcours :\n\nLa première à droite est fermée. Pour faire la boucle de la verte et de la bleue, merci de passer par Maison Forestière.\n\nConditions du jour :\n\nLa météo n'a pas été clémente avec sa douceur, ce qui rend quelques portions assez délicates.\n\nSoyez prudents sur le tracé !\n\nMerci à vous et excellente journée à tous !",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "INFORMATION – FERMETURE DE LA STATION\n\nAu vu des conditions météorologiques actuelles nous avons pris la décision de fermer la station demain.\n\nCette décision vise à préserver au maximum le peu de manteau neigeux restant, dans l'attente des précipitations annoncées en fin de semaine.\n\nNous espérons ainsi pouvoir retrouver de meilleures conditions et ne manquerons pas de vous tenir informés de la réouverture de la station dès que les précipitations auront eu lieu et que les conditions le permettront.\n\n???? Merci à toutes et à tous pour votre compréhension et votre soutien.\n\nÀ très bientôt sur les pistes ! ❄️",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -404,18 +404,14 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-27T07:14:35+00:00",
+   "publishedAt": "2026-12-28T06:12:28+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 0,
    "xcTotal": 14,
-   "openTrails": [
-    "Maison Forestière",
-    "Les Abrans",
-    "Les Avalanches"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000",
    "messageSource": "ENJ"
   },
@@ -1250,5 +1246,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T06:11:02+00:00"
+ "fetchedAt": "2026-12-28T06:16:02+00:00"
 }
