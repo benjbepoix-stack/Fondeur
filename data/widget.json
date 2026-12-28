@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T19:04:16.527Z",
+ "generatedAt": "2026-12-28T20:04:19.337Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-28T19:00:59+00:00",
+ "bulletinsAt": "2026-12-28T20:00:57+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -499,34 +499,6 @@
    "xcOpen": 0,
    "xcTotal": 10,
    "minutes": 32,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1854",
-   "name": "Arc-sous-Cicon",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 33,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1311,6 +1283,34 @@
    "xcOpen": 0,
    "xcTotal": 13,
    "minutes": 183,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1854",
+   "name": "Arc-sous-Cicon",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 1,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 33,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
