@@ -154,41 +154,35 @@
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid... soyez prudents dans les descentes\nBon ski.",
-   "snowMin": 20.0,
-   "snowMax": 50.0,
+   "snowMin": 6.0,
+   "snowMax": 20.0,
    "snowReports": [
     {
      "name": "Secteur Départ des pistes",
      "alt": 1010,
-     "snow": 20.0,
+     "snow": 6.0,
      "quality": ""
     },
     {
      "name": "Secteur Haut des pistes",
      "alt": 1387,
-     "snow": 50.0,
+     "snow": 20.0,
      "quality": ""
     }
    ],
    "quality": "",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 10.0,
-   "snowUpdated": "2026-12-22",
+   "lastSnowfall": null,
+   "lastSnowfallCm": null,
+   "snowUpdated": "2026-12-28",
    "publishedAt": "2026-12-27T07:15:38+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 3,
    "xcTotal": 10,
    "openTrails": [
-    "Le Paradis",
-    "La Passerelle",
-    "La petite verrière",
     "La Citadelle",
-    "La Fabrice Guy",
-    "La Sauge",
-    "Le Griffond",
     "Le Verdet",
     "Les Gentianes"
    ],
@@ -1246,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T07:11:03+00:00"
+ "fetchedAt": "2026-12-28T07:16:00+00:00"
 }
