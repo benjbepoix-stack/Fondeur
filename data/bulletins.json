@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "La piste du Grand Remblai a été damée hier soir.\nLes conditions de ski sont bonnes ce dimanche 27 décembre. Temps couvert avec de très faibles chutes de neiges en tout début de matinée.\nAttention ; nous vous conseillons vivement, depuis la porte d'entrée, de prendre à gauche la montée du Grand Remblai où il y a des cailloux, et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n'y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
+   "message": "La piste du Grand Remblai a été damée hier soir. Il a neigé 1à 2 cm dans le Risoux. Le temps devrait être humide avec de la bruine à certains moments, ce qui donne une neige mouillée et glissante.\nLes conditions de ski sont bonnes ce lundi 28 décembre, mais les cailloux sont toujours présents dans les premiers 500 m de la piste du Grand Remblai où la machine n'est pas repassée. Nous vous conseillons donc toujours, depuis la porte d'entrée, de prendre à gauche la montée du Grand Remblai et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village.\nRappel : Il n'y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).",
    "snowMin": 25.0,
    "snowMax": 25.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 30.0,
    "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-27T06:33:01+00:00",
+   "publishedAt": "2026-12-28T06:34:59+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1246,5 +1246,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T06:31:04+00:00"
+ "fetchedAt": "2026-12-28T06:36:02+00:00"
 }
