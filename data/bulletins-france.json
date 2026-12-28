@@ -815,21 +815,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
    "message": "",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "snowMin": 10.0,
+   "snowMax": 10.0,
    "snowReports": [
     {
      "name": "Station La Chalp de Crévoux",
      "alt": 1650,
-     "snow": 15.0,
+     "snow": 10.0,
      "quality": "Damée"
     }
    ],
    "quality": "Damée",
    "lastSnowfall": "2026-12-20",
    "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T07:49:59+00:00",
+   "snowUpdated": "2026-12-28",
+   "publishedAt": "2026-12-28T13:44:13+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1279,7 +1279,7 @@
    "name": "Haut Champsaur",
    "open": true,
    "status": "Ouvert jusqu'à 15h00",
-   "message": "Joyeux Noêl pour tous et beaucoup d'espoir pour les prévisions météorologiques...Une perturbation arrive avant la fin d'année. Suivant les modèles elle devrait être importante ! \nA suivre ....\nEn attendant, un peu de ski et beaucoup de plaisir à gambader sur notre territoire d'exception...Avec le soleil, milles merveilles à découvrir, juste prendre le temps d'ouvrir vos chakras.\n\nHaut Champsaur : 200ml autour du petit lac devant le restaurant L'O2 Area....Accueil et location sur place ouvert de 10 à 15h. Accès gratuit.\nValgaudemar : Fermé. Prolonger la digestion par une belle promenade ! A vos baskets.\n\nBelle journée",
+   "message": "Le soleil réjouie notre espoir de voir de nouvelles perturbations en chemin... Jeudi, vendredi et lundi prochain s'annoncent pluvieux neigeux !\nHaut Champsaur : La bouclette demeure devant la base de loisirs d'Orcières, 200ml en alternatif ou skating repris tous les jours dans un sens et dans l'autre, accès gratuit.\nRecord établi à 6km sur cette anneau ! A vous de le dépasser !\nValgaudemar : Domaine fermé, juste de la promenade ou du trail au cœur de cette vallée grandiose.\n\nBelle journée",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2541,13 +2541,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 5,
    "xcTotal": 13,
    "openTrails": [
     "Champ-Bellet <> Lame",
     "Les Planchettes",
     "Les Iscles",
-    "Les Arras",
     "Boucle Gratuite",
     "La Source"
    ],
@@ -2677,7 +2676,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 19,
    "xcTotal": 21,
    "openTrails": [
     "LE PRAT",
@@ -2697,7 +2696,8 @@
     "LE PLANEL",
     "PANORAMIQUE",
     "GALLINE",
-    "PRAT MOLL"
+    "PRAT MOLL",
+    "FINESTRE"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-de-beille"
   },
@@ -3314,7 +3314,7 @@
    "name": "Le Poli / Fontaine Ferry - Xonrupt",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Le domaine est en accès libre et gratuit. Le site ne fait l'objet d'aucun service se secours par le service des pistes.\nLe damage est assuré en fonction des conditions d'enneigement.\n\nEn cas d'urgence contacter les secours publics en composant le 112 ou le 15.",
+   "message": "Le domaine est en accès libre et gratuit.\n\nAucun service de secours n'est assuré par le service des pistes.\n\nLe damage est assuré en fonction des conditions d'enneigement.\n\nEn cas d'urgence contacter les secours publics en composant le 112 ou le 15.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3333,5 +3333,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-28T12:49:26+00:00"
+ "fetchedAt": "2026-12-28T13:49:36+00:00"
 }
