@@ -216,27 +216,27 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "snowMin": 10.0,
+   "snowMax": 10.0,
    "snowReports": [
     {
      "name": "Piste Ski",
      "alt": 1250,
-     "snow": 15.0,
+     "snow": 10.0,
      "quality": "Damée"
     },
     {
      "name": "Piste Raquettes",
      "alt": 1250,
-     "snow": 15.0,
+     "snow": 10.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Damée",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T09:08:05+00:00",
+   "snowUpdated": "2026-12-28",
+   "publishedAt": "2026-12-28T08:01:44+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1238,5 +1238,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T08:01:06+00:00"
+ "fetchedAt": "2026-12-28T08:06:03+00:00"
 }
