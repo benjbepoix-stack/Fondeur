@@ -883,7 +883,7 @@
    "name": "Station des Rousses",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour à tous, aujourd'hui, Secteur du Massacre : ouvert au départ de la Frasse . Piste La Dolarde, Les Tuffes, Les Logettes\nSecteur Risoux : ouvert avec un départ depuis la Combe du Vert et les Combettes. Equipements obligatoires pour monter. Bon ski à tous!",
+   "message": "Ouverture du massif du Risoux au départ de la Combe du Vert et des Combettes. (env. 24km)\nOuverture du massif du Massacre. Départ depuis \"La Frasse\" , Piste La Dolarde, Les Logettes, Les Tuffes\nEquipements routiers obligatoires",
    "snowMin": 25.0,
    "snowMax": 55.0,
    "snowReports": [
@@ -904,7 +904,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-27T07:49:32+00:00",
+   "publishedAt": "2026-12-28T08:59:09+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1240,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T08:56:03+00:00"
+ "fetchedAt": "2026-12-28T09:01:01+00:00"
 }
