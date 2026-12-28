@@ -1418,8 +1418,8 @@
    "quality": "Neige de culture",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-18",
-   "publishedAt": "2026-12-18T06:47:13+00:00",
+   "snowUpdated": "2026-12-28",
+   "publishedAt": "2026-12-28T07:03:39+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1826,8 +1826,8 @@
    "quality": "Damée",
    "lastSnowfall": "2026-12-21",
    "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T07:37:52+00:00",
+   "snowUpdated": "2026-12-28",
+   "publishedAt": "2026-12-28T07:08:33+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1986,8 +1986,8 @@
   },
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
-   "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 60.0,
    "snowMax": 60.0,
@@ -2008,9 +2008,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Le Gollet d'en bas",
+    "Les Ascets",
+    "Bellavarde",
+    "Le Plateau",
+    "L'Endryre",
+    "La Vincent VITTOZ"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-confins-la-clusaz"
   },
   "les-contamines-montjoie": {
@@ -2354,28 +2361,28 @@
    "name": "Nâves",
    "open": false,
    "status": "Ouvre de 09h30 à 16h15",
-   "message": "Pistes damées le 26.12 au soir : dottan, raisses, grand plan, boarder cross, terreaux, thuiles, beauregard, Carolet\nConditions excellentes \n\n-1 degrés à 1h30\n\nRisque avalanche 2/5",
-   "snowMin": 35.0,
-   "snowMax": 110.0,
+   "message": "Toutes les pistes ont été damées le 27.12 au soir.\n5 cm de neige fraiche supplémentaires au carolet/1 cm au tovet\n\n-1 degrés à 1h30\n\nRisque avalanche 2/5",
+   "snowMin": 36.0,
+   "snowMax": 115.0,
    "snowReports": [
     {
      "name": "Station Tovet",
      "alt": 1560,
-     "snow": 35.0,
+     "snow": 36.0,
      "quality": "Damée"
     },
     {
      "name": "Sommet Lac du Bozon",
      "alt": 2080,
-     "snow": 110.0,
+     "snow": 115.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-21",
+   "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T01:13:39+00:00",
+   "publishedAt": "2026-12-28T07:21:19+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3104,5 +3111,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-28T06:24:30+00:00"
+ "fetchedAt": "2026-12-28T07:24:36+00:00"
 }
