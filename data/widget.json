@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T09:16:07.488Z",
+ "generatedAt": "2026-12-28T09:24:45.503Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-28T09:16:06+00:00",
+ "bulletinsAt": "2026-12-28T09:21:03+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -38,9 +38,9 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1150,
-   "score": 79,
+   "score": 80,
    "level": "good",
-   "verdict": "Très bonnes conditions",
+   "verdict": "Excellentes conditions",
    "depth": 55,
    "measured": true,
    "fresh72": 2,
@@ -89,6 +89,34 @@
    }
   },
   {
+   "id": "fr-2161",
+   "name": "Bellefontaine",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1100,
+   "score": 51,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 25,
+   "measured": true,
+   "fresh72": 2,
+   "tMin": 0,
+   "tMax": 3,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 2,
+   "xcTotal": 14,
+   "minutes": 85,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-1775",
    "name": "Sur-Lyand · Grand Colombier",
    "country": "FR",
@@ -107,34 +135,6 @@
    "xcOpen": 8,
    "xcTotal": 8,
    "minutes": 171,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-2161",
-   "name": "Bellefontaine",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1100,
-   "score": 50,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 25,
-   "measured": true,
-   "fresh72": 2,
-   "tMin": 0,
-   "tMax": 3,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 2,
-   "xcTotal": 14,
-   "minutes": 85,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -234,7 +234,7 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1000,
-   "score": 42,
+   "score": 43,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 14,
@@ -306,6 +306,34 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-20380",
+   "name": "Haut Saugeais Blanc",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 1,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 13,
+   "minutes": 18,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -481,6 +509,34 @@
    }
   },
   {
+   "id": "fr-1854",
+   "name": "Arc-sous-Cicon",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 1,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 33,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-les-cernets-les-verrières",
    "name": "Les Cernets · Les Verrières",
    "country": "CH",
@@ -577,7 +633,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -857,7 +913,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 27,
    "xcOpen": null,
@@ -885,7 +941,7 @@
    "measured": false,
    "fresh72": 2,
    "tMin": 0,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1255,62 +1311,6 @@
    "xcOpen": 0,
    "xcTotal": 13,
    "minutes": 183,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-20380",
-   "name": "Haut Saugeais Blanc",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 9,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 13,
-   "minutes": 18,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1854",
-   "name": "Arc-sous-Cicon",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 9,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 33,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
