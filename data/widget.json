@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-28T22:00:51.925Z",
+ "generatedAt": "2026-12-28T23:03:37.157Z",
  "origin": "Ville-du-Pont",
- "summary": "Superbe glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-28T22:00:51+00:00",
+ "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
+ "bulletinsAt": "2026-12-28T23:00:51+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -10,22 +10,22 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 81,
+   "score": 85,
    "level": "good",
    "verdict": "Excellentes conditions",
    "depth": 40,
    "measured": true,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 2,
+   "tMin": -1,
+   "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 6,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -38,19 +38,47 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1200,
-   "score": 78,
+   "score": 79,
    "level": "good",
    "verdict": "Très bonnes conditions",
    "depth": 60,
    "measured": true,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 3,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 19,
    "xcTotal": 30,
    "minutes": 116,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2161",
+   "name": "Bellefontaine",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1100,
+   "score": 51,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 25,
+   "measured": true,
+   "fresh72": 2,
+   "tMin": 1,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 2,
+   "xcTotal": 14,
+   "minutes": 85,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -89,27 +117,27 @@
    }
   },
   {
-   "id": "fr-2161",
-   "name": "Bellefontaine",
+   "id": "fr-4491",
+   "name": "Chaux-Neuve · Le Pré Poncet",
    "country": "FR",
-   "region": "Jura",
-   "alt": 1100,
-   "score": 49,
+   "region": "Doubs",
+   "alt": 1000,
+   "score": 47,
    "level": "mid",
    "verdict": "Conditions moyennes",
-   "depth": 25,
+   "depth": 20,
    "measured": true,
-   "fresh72": 2,
-   "tMin": 0,
-   "tMax": 4,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
-   "xcTotal": 14,
-   "minutes": 85,
+   "xcOpen": 3,
+   "xcTotal": 10,
+   "minutes": 73,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -122,13 +150,13 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1300,
-   "score": 48,
+   "score": 46,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 20,
    "measured": false,
    "fresh72": 1,
-   "tMin": -1,
+   "tMin": 0,
    "tMax": 2,
    "kmOpen": 15,
    "kmTotal": 49,
@@ -145,55 +173,27 @@
    }
   },
   {
-   "id": "fr-4491",
-   "name": "Chaux-Neuve · Le Pré Poncet",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1000,
-   "score": 46,
-   "level": "mid",
-   "verdict": "Conditions moyennes",
-   "depth": 20,
-   "measured": true,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 3,
-   "xcTotal": 10,
-   "minutes": 73,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1944",
    "name": "Morbier",
    "country": "FR",
    "region": "Jura",
    "alt": 1000,
-   "score": 42,
+   "score": 43,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 14,
    "measured": true,
    "fresh72": 2,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 2,
    "xcTotal": 12,
    "minutes": 89,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -206,14 +206,14 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 39,
+   "score": 42,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 16,
    "measured": false,
    "fresh72": 3,
-   "tMin": -1,
-   "tMax": 1,
+   "tMin": -2,
+   "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -224,8 +224,8 @@
     "color": "#8057b8"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -234,14 +234,14 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 23,
+   "score": 24,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 6,
    "measured": false,
    "fresh72": 2,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -268,7 +268,7 @@
    "depth": 8,
    "measured": true,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -276,8 +276,8 @@
    "xcTotal": 10,
    "minutes": 50,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -297,7 +297,7 @@
    "measured": true,
    "fresh72": 2,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -306,34 +306,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-20380",
-   "name": "Haut Saugeais Blanc",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 13,
-   "minutes": 18,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -352,16 +324,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 7,
    "minutes": 21,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -380,7 +352,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -388,8 +360,8 @@
    "xcTotal": 4,
    "minutes": 23,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -408,16 +380,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 31,
    "minutes": 24,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -436,7 +408,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -444,8 +416,8 @@
    "xcTotal": null,
    "minutes": 25,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -464,16 +436,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 18,
    "minutes": 32,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -492,13 +464,41 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 10,
    "minutes": 32,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1854",
+   "name": "Arc-sous-Cicon",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 33,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -520,16 +520,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 39,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -548,16 +548,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 11,
    "minutes": 42,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -576,8 +576,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -604,8 +604,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -632,8 +632,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 0,
-   "tMax": 3,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 45,
    "xcOpen": null,
@@ -668,8 +668,8 @@
    "xcTotal": null,
    "minutes": 47,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -688,7 +688,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -696,8 +696,8 @@
    "xcTotal": null,
    "minutes": 55,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -716,8 +716,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -745,7 +745,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -772,8 +772,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -800,8 +800,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 0,
-   "tMax": 3,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 32,
    "xcOpen": null,
@@ -828,16 +828,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 4,
+   "tMin": 2,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 44,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 75,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -857,7 +857,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -884,16 +884,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 27,
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 78,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -912,16 +912,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 2,
-   "tMin": 0,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 17,
    "minutes": 80,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -940,7 +940,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 0,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -968,8 +968,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 2,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -996,8 +996,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1024,8 +1024,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
-   "tMax": 5,
+   "tMin": 2,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1052,7 +1052,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": 0,
    "kmTotal": 19,
@@ -1060,8 +1060,8 @@
    "xcTotal": null,
    "minutes": 92,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1080,7 +1080,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -1108,8 +1108,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 0,
-   "tMax": 3,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1137,7 +1137,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1164,7 +1164,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 5,
    "kmOpen": 0,
    "kmTotal": 49,
@@ -1192,16 +1192,16 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
-   "tMax": 5,
+   "tMin": 1,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 3,
    "minutes": 144,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1221,7 +1221,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1248,8 +1248,8 @@
    "depth": 1,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1277,7 +1277,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1293,8 +1293,8 @@
    }
   },
   {
-   "id": "fr-1854",
-   "name": "Arc-sous-Cicon",
+   "id": "fr-20380",
+   "name": "Haut Saugeais Blanc",
    "country": "FR",
    "region": "Doubs",
    "alt": 950,
@@ -1304,13 +1304,13 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 33,
+   "xcTotal": 13,
+   "minutes": 18,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
