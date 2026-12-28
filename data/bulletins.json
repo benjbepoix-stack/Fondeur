@@ -990,8 +990,8 @@
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "1.3/4.5 km Classique, fermées · 1.3/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 1.3,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
    "kmTotal": 4.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
@@ -1240,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T08:26:02+00:00"
+ "fetchedAt": "2026-12-28T08:31:01+00:00"
 }
