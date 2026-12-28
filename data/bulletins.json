@@ -153,7 +153,7 @@
    "name": "Pré Poncet",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous,\nLa chaleur de la journée de samedi a fait quelques dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet. Tout a été fait au rouleau cette nuit, des cailloux apparaissent dans la montée et la descente de La Jaique.\nSauge, Paradis, Petite Verrière, Faivre sont fermées.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet qui est encore relativement bonne à skier.\nSkis cailloux.\nEn attente d'une rechute et du froid... soyez prudents dans les descentes\nBon ski.",
+   "message": "Bonjour à tous,\nTarif réduit aujourd'hui, en effet, la chaleur des derniers jours a fait des dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet.\nLe rouleau a été passé sur Citadelle, Gentiane, Citerne et Verdet. Le reste est fermé.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet.\nSkis cailloux.\nEn attente d'une rechute et du froid..",
    "snowMin": 6.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -174,7 +174,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-27T07:15:38+00:00",
+   "publishedAt": "2026-12-28T07:21:32+00:00",
    "updated": "2026-12-28",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1240,5 +1240,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-28T07:21:01+00:00"
+ "fetchedAt": "2026-12-28T07:26:00+00:00"
 }
