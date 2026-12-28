@@ -53,7 +53,7 @@
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Enneigement très faible accès gratuit",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -491,7 +491,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 12h15",
+   "status": "Ouvre de 13h15 à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -1077,13 +1077,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 17,
+   "xcOpen": 14,
    "xcTotal": 18,
    "openTrails": [
-    "La Croix de Bournillon",
-    "La Corna",
     "Liaison Glacière Croix de Bournillon",
-    "La Grosse Sapine",
     "Bournette",
     "Piste partagée \"la Doline\"",
     "Doline raccourci",
@@ -1894,7 +1891,7 @@
    "name": "Le Grand-Bornand",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Ouverture du domaine nordique dès le sam 12/12 de 09h à 16h30\nA partir du 19/12 : ouverture de la piste de Terret ainsi que le chalet d'accueil + Parcours d'apprentissage de la coupe du monde (1.5km)\nSecteur Lormay et les Plans ouvert.(12KM)\nTarif 12 € adulte et 5,50€ jeune.",
+   "message": "",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -3336,5 +3333,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-28T10:39:23+00:00"
+ "fetchedAt": "2026-12-28T11:49:27+00:00"
 }
