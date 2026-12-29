@@ -253,14 +253,14 @@
      "name": "Station",
      "alt": 1500,
      "snow": 80.0,
-     "quality": "Douce"
+     "quality": "Dure"
     }
    ],
-   "quality": "Douce",
+   "quality": "Dure",
    "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T07:38:04+00:00",
+   "snowUpdated": "2026-12-29",
+   "publishedAt": "2026-12-29T07:05:23+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1982,21 +1982,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 60.0,
-   "snowMax": 60.0,
+   "snowMin": 40.0,
+   "snowMax": 40.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1420,
-     "snow": 60.0,
+     "snow": 40.0,
      "quality": "Damée"
     }
    ],
    "quality": "Damée",
    "lastSnowfall": "2026-12-27",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T07:10:21+00:00",
+   "snowUpdated": "2026-12-29",
+   "publishedAt": "2026-12-29T07:09:29+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3102,5 +3102,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T07:04:29+00:00"
+ "fetchedAt": "2026-12-29T07:21:18+00:00"
 }

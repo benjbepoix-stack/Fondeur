@@ -151,9 +151,9 @@
   },
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
-   "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonjour à tous,\nTarif réduit aujourd'hui, en effet, la chaleur des derniers jours a fait des dégâts, la dameuse ne peut plus passer sur la partie haute du Pré Poncet.\nLe rouleau a été passé sur Citadelle, Gentiane, Citerne et Verdet. Le reste est fermé.\nLe double-sens est toujours d'actualité afin d' accéder à Verdet.\nSkis cailloux.\nEn attente d'une rechute et du froid..",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "Bonjour à tous,\nLe site du Pré Poncet est fermé. Nous attendons avec impatience le retour de la neige et du froid.\nÀ très vite.",
    "snowMin": 6.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -174,18 +174,14 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T07:21:32+00:00",
+   "publishedAt": "2026-12-29T07:16:36+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 0,
    "xcTotal": 10,
-   "openTrails": [
-    "La Citadelle",
-    "Le Verdet",
-    "Les Gentianes"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet",
    "messageSource": "ENJ"
   },
@@ -1232,5 +1228,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T07:16:07+00:00"
+ "fetchedAt": "2026-12-29T07:17:43+00:00"
 }
