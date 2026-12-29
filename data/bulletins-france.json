@@ -204,14 +204,21 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
+   "snowMin": 5.0,
+   "snowMax": 5.0,
+   "snowReports": [
+    {
+     "name": "Station Ballon d'Alsace",
+     "alt": 1247,
+     "snow": 5.0,
+     "quality": "Humide"
+    }
+   ],
+   "quality": "Humide",
    "lastSnowfall": null,
    "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "snowUpdated": "2026-12-29",
+   "publishedAt": "2026-12-29T09:26:29+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2933,7 +2940,7 @@
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "La glisse est excellente\n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n\nA bientôt sur les pistes",
+   "message": "La glisse est excellente\nPiste ouverte de 9h à 16h\n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n\nA bientôt sur les pistes",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -2953,12 +2960,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 6,
    "xcTotal": 10,
    "openTrails": [
     "Maison Méane",
     "Le Pont Rouge",
     "Malboisset",
+    "La Confrérie",
     "Le Lauzanier",
     "Lacroix"
    ],
@@ -3330,5 +3338,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T09:24:48+00:00"
+ "fetchedAt": "2026-12-29T10:34:37+00:00"
 }
