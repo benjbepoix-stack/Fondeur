@@ -693,11 +693,11 @@
   },
   "morbier": {
    "name": "Morbier",
-   "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Ouverture du secteur Glacier : Conditions acceptables sur Petit + Gd Glacier + Les Bornes raquettes . Damage plan lisse tracté renouvelé chaque jour, avec ré-enneigement ponctuel..\nAttention : conditions limitées par le faible enneigement (13 cm).. Soyez prudents, skis cailloux recommandés.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h.\nLuge possible à la Hte Combe et Piste bouées ouverte aux Gentianes, près de l'alpin.\nA bientôt, en attendant les nouvelles chutes dès jeudi prochain !",
    "snowMin": 0.0,
-   "snowMax": 14.0,
+   "snowMax": 10.0,
    "snowReports": [
     {
      "name": "Secteur Plaine des Marais",
@@ -708,31 +708,28 @@
     {
      "name": "Secteur Hte Combe",
      "alt": 1035,
-     "snow": 6.0,
+     "snow": 1.0,
      "quality": "Croûtée"
     },
     {
      "name": "Secteur Glacier",
      "alt": 1080,
-     "snow": 14.0,
+     "snow": 10.0,
      "quality": "Damée"
     }
    ],
    "quality": "Lourde",
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-26",
+   "snowUpdated": "2026-12-29",
    "publishedAt": "2026-12-28T23:58:36+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 0,
    "xcTotal": 12,
-   "openTrails": [
-    "Le Petit Glacier",
-    "Le Glacier"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier",
    "messageSource": "ENJ"
   },
@@ -1215,5 +1212,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T17:31:03+00:00"
+ "fetchedAt": "2026-12-29T17:46:06+00:00"
 }
