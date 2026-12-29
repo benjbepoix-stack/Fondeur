@@ -2805,8 +2805,8 @@
   },
   "savoie-grand-revard": {
    "name": "Savoie Grand Revard",
-   "open": true,
-   "status": "Ouvert jusqu'à 20h30",
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Les conditions de ski se sont encore dégradées ces \nderniers jours, des cailloux/terre peuvent affleurer ici \nou là. Les pistes au départ de la Féclaz et Crolles sont \nencore bien skiables par contre le secteur de St \nFrançois de Sales est déconseillé au départ et en \nboucle.\nConditions dégradées également sur le plateau sud.",
    "snowMin": 45.0,
    "snowMax": 45.0,
@@ -2827,14 +2827,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 0,
    "xcTotal": 28,
-   "openTrails": [
-    "Creux Froid",
-    "Plan Goÿ",
-    "Le Sapey",
-    "L'Olette"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/savoie-grand-revard"
   },
   "schnepfenried": {
@@ -3098,5 +3093,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T19:03:53+00:00"
+ "fetchedAt": "2026-12-29T20:03:46+00:00"
 }
