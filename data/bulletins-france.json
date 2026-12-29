@@ -498,7 +498,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 12h15",
+   "status": "Ouvre de 13h15 à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -3338,5 +3338,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T10:34:37+00:00"
+ "fetchedAt": "2026-12-29T11:34:45+00:00"
 }
