@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T07:41:04.034Z",
+ "generatedAt": "2026-12-29T07:46:05.172Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-29T07:41:03+00:00",
+ "bulletinsAt": "2026-12-29T07:46:04+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -10,7 +10,7 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 86,
+   "score": 83,
    "level": "good",
    "verdict": "Excellentes conditions",
    "depth": 40,
@@ -20,7 +20,7 @@
    "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 4,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {
