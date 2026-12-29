@@ -864,7 +864,7 @@
   },
   "station-des-rousses": {
    "name": "Station des Rousses",
-   "open": true,
+   "open": false,
    "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous, aujourd'hui, Secteur du Massacre : ouvert au départ de la Frasse . Piste La Dolarde, Les Tuffes, Les Logettes\nSecteur Risoux : ouvert avec un départ depuis la Combe du Vert et les Combettes. Equipements obligatoires pour monter. Bon ski à tous!",
    "snowMin": 20.0,
@@ -892,17 +892,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 0,
    "xcTotal": 29,
-   "openTrails": [
-    "Liaison La Combe du Vert (2)",
-    "Les Logettes",
-    "Les Tuffes",
-    "Liaison La Combe du Vert (1)",
-    "La Dolarde",
-    "La Pierre Levée (petite)",
-    "Le Crêt des Sauges"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses",
    "messageSource": "ENJ"
   },
@@ -1223,5 +1215,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T16:31:04+00:00"
+ "fetchedAt": "2026-12-29T16:46:05+00:00"
 }

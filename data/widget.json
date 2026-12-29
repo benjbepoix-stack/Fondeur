@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T16:31:06.199Z",
+ "generatedAt": "2026-12-29T16:49:37.170Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-29T16:31:04+00:00",
+ "bulletinsAt": "2026-12-29T16:46:05+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -30,34 +30,6 @@
    "waxPm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-2698",
-   "name": "Station des Rousses",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1150,
-   "score": 83,
-   "level": "good",
-   "verdict": "Excellentes conditions",
-   "depth": 50,
-   "measured": true,
-   "fresh72": 2,
-   "tMin": 0,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 7,
-   "xcTotal": 29,
-   "minutes": 101,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    }
   },
   {
@@ -250,6 +222,34 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2698",
+   "name": "Station des Rousses",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1150,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 35,
+   "measured": true,
+   "fresh72": 2,
+   "tMin": 0,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 29,
+   "minutes": 101,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
