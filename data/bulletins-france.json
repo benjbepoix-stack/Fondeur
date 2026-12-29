@@ -1178,7 +1178,7 @@
    "name": "Gérardmer",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "En attente des prochaines chutes de neige",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1285,8 +1285,8 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "open": false,
+   "status": "Ouvre demain de 10h00 à 15h00",
    "message": "Elle arrive samedi. Ce sera un réveillon bien arrosé puis la neige devrait tombée sur nos domaines nordiques en abondance ! \n\nHaut Champsaur : Domaine ouvert avec la bouclette de 200ml, damée tracée tous les jours. Ce matin -8°C à Chauffarel, un peu de froid ça fait du bien ! Soleil pour la pause méridienne.\nPlus haut à Orcières Merlette sur le plateau de Roche Rousse 2 boucles sont offertes 800ml et 1 km en plan lisse uniquement. La montée en télemixte coûte 7,50€ aux personnes qui possèdent un pass saison. \nInfo pour confirmer l'ouverture par tel au 04 92 55 89 89.\n\nEt pour changer de vallée, Champoléon offre des itinéraires raquettes ensoleillés le matin et une super auberge... A découvrir ! \n\nValgaudemar : Domaine nordique fermé, itinéraires raquettes balisés. Au cœur des Ecrins, plonger dans cette nature ! \nBelle journée !",
    "snowMin": null,
    "snowMax": null,
@@ -1300,11 +1300,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 7,
-   "openTrails": [
-    "Branquet"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
@@ -2867,8 +2865,8 @@
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
-   "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 15h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2882,11 +2880,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 2,
-   "openTrails": [
-    "Stade de biathlon"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/queyras-arvieux-ceillac-molines-st-veran-abries"
   },
   "ratery": {
@@ -3266,7 +3262,7 @@
   "villar-d-arene": {
    "name": "Villar d'Arene",
    "open": true,
-   "status": "Ouvert jusqu'à 15h30",
+   "status": "Ouvre demain de 09h00 à 15h30",
    "message": "Le domaine est ouvert entièrement !\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
@@ -3280,14 +3276,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 1,
    "xcTotal": 5,
    "openTrails": [
-    "Boucle du camping",
-    "Les Lides",
-    "Haut du Moulin",
-    "Rocher d'escalade",
-    "Pont des Brebis"
+    "Boucle du camping"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-d-arene"
   },
@@ -3338,5 +3330,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T13:49:33+00:00"
+ "fetchedAt": "2026-12-29T14:49:34+00:00"
 }
