@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T12:46:03.910Z",
+ "generatedAt": "2026-12-29T13:01:06.536Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-29T12:46:03+00:00",
+ "bulletinsAt": "2026-12-29T13:01:04+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -140,8 +140,8 @@
     "color": "#c23b3b"
    },
    "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -173,6 +173,34 @@
    }
   },
   {
+   "id": "ch-le-marchairuz",
+   "name": "Le Marchairuz",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1440,
+   "score": 46,
+   "level": "mid",
+   "verdict": "Conditions moyennes",
+   "depth": 18,
+   "measured": false,
+   "fresh72": 3,
+   "tMin": -2,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 88,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
    "id": "fr-1944",
    "name": "Morbier",
    "country": "FR",
@@ -198,34 +226,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-le-marchairuz",
-   "name": "Le Marchairuz",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1440,
-   "score": 45,
-   "level": "mid",
-   "verdict": "Conditions moyennes",
-   "depth": 17,
-   "measured": false,
-   "fresh72": 3,
-   "tMin": -2,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 88,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
@@ -1025,7 +1025,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1077,7 +1077,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 2,
+   "depth": 4,
    "measured": false,
    "fresh72": 2,
    "tMin": 0,
@@ -1221,7 +1221,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
-   "tMax": 4,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1273,7 +1273,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 1,
+   "depth": 0,
    "measured": false,
    "fresh72": 0,
    "tMin": 1,
