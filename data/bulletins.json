@@ -377,7 +377,7 @@
    "name": "Giron 1000",
    "open": false,
    "status": "Domaine fermé",
-   "message": "INFORMATION – FERMETURE DE LA STATION\n\nAu vu des conditions météorologiques actuelles nous avons pris la décision de fermer la station demain.\n\nCette décision vise à préserver au maximum le peu de manteau neigeux restant, dans l'attente des précipitations annoncées en fin de semaine.\n\nNous espérons ainsi pouvoir retrouver de meilleures conditions et ne manquerons pas de vous tenir informés de la réouverture de la station dès que les précipitations auront eu lieu et que les conditions le permettront.\n\n???? Merci à toutes et à tous pour votre compréhension et votre soutien.\n\nÀ très bientôt sur les pistes ! ❄️",
+   "message": "Domaine fermé",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -385,7 +385,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-28T06:12:28+00:00",
+   "publishedAt": "2026-12-29T10:06:02+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1227,5 +1227,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T10:01:04+00:00"
+ "fetchedAt": "2026-12-29T10:16:10+00:00"
 }
