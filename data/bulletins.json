@@ -237,17 +237,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 8,
+   "xcOpen": 5,
    "xcTotal": 8,
    "openTrails": [
     "La Combe Giret",
-    "Liaison Grange d'en haut",
     "La Grange neuve",
     "Les cros",
     "Les Combes",
-    "Les sapins",
-    "Liaison sous la croix",
-    "Liaison chalet d'arvieres"
+    "Les sapins"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-de-sur-lyand-grand-colombier"
   },
@@ -299,7 +296,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 16,
    "xcTotal": 30,
    "openTrails": [
     "Les Bisons",
@@ -308,10 +305,8 @@
     "La Combe Froide",
     "La Ramble",
     "Malatrait",
-    "Les Closettes",
     "Liaison la Regarde d'en bas",
     "Les Forêts Monts",
-    "Les Tourbières",
     "La Combe à la Chèvre",
     "La Futaie",
     "Liaison La Regarde d'en haut",
@@ -1225,5 +1220,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T08:01:02+00:00"
+ "fetchedAt": "2026-12-29T08:06:04+00:00"
 }
