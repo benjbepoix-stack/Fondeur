@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T03:01:05.367Z",
+ "generatedAt": "2026-12-29T04:04:30.754Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-29T03:01:04+00:00",
+ "bulletinsAt": "2026-12-29T04:01:03+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -122,7 +122,7 @@
    "country": "FR",
    "region": "Doubs",
    "alt": 1000,
-   "score": 47,
+   "score": 48,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 20,
