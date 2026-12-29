@@ -976,7 +976,7 @@
   "font-durle": {
    "name": "Font d'Urle",
    "open": true,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 45.0,
    "snowMax": 55.0,
@@ -1117,7 +1117,7 @@
   "grand-echaillon": {
    "name": "Grand Echaillon",
    "open": true,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 20.0,
    "snowMax": 35.0,
@@ -1314,7 +1314,7 @@
   "herbouilly": {
    "name": "Herbouilly",
    "open": true,
-   "status": "Ouvert",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 56.0,
@@ -3095,5 +3095,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-28T23:03:36+00:00"
+ "fetchedAt": "2026-12-29T00:03:40+00:00"
 }
