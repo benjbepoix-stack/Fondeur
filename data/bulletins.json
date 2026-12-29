@@ -296,7 +296,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 16,
+   "xcOpen": 15,
    "xcTotal": 30,
    "openTrails": [
     "Les Bisons",
@@ -313,7 +313,6 @@
     "Multi-activités Lajoux",
     "Les Molunes",
     "Croaby",
-    "Les Mouilles",
     "Liaison Les Mouilles - L'Anquerne"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
@@ -872,26 +871,26 @@
    "open": false,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous, aujourd'hui, Secteur du Massacre : ouvert au départ de la Frasse . Piste La Dolarde, Les Tuffes, Les Logettes\nSecteur Risoux : ouvert avec un départ depuis la Combe du Vert et les Combettes. Equipements obligatoires pour monter. Bon ski à tous!",
-   "snowMin": 25.0,
-   "snowMax": 55.0,
+   "snowMin": 20.0,
+   "snowMax": 50.0,
    "snowReports": [
     {
      "name": "Secteur Pige du massacre",
      "alt": 1350,
-     "snow": 55.0,
-     "quality": "Fraîche"
+     "snow": 50.0,
+     "quality": "Dure"
     },
     {
      "name": "Station Secteur Risoux",
      "alt": 1267,
-     "snow": 25.0,
+     "snow": 20.0,
      "quality": "Fraîche"
     }
    ],
-   "quality": "Fraîche",
+   "quality": "Dure",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-28",
+   "snowUpdated": "2026-12-29",
    "publishedAt": "2026-12-29T07:32:43+00:00",
    "updated": "2026-12-29",
    "lastGrooming": null,
@@ -1220,5 +1219,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-29T08:06:04+00:00"
+ "fetchedAt": "2026-12-29T08:11:02+00:00"
 }
