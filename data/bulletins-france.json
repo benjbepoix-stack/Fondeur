@@ -686,9 +686,9 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/col-de-marcieu"
   },
   "col-de-rousset": {
-   "name": "Col de Rousset",
+   "name": "Col de Rousset, Espace Poirée",
    "open": false,
-   "status": "Aucune information",
+   "status": "",
    "message": "",
    "snowMin": 13.0,
    "snowMax": 45.0,
@@ -3095,5 +3095,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T05:04:28+00:00"
+ "fetchedAt": "2026-12-29T06:04:28+00:00"
 }
