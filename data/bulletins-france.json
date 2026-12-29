@@ -203,7 +203,7 @@
    "name": "Ballon d'Alsace",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Ouverture du domaine skiable dès que l'enneigement sera suffisant.",
    "snowMin": 5.0,
    "snowMax": 5.0,
    "snowReports": [
@@ -498,7 +498,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvre de 13h15 à 16h00",
+   "status": "Ouvert jusqu'à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -766,7 +766,7 @@
     {
      "name": "Station Col de Rousset - Station",
      "alt": 1250,
-     "snow": 25.0,
+     "snow": 15.0,
      "quality": ""
     },
     {
@@ -1201,13 +1201,13 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 20.0,
+   "snowMin": 10.0,
    "snowMax": 35.0,
    "snowReports": [
     {
      "name": "Station Grand Echaillon - Station",
      "alt": 1200,
-     "snow": 20.0,
+     "snow": 10.0,
      "quality": "Fraîche"
     },
     {
@@ -1407,13 +1407,13 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 40.0,
+   "snowMin": 25.0,
    "snowMax": 56.0,
    "snowReports": [
     {
      "name": "Station Herbouilly - Station",
      "alt": 1300,
-     "snow": 40.0,
+     "snow": 25.0,
      "quality": ""
     },
     {
@@ -2301,13 +2301,13 @@
    "open": false,
    "status": "Ouvert",
    "message": "",
-   "snowMin": 20.0,
+   "snowMin": 10.0,
    "snowMax": 25.0,
    "snowReports": [
     {
      "name": "Station Lus la Jarjatte - Station",
      "alt": 1180,
-     "snow": 20.0,
+     "snow": 10.0,
      "quality": ""
     },
     {
@@ -3338,5 +3338,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T11:34:45+00:00"
+ "fetchedAt": "2026-12-29T12:34:41+00:00"
 }
