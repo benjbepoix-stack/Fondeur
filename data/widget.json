@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T06:56:05.558Z",
+ "generatedAt": "2026-12-29T07:04:29.848Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-29T06:56:04+00:00",
+ "bulletinsAt": "2026-12-29T07:01:03+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -122,7 +122,7 @@
    "country": "FR",
    "region": "Doubs",
    "alt": 1000,
-   "score": 52,
+   "score": 53,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
@@ -150,7 +150,7 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1300,
-   "score": 48,
+   "score": 47,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 20,
@@ -158,7 +158,7 @@
    "fresh72": 1,
    "tMin": 0,
    "tMax": 2,
-   "kmOpen": 15,
+   "kmOpen": 13,
    "kmTotal": 49,
    "xcOpen": null,
    "xcTotal": null,

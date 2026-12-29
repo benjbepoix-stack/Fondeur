@@ -1979,8 +1979,8 @@
   },
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
-   "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 60.0,
    "snowMax": 60.0,
@@ -2001,9 +2001,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Le Gollet d'en bas",
+    "Les Ascets",
+    "Bellavarde",
+    "Le Plateau",
+    "L'Endryre",
+    "La Vincent VITTOZ"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-confins-la-clusaz"
   },
   "les-contamines-montjoie": {
@@ -3095,5 +3102,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-29T06:04:28+00:00"
+ "fetchedAt": "2026-12-29T07:04:29+00:00"
 }
