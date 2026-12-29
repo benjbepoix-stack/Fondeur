@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-29T16:16:05.192Z",
+ "generatedAt": "2026-12-29T16:31:06.199Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2026-12-29T16:16:03+00:00",
+ "bulletinsAt": "2026-12-29T16:31:04+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -114,34 +114,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1775",
-   "name": "Sur-Lyand · Grand Colombier",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1350,
-   "score": 50,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 10,
-   "measured": true,
-   "fresh72": 0,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 3,
-   "xcTotal": 8,
-   "minutes": 171,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
@@ -282,6 +254,34 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1775",
+   "name": "Sur-Lyand · Grand Colombier",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1350,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 10,
+   "measured": true,
+   "fresh72": 0,
+   "tMin": 0,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 8,
+   "minutes": 171,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
