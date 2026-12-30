@@ -246,7 +246,7 @@
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Le domaine nordique des Hautes-Combes est ouvert ! De nombreuses pistes de ski pour tous les niveaux, au départ de plusieurs de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Attention en raison des conditions météos des plaques de terres sont apparues sur les pistes les plus basses, prudence. Tous les parcours raquettes sont ouverts !\nBonne glisse ou bonne randonnée !",
+   "message": "Le domaine nordique des Hautes-Combes est ouvert ! De nombreuses pistes de ski pour tous les niveaux, au départ de plusieurs de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Attention en raison des conditions météos des plaques de terres sont apparues sur les pistes les plus basses, prudence. Il n'a pas été possible de damer les parties les plus basses cette nuit mais les parties hautes restent en bon état. Tous les parcours raquettes sont ouverts !\nBonne glisse ou bonne randonnée !",
    "snowMin": 5.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -285,12 +285,12 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-29T07:59:32+00:00",
+   "publishedAt": "2026-12-30T08:04:44+00:00",
    "updated": "2026-12-30",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 15,
+   "xcOpen": 14,
    "xcTotal": 30,
    "openTrails": [
     "Les Bisons",
@@ -306,7 +306,6 @@
     "Liaison La Regarde d'en haut",
     "Multi-activités Lajoux",
     "Les Molunes",
-    "Croaby",
     "Liaison Les Mouilles - L'Anquerne"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
@@ -1216,5 +1215,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-30T08:01:03+00:00"
+ "fetchedAt": "2026-12-30T08:06:03+00:00"
 }
