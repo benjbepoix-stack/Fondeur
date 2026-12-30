@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T21:03:46.426Z",
+ "generatedAt": "2026-12-30T22:03:42.822Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-30T21:00:53+00:00",
+ "bulletinsAt": "2026-12-30T22:00:53+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -66,7 +66,7 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1100,
-   "score": 52,
+   "score": 51,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 15,
