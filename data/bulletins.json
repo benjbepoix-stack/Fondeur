@@ -219,7 +219,7 @@
      "name": "Piste Ski",
      "alt": 1250,
      "snow": 10.0,
-     "quality": "Dure"
+     "quality": "Verglacée"
     },
     {
      "name": "Piste Raquettes",
@@ -228,11 +228,11 @@
      "quality": "Verglacée"
     }
    ],
-   "quality": "Dure",
+   "quality": "Verglacée",
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-29",
-   "publishedAt": "2026-12-29T08:55:15+00:00",
+   "snowUpdated": "2026-12-30",
+   "publishedAt": "2026-12-30T08:15:53+00:00",
    "updated": "2026-12-30",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1215,5 +1215,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-30T08:16:02+00:00"
+ "fetchedAt": "2026-12-30T08:21:01+00:00"
 }
