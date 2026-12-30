@@ -678,14 +678,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 5,
    "xcTotal": 20,
    "openTrails": [
     "Plateau",
     "Louvatières",
     "Petite Grand",
     "Puthod",
-    "Grande Grand",
     "Alain Girod (Vattay)"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine",
@@ -977,15 +976,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
    "noSeason": false,
@@ -1003,6 +993,15 @@
    "kmTotal": 39.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
+  },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
@@ -1212,5 +1211,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-30T07:46:09+00:00"
+ "fetchedAt": "2026-12-30T07:51:03+00:00"
 }
