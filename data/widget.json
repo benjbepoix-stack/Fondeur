@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T08:56:03.908Z",
+ "generatedAt": "2026-12-30T09:01:03.780Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-30T08:56:03+00:00",
+ "bulletinsAt": "2026-12-30T09:01:02+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -376,7 +376,7 @@
    "alt": 1050,
    "score": 10,
    "level": "bad",
-   "verdict": "Pas assez de neige",
+   "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
    "fresh72": 1,
@@ -384,8 +384,8 @@
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 31,
    "minutes": 24,
    "waxAm": {
     "name": "Violet",
