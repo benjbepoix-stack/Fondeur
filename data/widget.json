@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T03:03:37.656Z",
+ "generatedAt": "2026-12-30T04:03:37.929Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits.",
- "bulletinsAt": "2026-12-30T03:00:51+00:00",
+ "bulletinsAt": "2026-12-30T04:00:51+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -101,7 +101,7 @@
    "measured": false,
    "fresh72": 1,
    "tMin": -2,
-   "tMax": 3,
+   "tMax": 4,
    "kmOpen": 13,
    "kmTotal": 49,
    "xcOpen": null,
@@ -332,8 +332,8 @@
    "xcTotal": 13,
    "minutes": 18,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -380,7 +380,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
@@ -604,7 +604,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -752,8 +752,8 @@
    "xcTotal": 13,
    "minutes": 63,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -884,7 +884,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -1024,7 +1024,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 0,
+   "tMin": -1,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -1165,7 +1165,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 6,
+   "tMax": 7,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
