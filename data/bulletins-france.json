@@ -498,7 +498,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvre de 13h15 à 16h00",
+   "status": "Ouvert jusqu'à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -2243,7 +2243,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 19,
    "xcTotal": 20,
    "openTrails": [
     "11-ENDURANCE",
@@ -2256,6 +2256,7 @@
     "17-ARLYSIENNE",
     "13-JUSTINE BRAISAZ",
     "19-NORDIC SKIER CROSS",
+    "STADE NORDIQUE",
     "08-ÉVASION",
     "14-1ER TRACÉ LACHAT",
     "10-JULIA SIMON",
@@ -3311,5 +3312,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-30T11:34:33+00:00"
+ "fetchedAt": "2026-12-30T12:34:36+00:00"
 }
