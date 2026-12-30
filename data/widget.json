@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T15:49:08.838Z",
+ "generatedAt": "2026-12-30T16:01:03.142Z",
  "origin": "Ville-du-Pont",
- "summary": "Superbe glisse aujourd’hui, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-30T15:45:57+00:00",
+ "summary": "Superbe glisse aujourd’hui, regel par endroits.",
+ "bulletinsAt": "2026-12-30T16:00:59+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -61,34 +61,6 @@
    }
   },
   {
-   "id": "fr-2698",
-   "name": "Station des Rousses",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1150,
-   "score": 78,
-   "level": "good",
-   "verdict": "Très bonnes conditions",
-   "depth": 50,
-   "measured": true,
-   "fresh72": 0,
-   "tMin": -1,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 4,
-   "xcTotal": 29,
-   "minutes": 101,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-2161",
    "name": "Bellefontaine",
    "country": "FR",
@@ -99,7 +71,7 @@
    "verdict": "Conditions correctes",
    "depth": 15,
    "measured": true,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": -2,
    "tMax": 5,
    "kmOpen": null,
@@ -239,7 +211,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 5,
    "measured": true,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": -1,
    "tMax": 5,
    "kmOpen": null,
@@ -247,6 +219,34 @@
    "xcOpen": 0,
    "xcTotal": 12,
    "minutes": 89,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2698",
+   "name": "Station des Rousses",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1150,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 35,
+   "measured": true,
+   "fresh72": 0,
+   "tMin": -1,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 29,
+   "minutes": 101,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
