@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T05:09:22.519Z",
+ "generatedAt": "2026-12-30T05:11:23.524Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-30T05:06:03+00:00",
+ "bulletinsAt": "2026-12-30T05:10:57+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -352,7 +352,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -605,7 +605,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -2,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -808,8 +808,8 @@
    "xcTotal": 32,
    "minutes": 67,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -968,7 +968,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": -2,
+   "tMin": -3,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -1081,7 +1081,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -1,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": 0,
    "kmTotal": 19,
    "xcOpen": null,
@@ -1200,8 +1200,8 @@
    "xcTotal": null,
    "minutes": 134,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
