@@ -793,7 +793,7 @@
    "name": "Plateau d'Hauteville",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Station fermée en alpin et en nordique.\n\nTestez l'activité biathlon laser sur le site de La Praille le lundi 28 décembre à 14H.\nInscriptions et renseignements via le lien ci-dessous :\nhttps://www.hautbugey-tourisme.com/fete-manifestations/initiation-biathlon-et-tirs-a-la-carabine-laser/",
+   "message": "Station fermée en alpin et en nordique.\n\nDes chutes de neige sont annoncées dans les prochains jours, l'ouverture de la station reste soumise à l'évolution des conditions météo. Nous vous tiendrons informés dès que possible. Restez connecté…",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -801,7 +801,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-26T20:26:04+00:00",
+   "publishedAt": "2026-12-30T11:59:49+00:00",
    "updated": "2026-12-30",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1215,5 +1215,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-30T11:46:04+00:00"
+ "fetchedAt": "2026-12-30T12:01:03+00:00"
 }
