@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-30T06:01:01.358Z",
+ "generatedAt": "2026-12-30T06:09:21.749Z",
  "origin": "Ville-du-Pont",
- "summary": "Superbe glisse ce matin, regel par endroits, neige molle l’après-midi.",
- "bulletinsAt": "2026-12-30T06:01:00+00:00",
+ "summary": "Superbe glisse ce matin, regel par endroits.",
+ "bulletinsAt": "2026-12-30T06:06:03+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -464,7 +464,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -492,7 +492,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 0,
+   "tMin": -1,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
@@ -528,8 +528,8 @@
    "xcTotal": 12,
    "minutes": 33,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -548,8 +548,8 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": -2,
-   "tMax": 5,
+   "tMin": -3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -604,7 +604,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -2,
+   "tMin": -3,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
@@ -696,8 +696,8 @@
    "xcTotal": null,
    "minutes": 47,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -772,7 +772,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -2,
+   "tMin": -3,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -864,8 +864,8 @@
    "xcTotal": null,
    "minutes": 75,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -997,7 +997,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 0,
-   "tMax": 6,
+   "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -1032,8 +1032,8 @@
    "xcTotal": 14,
    "minutes": 83,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1108,7 +1108,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
@@ -1165,7 +1165,7 @@
    "measured": false,
    "fresh72": 0,
    "tMin": -1,
-   "tMax": 7,
+   "tMax": 6,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -1192,7 +1192,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": -1,
+   "tMin": -2,
    "tMax": 6,
    "kmOpen": 0,
    "kmTotal": 49,

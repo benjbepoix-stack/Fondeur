@@ -222,7 +222,7 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 3,
+   "xcTotal": 2,
    "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ballon-d-alsace"
   },
@@ -2226,7 +2226,7 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 7,
+   "xcTotal": 8,
    "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/megeve"
   },
@@ -3093,5 +3093,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-30T05:09:21+00:00"
+ "fetchedAt": "2026-12-30T06:09:20+00:00"
 }
