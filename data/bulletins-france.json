@@ -1842,7 +1842,7 @@
    "name": "Le Désert d'Entremont",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "",
+   "message": "Plus de damage en raison du faible enneigement. Verte et bleue du secteur de la cluse ouverte.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1855,11 +1855,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 12,
    "openTrails": [
     "Ourson",
-    "Anneau pédagogique Cluse",
     "Éterlou",
     "Les Prés",
     "La Pointière"
@@ -3312,5 +3311,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-30T12:34:36+00:00"
+ "fetchedAt": "2026-12-30T13:34:27+00:00"
 }
