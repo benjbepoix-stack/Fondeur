@@ -53,7 +53,7 @@
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Domaine nordique fermé, merci de votre compréhension",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1084,10 +1084,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 14,
+   "xcOpen": 13,
    "xcTotal": 18,
    "openTrails": [
-    "Liaison Glacière Croix de Bournillon",
     "Bournette",
     "Piste partagée \"la Doline\"",
     "Doline raccourci",
@@ -2517,7 +2516,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Les pistes ouvertes sont excellentes le matin, un peu tendues dans l'après-midi !",
+   "message": "Youpi, ski doux et agréable !!\n\nNotez que le téléski de Bois Noir est toujours en panne :(\n\nPiétons attention, sortez les crampons pour les zones parkings et alentours !!\n\nOn vous attend !",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -3312,5 +3311,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-30T09:20:50+00:00"
+ "fetchedAt": "2026-12-30T10:34:27+00:00"
 }
