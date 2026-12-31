@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T02:03:38.924Z",
+ "generatedAt": "2026-12-31T03:03:37.052Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T02:00:52+00:00",
+ "bulletinsAt": "2026-12-31T03:00:50+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -10,7 +10,7 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1300,
-   "score": 46,
+   "score": 45,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 20,
@@ -145,34 +145,6 @@
    }
   },
   {
-   "id": "ch-la-givrine-saint-cergue",
-   "name": "La Givrine · Saint-Cergue",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1210,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 5,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 1,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 104,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1808",
    "name": "Monts Jura",
    "country": "FR",
@@ -257,27 +229,27 @@
    }
   },
   {
-   "id": "fr-1944",
-   "name": "Morbier",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1000,
-   "score": 11,
+   "id": "ch-la-givrine-saint-cergue",
+   "name": "La Givrine · Saint-Cergue",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1210,
+   "score": 14,
    "level": "bad",
-   "verdict": "Fermé selon le bulletin",
+   "verdict": "Conditions médiocres",
    "depth": 5,
-   "measured": true,
+   "measured": false,
    "fresh72": 0,
-   "tMin": 3,
-   "tMax": 4,
+   "tMin": 1,
+   "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 89,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 104,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -929,6 +901,34 @@
    }
   },
   {
+   "id": "fr-1944",
+   "name": "Morbier",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1000,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 5,
+   "measured": true,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 89,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-les-genevez",
    "name": "Les Genevez",
    "country": "CH",
@@ -1237,34 +1237,6 @@
    }
   },
   {
-   "id": "fr-2779",
-   "name": "Prénovel · Les Piards (Nanchez)",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 950,
-   "score": 9,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 21,
-   "minutes": 106,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1990",
    "name": "Haute Joux",
    "country": "FR",
@@ -1311,6 +1283,34 @@
    "xcOpen": 0,
    "xcTotal": 7,
    "minutes": 90,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2779",
+   "name": "Prénovel · Les Piards (Nanchez)",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 950,
+   "score": 8,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 21,
+   "minutes": 106,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
