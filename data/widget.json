@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T16:46:03.598Z",
+ "generatedAt": "2026-12-31T17:04:31.169Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-31T16:46:02+00:00",
+ "bulletinsAt": "2026-12-31T17:01:03+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -743,7 +743,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 6,
    "measured": true,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
@@ -1219,7 +1219,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 1,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 3,
    "tMax": 5,
    "kmOpen": null,
@@ -1247,7 +1247,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 1,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 3,
    "tMax": 5,
    "kmOpen": null,

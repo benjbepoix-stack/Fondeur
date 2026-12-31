@@ -211,7 +211,7 @@
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
    "status": "Ouvre demain de 09h00 à 17h00",
-   "message": "SUR-LYAND : CONDITIONS DU MERCREDI 30 DÉCEMBRE ❄️\n\nLes conditions sont très moyennes et la neige est encore gelée ce matin 🧊\n\n⚠️ Les pistes de ski sont fermées ! Le stade d'initiation est ouvert pour de l'initiation ski uniquement. \n\nLa piste de luge est partiellement déneigée mais reste ouverte.\n\nAdaptez votre vitesse, et bonne glisse à tous ! ⛷️",
+   "message": "",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -966,8 +966,8 @@
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
-   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 13.0,
+   "summary": "3.0/13.0 km Classique, bonnes à praticables · 3.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 3.0,
    "kmTotal": 13.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T16:46:02+00:00"
+ "fetchedAt": "2026-12-31T17:01:03+00:00"
 }
