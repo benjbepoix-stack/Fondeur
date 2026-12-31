@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T13:46:04.484Z",
+ "generatedAt": "2026-12-31T14:04:28.595Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-31T13:46:02+00:00",
+ "bulletinsAt": "2026-12-31T14:01:02+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -229,6 +229,34 @@
    }
   },
   {
+   "id": "ch-mont-soleil-mont-crosin",
+   "name": "Mont-Soleil · Mont-Crosin",
+   "country": "CH",
+   "region": "Berne",
+   "alt": 1250,
+   "score": 14,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 6,
+   "measured": false,
+   "fresh72": 4,
+   "tMin": 0,
+   "tMax": 2,
+   "kmOpen": 0,
+   "kmTotal": 32,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 73,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-la-givrine-saint-cergue",
    "name": "La Givrine · Saint-Cergue",
    "country": "CH",
@@ -433,7 +461,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
    "fresh72": 1,
    "tMin": 3,
@@ -555,34 +583,6 @@
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 55,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-mont-soleil-mont-crosin",
-   "name": "Mont-Soleil · Mont-Crosin",
-   "country": "CH",
-   "region": "Berne",
-   "alt": 1250,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 4,
-   "tMin": 0,
-   "tMax": 2,
-   "kmOpen": 0,
-   "kmTotal": 32,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 73,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -1217,7 +1217,7 @@
    "score": 8,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
    "fresh72": 0,
    "tMin": 3,
@@ -1245,7 +1245,7 @@
    "score": 8,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
    "fresh72": 0,
    "tMin": 3,

@@ -1275,7 +1275,7 @@
   "haut-champsaur": {
    "name": "Haut Champsaur",
    "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "status": "Ouvre demain de 10h00 à 15h00",
    "message": "Noël au balcon, nouvel an sous les flocons !\nElle arrive, pluie pour commencer ce soir, giboulé demain et flocons vendredi.....La couche devrait être conséquente ! \nEn attendant où glisser ce jour avant le 30 Tour !\n\nHaut Champsaur : 200ml tournée manège en alternatif ou en skate et itinéraires raquettes le long du Drac accès gratuit.\n\nValgaudemar : Domaine nordique fermé, itinéraires raquettes balisés. Au cœur des Ecrins, plonger dans cette nature ! \nBelle journée !",
    "snowMin": null,
    "snowMax": null,
@@ -2829,7 +2829,7 @@
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
    "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "status": "Ouvre demain de 09h00 à 15h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3293,5 +3293,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T12:53:30+00:00"
+ "fetchedAt": "2026-12-31T14:04:27+00:00"
 }
