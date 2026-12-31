@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T04:03:37.580Z",
+ "generatedAt": "2026-12-31T05:03:39.838Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T04:00:52+00:00",
+ "bulletinsAt": "2026-12-31T05:00:51+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -10,12 +10,12 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1300,
-   "score": 44,
+   "score": 43,
    "level": "mid",
    "verdict": "Conditions moyennes",
    "depth": 20,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": 13,
@@ -38,12 +38,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 25,
+   "score": 26,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 10,
+   "depth": 11,
    "measured": false,
-   "fresh72": 3,
+   "fresh72": 4,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -72,7 +72,7 @@
    "depth": 13,
    "measured": true,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -155,7 +155,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 30,
    "measured": true,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": null,
@@ -239,7 +239,7 @@
    "verdict": "Conditions médiocres",
    "depth": 5,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 1,
    "tMax": 2,
    "kmOpen": null,
@@ -268,7 +268,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -296,7 +296,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -332,8 +332,8 @@
    "xcTotal": null,
    "minutes": 25,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -369,34 +369,6 @@
    }
   },
   {
-   "id": "fr-1874",
-   "name": "Val de Vennes",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 900,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 10,
-   "minutes": 32,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "ch-les-cernets-les-verrières",
    "name": "Les Cernets · Les Verrières",
    "country": "CH",
@@ -408,7 +380,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 0,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -416,8 +388,8 @@
    "xcTotal": null,
    "minutes": 39,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -444,8 +416,8 @@
    "xcTotal": 11,
    "minutes": 42,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -471,34 +443,6 @@
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 44,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1897",
-   "name": "Plateau du Russey",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 46,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -548,7 +492,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 1,
+   "tMin": 2,
    "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 66,
@@ -556,8 +500,8 @@
    "xcTotal": null,
    "minutes": 47,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -688,7 +632,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 44,
@@ -724,8 +668,8 @@
    "xcTotal": null,
    "minutes": 78,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -901,34 +845,6 @@
    }
   },
   {
-   "id": "fr-1766",
-   "name": "Belleydoux",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 5,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 3,
-   "minutes": 144,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1802",
    "name": "Giron 1000",
    "country": "FR",
@@ -1041,8 +957,36 @@
    }
   },
   {
-   "id": "fr-1854",
-   "name": "Arc-sous-Cicon",
+   "id": "fr-1874",
+   "name": "Val de Vennes",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 900,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 10,
+   "minutes": 32,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1897",
+   "name": "Plateau du Russey",
    "country": "FR",
    "region": "Doubs",
    "alt": 950,
@@ -1053,12 +997,12 @@
    "measured": false,
    "fresh72": 0,
    "tMin": 2,
-   "tMax": 5,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 33,
+   "xcTotal": 14,
+   "minutes": 46,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1080,7 +1024,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 3,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -1153,24 +1097,24 @@
    }
   },
   {
-   "id": "fr-2185",
-   "name": "Les Crozets",
+   "id": "fr-1766",
+   "name": "Belleydoux",
    "country": "FR",
-   "region": "Jura",
-   "alt": 900,
+   "region": "Ain",
+   "alt": 950,
    "score": 9,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 4,
+   "tMin": 3,
    "tMax": 5,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 5,
-   "minutes": 117,
+   "xcTotal": 3,
+   "minutes": 144,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1199,6 +1143,34 @@
    "xcOpen": 0,
    "xcTotal": 13,
    "minutes": 183,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1854",
+   "name": "Arc-sous-Cicon",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 8,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 12,
+   "minutes": 33,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -1311,6 +1283,34 @@
    "xcOpen": 0,
    "xcTotal": 21,
    "minutes": 106,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2185",
+   "name": "Les Crozets",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 900,
+   "score": 8,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 4,
+   "tMax": 5,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 5,
+   "minutes": 117,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
