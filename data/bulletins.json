@@ -933,6 +933,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
   },
+  "Grimentz-Zinal /Anniviers": {
+   "place": "Grimentz – Valais",
+   "noSeason": false,
+   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 13.0,
+   "kmTotal": 13.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
+  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -942,14 +951,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
-  "Grimentz-Zinal /Anniviers": {
-   "place": "Grimentz – Valais",
+  "Les Mosses - La Lécherette": {
+   "place": "Les Mosses – Canton de Vaud",
    "noSeason": false,
-   "summary": "13.0/13.0 km Classique, bonnes à praticables · 13.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 13.0,
-   "kmTotal": 13.0,
+   "summary": "36.0/39.0 km Classique, bonnes · 36.0/39.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 36.0,
+   "kmTotal": 39.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
@@ -968,15 +977,6 @@
    "kmTotal": 5.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
-  },
-  "Les Mosses - La Lécherette": {
-   "place": "Les Mosses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "36.0/39.0 km Classique, bonnes · 36.0/39.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 36.0,
-   "kmTotal": 39.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T07:00:54+00:00"
+ "fetchedAt": "2026-12-31T07:05:50+00:00"
 }
