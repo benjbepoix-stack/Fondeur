@@ -290,7 +290,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 14,
+   "xcOpen": 13,
    "xcTotal": 30,
    "openTrails": [
     "Les Bisons",
@@ -302,7 +302,6 @@
     "Liaison la Regarde d'en bas",
     "Les Forêts Monts",
     "La Combe à la Chèvre",
-    "La Futaie",
     "Liaison La Regarde d'en haut",
     "Multi-activités Lajoux",
     "Les Molunes",
@@ -1215,5 +1214,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T08:00:51+00:00"
+ "fetchedAt": "2026-12-31T08:05:55+00:00"
 }
