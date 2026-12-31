@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T12:00:52.691Z",
+ "generatedAt": "2026-12-31T12:15:54.384Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-31T12:00:51+00:00",
+ "bulletinsAt": "2026-12-31T12:15:53+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -122,10 +122,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 24,
+   "score": 23,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 9,
+   "depth": 8,
    "measured": false,
    "fresh72": 11,
    "tMin": 0,
@@ -306,6 +306,34 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1858",
+   "name": "Val de Morteau",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1050,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 2,
+   "measured": false,
+   "fresh72": 3,
+   "tMin": 1,
+   "tMax": 3,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 18,
+   "minutes": 32,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -894,34 +922,6 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1858",
-   "name": "Val de Morteau",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1050,
-   "score": 9,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 2,
-   "measured": false,
-   "fresh72": 3,
-   "tMin": 1,
-   "tMax": 3,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 18,
-   "minutes": 32,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
