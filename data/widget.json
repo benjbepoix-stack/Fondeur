@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T07:55:52.102Z",
+ "generatedAt": "2026-12-31T08:00:51.929Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-31T07:55:50+00:00",
+ "bulletinsAt": "2026-12-31T08:00:51+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -155,7 +155,7 @@
    "verdict": "Conditions médiocres",
    "depth": 7,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,

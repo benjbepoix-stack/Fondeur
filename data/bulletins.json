@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "La piste du Grand Remblai est ouverte ce jeudi 31 décembre 2026, mais elle n'a été retracée. Il a plu cette nuit sur le Risoux.\nActuellement il commence à neiger et il va neigeoter toute la journée.\nCe matin, les cailloux sont toujours présents au départ du Grand Remblai, sur 500 m. Nous vous conseillons donc toujours, depuis la porte d'entrée, de prendre à gauche la montée du Grand Remblai et nous vous invitons à revenir au parking du côté Bellefontaine, par la montée du chalet des ministres.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nRappel : Il n'y a pas de départ en raquettes ou en randonnée pédestre depuis le parking du Grand Remblai (zone APPB protégée).\n\nAttention : Il est possible que le site de Bellefontaine soit fermé demain 1er janvier, si l'annonce de tempête et de vents violents se confirme. Merci de ne pas stationner ce soir sur le parking du Grand Remblai. Le chemin blanc, qui monte au Risoux, risque d'être fermé demain !\nBonne fin d'année à tous !",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -210,7 +210,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 10.0,
@@ -245,7 +245,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert ! De nombreuses pistes de ski pour tous les niveaux, au départ de plusieurs de nos villages, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Attention en raison des conditions météos des plaques de terres sont apparues sur les pistes les plus basses, prudence. En raison du gel de ce matin qui a pu vitrifier certaines pistes humides nous conseillons d'attendre la fin de matinée pour partir skier sur les pistes qui n'ont pas été redamées cette nuit. Tous les parcours raquettes sont ouverts !\nBonne glisse ou bonne randonnée",
    "snowMin": 5.0,
    "snowMax": 50.0,
@@ -650,7 +650,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert ! Avec deux pistes vertes : Alain Girod et Plateau; Une piste bleue : Puthod, ;une piste rouge : Petite grand,\n\nQuelques portions avec un faible enneigement !\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 20.0,
    "snowMax": 40.0,
@@ -860,7 +860,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour, Secteur du Massacre : ouvert au départ de la Frasse . Pistes : Dolarde, Tuffes et Logettes.\nSecteur Risoux : ouvert. Départs : Combe du Vert et Combettes. Dernier damage : mercredi 30/12. Bon ski à tous !",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -1215,5 +1215,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T07:55:50+00:00"
+ "fetchedAt": "2026-12-31T08:00:51+00:00"
 }
