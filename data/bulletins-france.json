@@ -73,7 +73,7 @@
   },
   "ancelle": {
    "name": "Domaine nordique d'Ancelle",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h00",
    "message": "",
    "snowMin": null,
@@ -88,9 +88,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Espace Ludique"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ancelle"
   },
   "areches-beaufort-domaine-nordique-de-marcot": {
@@ -250,8 +252,8 @@
   },
   "beauregard": {
    "name": "Beauregard",
-   "open": false,
-   "status": "Ouvre de 08h30 à 16h30",
+   "open": true,
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 80.0,
    "snowMax": 80.0,
@@ -260,21 +262,31 @@
      "name": "Station",
      "alt": 1500,
      "snow": 80.0,
-     "quality": "Dure"
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Dure",
-   "lastSnowfall": "2026-12-27",
-   "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T07:10:05+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 5.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T07:17:23+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "beauregard",
+    "le nant",
+    "le lachat",
+    "sous colomban",
+    "poutassets",
+    "le plateau",
+    "vonezin",
+    "les crulets",
+    "vargne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/beauregard"
   },
   "beldina-les-sept-laux-prapouel": {
@@ -454,7 +466,7 @@
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-27",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-29",
    "publishedAt": "2026-12-29T08:40:19+00:00",
@@ -525,7 +537,7 @@
   },
   "champagny-en-vanoise": {
    "name": "Champagny en Vanoise",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 55.0,
@@ -547,14 +559,21 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 6,
-   "openTrails": [],
+   "openTrails": [
+    "Champ du Pont",
+    "Piste d'initiation",
+    "Canada",
+    "Pierra neva",
+    "Le Rosay",
+    "Laisonnay"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/champagny-en-vanoise"
   },
   "chamrousse": {
    "name": "Chamrousse",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": null,
@@ -569,9 +588,26 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 16,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "Lièvre",
+    "Conversation",
+    "Stade",
+    "Boucle École",
+    "Patinette",
+    "Salinière",
+    "Liaison Fond Froide",
+    "Brimbelles",
+    "Lièvre Patineur Haut",
+    "Lièvre Patineur Bas",
+    "Boardercross Nordique",
+    "Astragale Partie Haute",
+    "Accès Parking Bas",
+    "Accès Parking Haut",
+    "Liaison Chamrousse 1750",
+    "Liaison Chamrousse 1650"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chamrousse"
   },
   "chichilianne": {
@@ -650,7 +686,7 @@
   },
   "col-de-la-loge": {
    "name": "Col de la Loge",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
@@ -665,9 +701,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Les deux Boules",
+    "La Montagnette",
+    "Le Jas de Bitou",
+    "La Pigne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/col-de-la-loge"
   },
   "col-de-marcieu": {
@@ -763,7 +804,7 @@
   },
   "crevoux": {
    "name": "Domaine nordique de Crévoux",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": 10.0,
@@ -785,9 +826,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Les Cébières",
+    "Stade de biathlon",
+    "Le Crachet",
+    "Les Anthonys",
+    "Le Gros Pré",
+    "La Coraline"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/crevoux"
   },
   "devoluy": {
@@ -894,7 +942,7 @@
   },
   "domaine-nordique-d-avoriaz": {
    "name": "Domaine nordique d'Avoriaz",
-   "open": false,
+   "open": true,
    "status": "Aucune information",
    "message": "",
    "snowMin": null,
@@ -909,9 +957,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "SERAUSSAIX",
+    "CHAPELLE",
+    "AVOREAZ",
+    "JOUX VERTE",
+    "CREUX DE LA JOUX",
+    "PROCLOU"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-d-avoriaz"
   },
   "domaine-nordique-du-val-d-ambin-val-cenis-bramans": {
@@ -960,7 +1015,7 @@
   },
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 10h00 à 17h00",
    "message": "",
    "snowMin": null,
@@ -975,9 +1030,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "Boucle d'initiation",
+    "Libertour"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/espace-nordique-du-grand-coin"
   },
   "font-durle": {
@@ -1201,7 +1259,7 @@
   },
   "haut-champsaur": {
    "name": "Haut Champsaur",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 10h00 à 15h00",
    "message": "Noël au balcon, nouvel an sous les flocons !\nElle arrive, pluie pour commencer ce soir, giboulé demain et flocons vendredi.....La couche devrait être conséquente ! \nEn attendant où glisser ce jour avant le 30 Tour !\n\nHaut Champsaur : 200ml tournée manège en alternatif ou en skate et itinéraires raquettes le long du Drac accès gratuit.\n\nValgaudemar : Domaine nordique fermé, itinéraires raquettes balisés. Au cœur des Ecrins, plonger dans cette nature ! \nBelle journée !",
    "snowMin": null,
@@ -1216,14 +1274,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Branquet"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-champsaur"
   },
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": 85.0,
@@ -1245,9 +1305,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 23,
-   "openTrails": [],
+   "openTrails": [
+    "La Bourgeoise",
+    "Ilôt du lac",
+    "La Chamossière",
+    "Petite boucle du lac",
+    "Le Col",
+    "Le lac"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt"
   },
   "haut-vercors-correncon-en-vercors": {
@@ -1763,10 +1830,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 4,
    "xcTotal": 12,
    "openTrails": [
     "Ourson",
+    "Éterlou",
+    "Les Prés",
     "La Pointière"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-desert-d-entremont"
@@ -1795,31 +1864,38 @@
   },
   "le-grand-bornand": {
    "name": "Le Grand-Bornand",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
-   "snowMin": 20.0,
-   "snowMax": 20.0,
+   "snowMin": 22.0,
+   "snowMax": 22.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1100,
-     "snow": 20.0,
+     "snow": 22.0,
      "quality": "Damée"
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-21",
-   "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T07:05:29+00:00",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 2.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T07:18:46+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "LORMAY",
+    "LES VERNES",
+    "ESPACE APPRENTISSAGE LORMAY",
+    "TERRET",
+    "LE PLAT DES PLANS",
+    "ESPACE APPRENTISSAGE VILLAGE"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-grand-bornand"
   },
   "le-markstein": {
@@ -1942,7 +2018,7 @@
   },
   "les-brasses-plaine-joux-ski-nordique": {
    "name": "Plaine Joux les Brasses",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": 10.0,
@@ -1964,9 +2040,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 3,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "La Verte de Plaine-Joux",
+    "La Panoramique",
+    "Le Stade"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-brasses-plaine-joux-ski-nordique"
   },
   "les-confins-la-clusaz": {
@@ -1974,31 +2054,32 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 40.0,
-   "snowMax": 40.0,
+   "snowMin": 45.0,
+   "snowMax": 45.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1420,
-     "snow": 40.0,
-     "quality": "Damée"
+     "snow": 45.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Damée",
-   "lastSnowfall": "2026-12-27",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-29",
-   "publishedAt": "2026-12-29T07:09:29+00:00",
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T07:19:00+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 6,
    "xcTotal": 7,
    "openTrails": [
     "Le Gollet d'en bas",
     "Les Ascets",
     "Bellavarde",
+    "Le Plateau",
     "L'Endryre",
     "La Vincent VITTOZ"
    ],
@@ -2006,7 +2087,7 @@
   },
   "les-contamines-montjoie": {
    "name": "Les Contamines Montjoie",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "A partir de samedi 19/12, ouverture partielle du domaine.\nUne boucle de 1.20 km a été damée et tracée en classique.\nEn attendant les prochaines chutes de neige, un tarif réduit vous est proposé :\nAdulte : 6€ - Senior: 4€ - Enfant - 15 ans: 3€ - Moins de 5 ans: gratuit.\nAu plaisir de vous voir glisser chez nous!",
    "snowMin": null,
@@ -2021,9 +2102,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Boucle ouverture partielle"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-contamines-montjoie"
   },
   "les-coulmes": {
@@ -2119,7 +2202,7 @@
   },
   "les-saisies": {
    "name": "Les Saisies",
-   "open": false,
+   "open": true,
    "status": "Aucune information",
    "message": "",
    "snowMin": null,
@@ -2134,9 +2217,29 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 19,
    "xcTotal": 20,
-   "openTrails": [],
+   "openTrails": [
+    "11-ENDURANCE",
+    "15-BELLE NATURE",
+    "04-PANORAMIQUE",
+    "06-EXPLORER",
+    "12-OLYMPIQUE",
+    "03-CHEVÊCHETTE",
+    "09-GRANDE AVENTURE",
+    "17-ARLYSIENNE",
+    "13-JUSTINE BRAISAZ",
+    "19-NORDIC SKIER CROSS",
+    "STADE NORDIQUE",
+    "08-ÉVASION",
+    "14-1ER TRACÉ LACHAT",
+    "10-JULIA SIMON",
+    "07-AVENTURE",
+    "05-MONT BLANC",
+    "01-1ER TRACÉ SAISIES",
+    "02-DÉCOUVERTE",
+    "16-CHEMIN DES ÉCOLES"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-saisies"
   },
   "les-signaraux-la-motte-d-aveillan": {
@@ -2198,7 +2301,7 @@
   },
   "megeve": {
    "name": "Megève",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "Ouverture partielle tarif réduit\nTarifs:\nAdulte: 7.50 €\nEnfant: 5 €\n\nMercredi 30 décembre, nocturne de 17h à 20h en accès libre\nInitiation biathlon gratuite\nLocation de matériel sur place\nN'oubliez pas votre lampe frontale!",
    "snowMin": 20.0,
@@ -2220,9 +2323,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Planellet",
+    "Le Maz",
+    "Le Lait",
+    "Livraz"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/megeve"
   },
   "meygal": {
@@ -2337,7 +2445,7 @@
   },
   "naves": {
    "name": "Nâves",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h30 à 16h15",
    "message": "Toutes les pistes ont été damées le 29.12 au soir, sauf le retour des Raisses, encore relativement bon. \n\n-3degrés à 22h30\n\nRisque avalanche 2/5\n\nProchain damage jeudi 31.12 au matin",
    "snowMin": 35.0,
@@ -2365,14 +2473,24 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "2. Dottan",
+    "3. Les Raisses",
+    "4. Grand Plan",
+    "5. Boarder Cross nordique",
+    "6. Les Terreaux",
+    "7. Les Thuiles",
+    "8. Bozon",
+    "9. Carolet",
+    "10. Beauregard"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/naves"
   },
   "nevache": {
    "name": "Domaine nordique de Nevache",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h30 à 16h30",
    "message": "",
    "snowMin": 20.0,
@@ -2394,9 +2512,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 13,
-   "openTrails": [],
+   "openTrails": [
+    "Champ-Bellet <> Lame",
+    "Les Planchettes",
+    "Les Iscles",
+    "Les Arras",
+    "Boucle Gratuite",
+    "La Source"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nevache"
   },
   "pailherols-en-carlades": {
@@ -2445,7 +2570,7 @@
   },
   "peisey-vallandry": {
    "name": "Domaine nordique Peisey-Vallandry",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "Il fait -3° C le 30/12/2026. \n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 20.0,
@@ -2467,9 +2592,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 14,
-   "openTrails": [],
+   "openTrails": [
+    "Zone ludique",
+    "L'eau salée",
+    "Les dzirpes",
+    "La Gouille",
+    "Le Vigerand",
+    "Le Tumelet",
+    "Le Mône",
+    "L'épinerie",
+    "La Culaz"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/peisey-vallandry"
   },
   "pessade": {
@@ -2528,7 +2663,7 @@
   },
   "plateau-des-glieres": {
    "name": "Les Glières",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": 40.0,
@@ -2538,26 +2673,33 @@
      "name": "Station",
      "alt": 1450,
      "snow": 40.0,
-     "quality": "Damée"
+     "quality": "Humide"
     }
    ],
-   "quality": "Damée",
-   "lastSnowfall": "2026-12-27",
+   "quality": "Humide",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-29",
-   "publishedAt": "2026-12-29T07:39:50+00:00",
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T07:33:33+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "Les Rennes",
+    "Les Frêtes",
+    "Dran",
+    "Québlette",
+    "Les Mouilles",
+    "Le P'tit bois"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-des-glieres"
   },
   "pralognan-la-vanoise": {
    "name": "Pralognan-la-Vanoise",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h45",
    "message": "",
    "snowMin": 38.0,
@@ -2585,9 +2727,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Gerlon",
+    "Perdrix",
+    "Rocher Blanc",
+    "Choucas"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/pralognan-la-vanoise"
   },
   "prat-de-bouc": {
@@ -2641,7 +2788,7 @@
   },
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h30 à 16h30",
    "message": "",
    "snowMin": 50.0,
@@ -2663,14 +2810,20 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Tour de la Pousterle",
+    "Tournoux - La Rochaille",
+    "Les Petites Têtes",
+    "Les Grandes Têtes - Belvédère",
+    "Les Charbonnières"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/puy-saint-vincent"
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 15h00",
    "message": "",
    "snowMin": null,
@@ -2685,14 +2838,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 2,
-   "openTrails": [],
+   "openTrails": [
+    "Stade de biathlon"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/queyras-arvieux-ceillac-molines-st-veran-abries"
   },
   "ratery": {
    "name": "Ratery",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
@@ -2707,9 +2862,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Eyguines",
+    "Le Refuge"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ratery"
   },
   "reallon": {
@@ -2736,7 +2894,7 @@
   },
   "saint-paul-sur-ubaye-larche": {
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h00",
    "message": "La glisse est excellente\nPiste ouverte de 9h à 16h\n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n\nA bientôt sur les pistes",
    "snowMin": 10.0,
@@ -2758,9 +2916,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "Maison Méane",
+    "Le Pont Rouge",
+    "Malboisset",
+    "La Confrérie",
+    "Le Lauzanier",
+    "Lacroix"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-paul-sur-ubaye-larche"
   },
   "saint-urcize": {
@@ -2787,7 +2952,7 @@
   },
   "savoie-grand-revard": {
    "name": "Savoie Grand Revard",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "Fermeture des pistes autour de la porte de St \nFrançois ainsi que de celles du plateau sud à la \nFéclaz.\nLes pistes en forêt entre Crolles et La Féclaz sont \nencore bien skiables cependant en raison d’un faible \nenneigement et du passage répété des engins de \ndamage des cailloux/terre peuvent apparaitre ici ou \nlà.",
    "snowMin": 45.0,
@@ -2809,9 +2974,26 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 16,
    "xcTotal": 28,
-   "openTrails": [],
+   "openTrails": [
+    "Les Trois Croix",
+    "Creux Froid",
+    "Plan Goÿ",
+    "Le Sapey",
+    "Piste du lac",
+    "La Cavale",
+    "Liaison Crolles - La Féclaz",
+    "La Chevêchette",
+    "Petite Teppe",
+    "Raccourci Bois Brulé 2",
+    "Raccourci Petite Teppe",
+    "Raccourci Bois Brulé 1",
+    "Bois Brulé",
+    "L'Olette",
+    "Liaison Revard - Crolles",
+    "L'Hansen"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/savoie-grand-revard"
   },
   "schnepfenried": {
@@ -2838,7 +3020,7 @@
   },
   "serre-chevalier": {
    "name": "Domaine nordique de Serre Chevalier",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h30",
    "message": "",
    "snowMin": null,
@@ -2853,9 +3035,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 21,
-   "openTrails": [],
+   "openTrails": [
+    "La Guisane",
+    "Le Pré des Granges",
+    "Les Abeillers",
+    "La Lili",
+    "La Verte",
+    "La Rouge"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/serre-chevalier"
   },
   "site-nordique-des-trois-fours": {
@@ -2882,7 +3071,7 @@
   },
   "val-des-pres": {
    "name": "Val des Prés",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h30 à 16h30",
    "message": "",
    "snowMin": 15.0,
@@ -2904,9 +3093,18 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 8,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "Les Iscles",
+    "La Draye Haute",
+    "La Draye (Les Alberts - Le Rosier)",
+    "Le Mas du Rosier",
+    "Piste gratuite",
+    "Les Amoureux",
+    "La Plaine des Alberts",
+    "La Draye (Le Rosier - Val des Prés)"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-des-pres"
   },
   "valgaudemar": {
@@ -2948,9 +3146,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 4,
    "xcTotal": 9,
    "openTrails": [
+    "Piste verte Chamonix",
     "La Moraine",
     "Les Mayens",
     "Le Mermy"
@@ -2981,7 +3180,7 @@
   },
   "vallouise": {
    "name": "Domaine nordique de Vallouise",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 16h00",
    "message": "",
    "snowMin": 15.0,
@@ -3003,14 +3202,19 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "Le Verger",
+    "La Plaine",
+    "Le Camping",
+    "Stade d'initiation"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/vallouise"
   },
   "villar-d-arene": {
    "name": "Villar d'Arene",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 15h30",
    "message": "Le domaine est ouvert entièrement !\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
@@ -3025,14 +3229,20 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Boucle du camping",
+    "Les Lides",
+    "Haut du Moulin",
+    "Rocher d'escalade",
+    "Pont des Brebis"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-d-arene"
   },
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 10h00 à 17h00",
    "message": "",
    "snowMin": null,
@@ -3047,9 +3257,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Marsenche"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-saint-pancrace"
   },
   "xonrupt": {
@@ -3075,5 +3287,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T07:18:33+00:00"
+ "fetchedAt": "2026-12-31T07:42:26+00:00"
 }
