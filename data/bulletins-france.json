@@ -932,7 +932,7 @@
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
-   "xcTotal": 6,
+   "xcTotal": 5,
    "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-du-val-d-ambin-val-cenis-bramans"
   },
@@ -3073,5 +3073,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T05:19:38+00:00"
+ "fetchedAt": "2026-12-31T06:18:32+00:00"
 }
