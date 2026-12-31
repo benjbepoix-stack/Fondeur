@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T06:56:03.213Z",
+ "generatedAt": "2026-12-31T07:00:55.576Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T06:55:50+00:00",
+ "bulletinsAt": "2026-12-31T07:00:54+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -15,7 +15,7 @@
    "verdict": "Conditions moyennes",
    "depth": 20,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": 13,
@@ -38,12 +38,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 28,
+   "score": 29,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 12,
+   "depth": 13,
    "measured": false,
-   "fresh72": 5,
+   "fresh72": 6,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -817,34 +817,6 @@
    }
   },
   {
-   "id": "fr-1802",
-   "name": "Giron 1000",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1000,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 3,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 146,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "fr-1753",
    "name": "Centre montagnard de Lachat",
    "country": "FR",
@@ -1115,6 +1087,34 @@
    "xcOpen": 0,
    "xcTotal": 3,
    "minutes": 144,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1802",
+   "name": "Giron 1000",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1000,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 3,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "minutes": 146,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
