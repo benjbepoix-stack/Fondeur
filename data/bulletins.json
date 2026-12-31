@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Avis de tempête et vents violents : le site nordique de Bellefontaine sera fermé à partir de 12h (arrêté municipal)",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -210,7 +210,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "SUR-LYAND : CONDITIONS DU MERCREDI 30 DÉCEMBRE ❄️\n\nLes conditions sont très moyennes et la neige est encore gelée ce matin 🧊\n\n⚠️ Les pistes de ski sont fermées ! Le stade d'initiation est ouvert pour de l'initiation ski uniquement. \n\nLa piste de luge est partiellement déneigée mais reste ouverte.\n\nAdaptez votre vitesse, et bonne glisse à tous ! ⛷️",
    "snowMin": 10.0,
    "snowMax": 10.0,
@@ -245,7 +245,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ouvert ! De nombreuses pistes de ski pour tous les niveaux, au départ de La Pesse et Lajoux, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Attention en raison des conditions météos des plaques de terres sont apparues sur les pistes les plus basses, prudence. Neige dure et skiable malgré la pluie de la nuit, en attente des chutes du neige aujourd'hui et dans la nuit. Tous les parcours raquettes sont ouverts ! Attention, grande prudence en raison des rafales de vent !\nBonne glisse ou bonne randonnée, belle fin d'année à tous !",
    "snowMin": 5.0,
    "snowMax": 50.0,
@@ -648,7 +648,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert ! Avec deux pistes vertes : Alain Girod et Plateau; Une piste bleue : Puthod, ;une piste rouge : Petite grand,\n\nQuelques portions avec un faible enneigement !\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 20.0,
    "snowMax": 40.0,
@@ -857,7 +857,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour, nordique et raquettes : Secteurs du Massacre et du Risoux fermés lié à la tempête ERIC jusqu'au 1er janvier inclus.\nBonne journée",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -1026,6 +1026,24 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
+  "Champex-Lac": {
+   "place": "Champex-Lac – Valais",
+   "noSeason": false,
+   "summary": "0.8/12.0 km Classique, praticables · 0.8/12.0 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.8,
+   "kmTotal": 12.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+  },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
    "noSeason": false,
@@ -1044,15 +1062,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
   },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
    "noSeason": false,
@@ -1061,15 +1070,6 @@
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
-  },
-  "Champex-Lac": {
-   "place": "Champex-Lac – Valais",
-   "noSeason": false,
-   "summary": "0.8/12.0 km Classique, praticables · 0.8/12.0 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.8,
-   "kmTotal": 12.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
   },
   "Bugnenets - Savagnières": {
    "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T15:46:03+00:00"
+ "fetchedAt": "2026-12-31T16:01:05+00:00"
 }
