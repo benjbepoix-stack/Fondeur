@@ -675,11 +675,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 20,
    "openTrails": [
     "Plateau",
-    "Louvatières",
     "Petite Grand",
     "Puthod",
     "Alain Girod (Vattay)"
@@ -1213,5 +1212,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T08:55:53+00:00"
+ "fetchedAt": "2026-12-31T09:00:51+00:00"
 }
