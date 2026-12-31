@@ -498,7 +498,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvre de 13h15 à 16h00",
+   "status": "Ouvert jusqu'à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -2096,7 +2096,7 @@
    "name": "Les Contamines Montjoie",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "A partir de samedi 19/12, ouverture partielle du domaine.\nUne boucle de 1.20 km a été damée et tracée en classique.\nEn attendant les prochaines chutes de neige, un tarif réduit vous est proposé :\nAdulte : 6€ - Senior: 4€ - Enfant - 15 ans: 3€ - Moins de 5 ans: gratuit.\nAu plaisir de vous voir glisser chez nous!",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2513,7 +2513,7 @@
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 15.0,
    "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T08:21:28+00:00",
+   "publishedAt": "2026-12-31T11:55:24+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3293,5 +3293,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T11:48:41+00:00"
+ "fetchedAt": "2026-12-31T12:48:50+00:00"
 }
