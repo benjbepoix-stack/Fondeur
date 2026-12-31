@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T05:30:49.613Z",
+ "generatedAt": "2026-12-31T05:35:50.733Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T05:30:48+00:00",
+ "bulletinsAt": "2026-12-31T05:35:50+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -463,7 +463,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": 0,
@@ -687,7 +687,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 2,
    "tMax": 3,
    "kmOpen": null,
