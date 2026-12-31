@@ -604,7 +604,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 16,
+   "xcOpen": 15,
    "xcTotal": 17,
    "openTrails": [
     "Lièvre",
@@ -613,7 +613,6 @@
     "Boucle École",
     "Patinette",
     "Salinière",
-    "Liaison Fond Froide",
     "Brimbelles",
     "Lièvre Patineur Haut",
     "Lièvre Patineur Bas",
@@ -1032,7 +1031,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1276,7 +1275,7 @@
   "haut-champsaur": {
    "name": "Haut Champsaur",
    "open": true,
-   "status": "Ouvre de 10h00 à 15h00",
+   "status": "Ouvert jusqu'à 15h00",
    "message": "Noël au balcon, nouvel an sous les flocons !\nElle arrive, pluie pour commencer ce soir, giboulé demain et flocons vendredi.....La couche devrait être conséquente ! \nEn attendant où glisser ce jour avant le 30 Tour !\n\nHaut Champsaur : 200ml tournée manège en alternatif ou en skate et itinéraires raquettes le long du Drac accès gratuit.\n\nValgaudemar : Domaine nordique fermé, itinéraires raquettes balisés. Au cœur des Ecrins, plonger dans cette nature ! \nBelle journée !",
    "snowMin": null,
    "snowMax": null,
@@ -2319,7 +2318,7 @@
    "name": "Megève",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Ouverture partielle tarif réduit\nTarifs:\nAdulte: 7.50 €\nEnfant: 5 €\n\nMercredi 30 décembre, nocturne de 17h à 20h en accès libre\nInitiation biathlon gratuite\nLocation de matériel sur place\nN'oubliez pas votre lampe frontale!",
+   "message": "Ouverture partielle tarif réduit\nTarifs pour la journée:\nAdulte: 7.50 €\nEnfant: 5 €",
    "snowMin": 25.0,
    "snowMax": 25.0,
    "snowReports": [
@@ -2507,7 +2506,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Et voilà, la magie a opéré !!\n\nIl neige et le décor de fêtes est de retour !\n\nLes pistes sont fraichement damées et promettent un plaisir absolu :)",
+   "message": "Et voilà, la magie a opéré !!\n\nIl neige et le décor de fêtes est de retour !\n\nLes pistes sont fraichement damées et promettent un plaisir absolu :)\n\nAttention verglas sous neige fraîche",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2717,37 +2716,35 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h45",
    "message": "",
-   "snowMin": 38.0,
-   "snowMax": 60.0,
+   "snowMin": 43.0,
+   "snowMax": 65.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1410,
-     "snow": 38.0,
-     "quality": "Dure"
+     "snow": 43.0,
+     "quality": "Fraîche"
     },
     {
      "name": "Sommet",
      "alt": 1700,
-     "snow": 60.0,
-     "quality": "Dure"
+     "snow": 65.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Dure",
-   "lastSnowfall": "2026-12-20",
-   "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T08:47:13+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-30",
+   "lastSnowfallCm": 5.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:41:22+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 2,
    "xcTotal": 5,
    "openTrails": [
-    "Gerlon",
     "Perdrix",
-    "Rocher Blanc",
     "Choucas"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/pralognan-la-vanoise"
@@ -3198,7 +3195,7 @@
    "name": "Domaine nordique de Vallouise",
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
-   "message": "31 décembre 2026 : Suite à la chute de neige site en cours de damage du chalet nordique au pont de Gérendoine.\nNous allons proposer les mêmes pistes que les jours précédent dés la fin du damage.",
+   "message": "31 décembre 2026 : Domaine réduit comme les jours précédents et damé du jour suite à la chute de neige imprévue.\nDomaine en tarif réduit à 5€ damé du parking au pont de Gerendoine.",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3210,7 +3207,7 @@
     }
    ],
    "quality": "Dure",
-   "lastSnowfall": "2026-12-22",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-29",
    "publishedAt": "2026-12-29T07:42:40+00:00",
@@ -3259,7 +3256,7 @@
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3303,5 +3300,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T08:43:48+00:00"
+ "fetchedAt": "2026-12-31T09:43:44+00:00"
 }
