@@ -1610,9 +1610,9 @@
   },
   "lans-en-vercors": {
    "name": "Lans en Vercors",
-   "open": true,
+   "open": false,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Nordique Les Allières : ouvert à tous, sans forfait (dernier damage effectué le 29 décembre 2026 au matin). Liaison plus compliquée côté enneigement : il faut déchausser. Attention, présence de cailloux et de terre par endroits.",
+   "message": "Nordique Les Allières : fermé \nSuite à la météo capricieuse, nous devons fermer le domaine de ski nordique des Allières.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1625,13 +1625,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 0,
    "xcTotal": 7,
-   "openTrails": [
-    "Boucle Difficile",
-    "Boucle Facile",
-    "Accès P5 & P7"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lans-en-vercors"
   },
   "laubert-plateau-du-roy": {
@@ -1975,8 +1971,8 @@
   },
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
-   "open": false,
-   "status": "Ouvre de 08h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 40.0,
@@ -1997,9 +1993,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Le Gollet d'en bas",
+    "Les Ascets",
+    "Bellavarde",
+    "L'Endryre",
+    "La Vincent VITTOZ"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-confins-la-clusaz"
   },
   "les-contamines-montjoie": {
@@ -3073,5 +3075,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T06:18:32+00:00"
+ "fetchedAt": "2026-12-31T07:18:33+00:00"
 }
