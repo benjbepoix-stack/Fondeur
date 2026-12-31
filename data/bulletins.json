@@ -691,32 +691,32 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "Ouverture en accès libre du secteur Glacier : Conditions limitées par le faible enneigement (10 cm), la pluie et le vent ce jour.. Soyez prudents.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.\nPiste bouée ouverte aux Gentianes, près de l'alpin. Arrivée de la neige dans l'après midi et demain... Bonne fin d'année !",
-   "snowMin": 0.0,
-   "snowMax": 10.0,
+   "snowMin": 1.0,
+   "snowMax": 11.0,
    "snowReports": [
     {
      "name": "Secteur Plaine des Marais",
      "alt": 925,
-     "snow": 0.0,
-     "quality": "Lourde"
+     "snow": 1.0,
+     "quality": "Fraîche"
     },
     {
      "name": "Secteur Hte Combe",
      "alt": 1035,
-     "snow": 1.0,
-     "quality": "Croûtée"
+     "snow": 2.0,
+     "quality": "Fraîche"
     },
     {
      "name": "Secteur Glacier",
      "alt": 1080,
-     "snow": 10.0,
-     "quality": "Damée"
+     "snow": 11.0,
+     "quality": "Poudreuse"
     }
    ],
-   "quality": "Lourde",
-   "lastSnowfall": "2026-12-23",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-29",
+   "snowUpdated": "2026-12-31",
    "publishedAt": "2026-12-31T08:19:29+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
@@ -1212,5 +1212,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T09:55:51+00:00"
+ "fetchedAt": "2026-12-31T10:00:54+00:00"
 }
