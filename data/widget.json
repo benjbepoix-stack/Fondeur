@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T06:25:50.148Z",
+ "generatedAt": "2026-12-31T06:30:52.435Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T06:25:49+00:00",
+ "bulletinsAt": "2026-12-31T06:30:51+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -38,7 +38,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 27,
+   "score": 28,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 12,
@@ -100,7 +100,7 @@
    "depth": 15,
    "measured": true,
    "fresh72": 1,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -136,8 +136,8 @@
    "xcTotal": 29,
    "minutes": 101,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -324,7 +324,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
@@ -360,8 +360,8 @@
    "xcTotal": 18,
    "minutes": 32,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -461,7 +461,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
    "fresh72": 1,
    "tMin": 1,
@@ -500,8 +500,8 @@
    "xcTotal": null,
    "minutes": 47,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -545,7 +545,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Pas assez de neige",
-   "depth": 0,
+   "depth": 1,
    "measured": false,
    "fresh72": 1,
    "tMin": 1,
@@ -576,7 +576,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 1,
-   "tMin": 1,
+   "tMin": 0,
    "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 32,
@@ -716,7 +716,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -744,7 +744,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 3,
    "kmOpen": 0,
    "kmTotal": 19,
@@ -780,8 +780,8 @@
    "xcTotal": 7,
    "minutes": 114,
    "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -996,7 +996,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 2,
+   "tMin": 1,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
@@ -1024,7 +1024,7 @@
    "depth": 0,
    "measured": false,
    "fresh72": 0,
-   "tMin": 3,
+   "tMin": 2,
    "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
