@@ -1740,7 +1740,7 @@
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 10.0,
-   "snowMax": 70.0,
+   "snowMax": 75.0,
    "snowReports": [
     {
      "name": "Station Foyer de fond",
@@ -1751,15 +1751,15 @@
     {
      "name": "Sommet Refuge du Cret du Poulet",
      "alt": 1700,
-     "snow": 70.0,
+     "snow": 75.0,
      "quality": ""
     }
    ],
    "quality": "",
-   "lastSnowfall": "2026-12-22",
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T15:00:12+00:00",
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T09:57:25+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1830,9 +1830,9 @@
   },
   "le-desert-d-entremont": {
    "name": "Le Désert d'Entremont",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Plus de damage en raison du faible enneigement. Verte et bleue du secteur de la cluse ouverte.",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "Fermeture du domaine ce jeudi 31/12 en raison des mauvaises conditions des pistes et de la météo.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1845,14 +1845,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 0,
    "xcTotal": 12,
-   "openTrails": [
-    "Ourson",
-    "Éterlou",
-    "Les Prés",
-    "La Pointière"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-desert-d-entremont"
   },
   "le-fanget": {
@@ -1996,14 +1991,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 4,
    "xcTotal": 9,
    "openTrails": [
     "Lynx",
     "Lamas",
-    "Dauphins",
-    "Gazelles",
-    "Bellevue",
     "Djinn",
     "Alouettes"
    ],
@@ -2171,9 +2163,9 @@
   "les-moises": {
    "name": "Domaine nordique des Moises",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Le Foyer nordique et les itinéraires piétons sont ouverts tous les jours jusque 16h30.",
-   "snowMin": 0.0,
+   "status": "Domaine fermé",
+   "message": "Foyer nordique et domaine nordique fermé le 31/12 pour cause de vent fort. Réouverture prévue le vendredi 01/01 de 9h à 12h.",
+   "snowMin": 3.0,
    "snowMax": 15.0,
    "snowReports": [
     {
@@ -2185,13 +2177,13 @@
     {
      "name": "Station des Moises (Foyer nordique)",
      "alt": 1075,
-     "snow": 0.0,
+     "snow": 3.0,
      "quality": "Humide"
     },
     {
      "name": "Station du Col du Feu (Trécout)",
      "alt": 1200,
-     "snow": 0.0,
+     "snow": 3.0,
      "quality": "Humide"
     },
     {
@@ -2202,10 +2194,10 @@
     }
    ],
    "quality": "Dure",
-   "lastSnowfall": "2026-12-27",
-   "lastSnowfallCm": 0.0,
-   "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T13:18:27+00:00",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 3.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T10:37:40+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2462,7 +2454,7 @@
    "name": "Nâves",
    "open": true,
    "status": "Ouvert jusqu'à 16h15",
-   "message": "dernier damage le 31/12 au matin sauf beauregard fermé\n\nRisque avalanche 3/5",
+   "message": "dernier damage le 31/12 au matin sauf beauregard fermée\n\nRisque avalanche 3/5",
    "snowMin": 35.0,
    "snowMax": 100.0,
    "snowReports": [
@@ -2606,13 +2598,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 10,
+   "xcOpen": 11,
    "xcTotal": 14,
    "openTrails": [
     "Zone ludique",
     "L'eau salée",
     "Les dzirpes",
     "Le Cassinet",
+    "Pont Romane",
     "La Gouille",
     "Le Vigerand",
     "Le Tumelet",
@@ -3300,5 +3293,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T09:43:44+00:00"
+ "fetchedAt": "2026-12-31T10:48:46+00:00"
 }
