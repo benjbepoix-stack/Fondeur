@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T06:20:50.018Z",
+ "generatedAt": "2026-12-31T06:25:50.148Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T06:20:49+00:00",
+ "bulletinsAt": "2026-12-31T06:25:49+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -15,7 +15,7 @@
    "verdict": "Conditions moyennes",
    "depth": 20,
    "measured": false,
-   "fresh72": 2,
+   "fresh72": 1,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": 13,
@@ -99,7 +99,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 15,
    "measured": true,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 2,
    "tMax": 3,
    "kmOpen": null,
@@ -234,7 +234,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 12,
+   "score": 13,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 5,
@@ -407,7 +407,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 0,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -901,6 +901,34 @@
    }
   },
   {
+   "id": "fr-1900",
+   "name": "Gilley · Les Combes",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1000,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 4,
+   "minutes": 23,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "fr-1874",
    "name": "Val de Vennes",
    "country": "FR",
@@ -1115,34 +1143,6 @@
    "xcOpen": 0,
    "xcTotal": 13,
    "minutes": 183,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1900",
-   "name": "Gilley · Les Combes",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1000,
-   "score": 8,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 4,
-   "minutes": 23,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
