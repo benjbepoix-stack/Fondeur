@@ -2323,7 +2323,7 @@
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2026-12-31",
-   "lastSnowfallCm": 5.0,
+   "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-31",
    "publishedAt": "2026-12-31T08:14:41+00:00",
    "updated": "2026-12-31",
@@ -3293,5 +3293,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T12:48:50+00:00"
+ "fetchedAt": "2026-12-31T12:53:30+00:00"
 }
