@@ -74,7 +74,7 @@
   "ancelle": {
    "name": "Domaine nordique d'Ancelle",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h00",
+   "status": "Ouvert jusqu'à 16h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -142,7 +142,7 @@
   "autrans-meaudre-en-vercors": {
    "name": "Autrans-Méaudre en Vercors",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -269,7 +269,7 @@
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T07:17:23+00:00",
+   "publishedAt": "2026-12-31T07:59:16+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -342,8 +342,8 @@
   },
   "bessans": {
    "name": "Bessans",
-   "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -357,9 +357,25 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 15,
    "xcTotal": 15,
-   "openTrails": [],
+   "openTrails": [
+    "Verneys",
+    "Vincendières",
+    "Barmette",
+    "Duvallon",
+    "Rois Mages",
+    "Rocher du château",
+    "Pré de l'Huile",
+    "Marathon",
+    "Esseillon",
+    "Traribon",
+    "Arc",
+    "P'tit Diable",
+    "Travérole",
+    "Petit-Bonheur",
+    "Sallanches-Fauvettes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bessans"
   },
   "beuil-valberg": {
@@ -387,7 +403,7 @@
   "bleymard-mont-lozere": {
    "name": "Bleymard Mont Lozère",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -453,7 +469,7 @@
   "brison-solaison": {
    "name": "Brison Solaison",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Domaine fermé",
    "message": "",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -482,7 +498,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvre de 09h00 à 12h15",
+   "status": "Ouvert jusqu'à 12h15",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -495,8 +511,8 @@
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2026-12-20",
-   "lastSnowfallCm": 20.0,
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-20",
    "publishedAt": "2026-12-20T09:51:10+00:00",
    "updated": "2026-12-31",
@@ -538,7 +554,7 @@
   "champagny-en-vanoise": {
    "name": "Champagny en Vanoise",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 55.0,
    "snowMax": 55.0,
@@ -547,14 +563,14 @@
      "name": "Station",
      "alt": 1460,
      "snow": 55.0,
-     "quality": "Douce"
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Douce",
-   "lastSnowfall": "2026-12-27",
-   "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-26",
-   "publishedAt": "2026-12-26T08:26:56+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 8.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:21:22+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -574,7 +590,7 @@
   "chamrousse": {
    "name": "Chamrousse",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -635,7 +651,7 @@
   "col-d-ornon": {
    "name": "Col d'Ornon",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -660,7 +676,7 @@
   "col-de-la-llose": {
    "name": "Col de la Llose",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -687,7 +703,7 @@
   "col-de-la-loge": {
    "name": "Col de la Loge",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -805,7 +821,7 @@
   "crevoux": {
    "name": "Domaine nordique de Crévoux",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 10.0,
@@ -863,7 +879,7 @@
   "domaine-chamechaude-col-de-porte-sarcenas": {
    "name": "Domaine Chamechaude (Col de Porte-Sarcenas)",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 30.0,
    "snowMax": 30.0,
@@ -1041,7 +1057,7 @@
   "font-durle": {
    "name": "Font d'Urle",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 45.0,
    "snowMax": 55.0,
@@ -1181,7 +1197,7 @@
   "grand-echaillon": {
    "name": "Grand Echaillon",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 5.0,
    "snowMax": 30.0,
@@ -1284,23 +1300,23 @@
   "haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt": {
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
-   "message": "",
-   "snowMin": 85.0,
-   "snowMax": 85.0,
+   "status": "Ouvert jusqu'à 16h30",
+   "message": "Joux plane Ce matin à 9h à Joux Plane : 0°\nneige et vent\npneus neige obligatoires",
+   "snowMin": 110.0,
+   "snowMax": 110.0,
    "snowReports": [
     {
      "name": "Secteur Joux Plane",
      "alt": 1700,
-     "snow": 85.0,
+     "snow": 110.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2026-12-27",
-   "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T07:56:29+00:00",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 20.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:03:17+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1320,7 +1336,7 @@
   "haut-vercors-correncon-en-vercors": {
    "name": "Haut Vercors (Corrençon en Vercors)",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1349,7 +1365,7 @@
   "haut-vercors-villard-de-lans": {
    "name": "Haut Vercors (Villard de Lans)",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1379,7 +1395,7 @@
   "herbouilly": {
    "name": "Herbouilly",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 25.0,
    "snowMax": 56.0,
@@ -1444,7 +1460,7 @@
   "la-bresse-lispach": {
    "name": "La Bresse-Lispach",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "Le Domaine Nordique de La Bresse-Lispach est ouvert tous les jours de 9h00-16h30.\nLe domaine de ski alpin de Lispach est ouvert sur 2 pistes vertes et 2 téléskis.\nLocation et cafétéria ouvertes.",
    "snowMin": 0.0,
    "snowMax": 30.0,
@@ -1610,7 +1626,7 @@
   "la-ruchere-saint-christophe-sur-guiers": {
    "name": "La Ruchère (Saint Christophe sur Guiers)",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1656,7 +1672,7 @@
   "laguiole": {
    "name": "Laguiole",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1678,7 +1694,7 @@
   "lans-en-vercors": {
    "name": "Lans en Vercors",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Nordique Les Allières : fermé \nSuite à la météo capricieuse, nous devons fermer le domaine de ski nordique des Allières.",
    "snowMin": null,
    "snowMax": null,
@@ -1722,7 +1738,7 @@
   "le-barioz": {
    "name": "Le Barioz",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 70.0,
@@ -1816,7 +1832,7 @@
   "le-desert-d-entremont": {
    "name": "Le Désert d'Entremont",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Plus de damage en raison du faible enneigement. Verte et bleue du secteur de la cluse ouverte.",
    "snowMin": null,
    "snowMax": null,
@@ -1865,7 +1881,7 @@
   "le-grand-bornand": {
    "name": "Le Grand-Bornand",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 22.0,
    "snowMax": 22.0,
@@ -2019,7 +2035,7 @@
   "les-brasses-plaine-joux-ski-nordique": {
    "name": "Plaine Joux les Brasses",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 10.0,
@@ -2088,7 +2104,7 @@
   "les-contamines-montjoie": {
    "name": "Les Contamines Montjoie",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "A partir de samedi 19/12, ouverture partielle du domaine.\nUne boucle de 1.20 km a été damée et tracée en classique.\nEn attendant les prochaines chutes de neige, un tarif réduit vous est proposé :\nAdulte : 6€ - Senior: 4€ - Enfant - 15 ans: 3€ - Moins de 5 ans: gratuit.\nAu plaisir de vous voir glisser chez nous!",
    "snowMin": null,
    "snowMax": null,
@@ -2156,7 +2172,7 @@
   "les-moises": {
    "name": "Domaine nordique des Moises",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le Foyer nordique et les itinéraires piétons sont ouverts tous les jours jusque 16h30.",
    "snowMin": 0.0,
    "snowMax": 15.0,
@@ -2302,23 +2318,23 @@
   "megeve": {
    "name": "Megève",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "Ouverture partielle tarif réduit\nTarifs:\nAdulte: 7.50 €\nEnfant: 5 €\n\nMercredi 30 décembre, nocturne de 17h à 20h en accès libre\nInitiation biathlon gratuite\nLocation de matériel sur place\nN'oubliez pas votre lampe frontale!",
-   "snowMin": 20.0,
-   "snowMax": 20.0,
+   "snowMin": 25.0,
+   "snowMax": 25.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1383,
-     "snow": 20.0,
-     "quality": "Douce"
+     "snow": 25.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Douce",
-   "lastSnowfall": "2026-12-27",
-   "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T08:04:53+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 5.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:14:41+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2446,8 +2462,8 @@
   "naves": {
    "name": "Nâves",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h15",
-   "message": "Toutes les pistes ont été damées le 29.12 au soir, sauf le retour des Raisses, encore relativement bon. \n\n-3degrés à 22h30\n\nRisque avalanche 2/5\n\nProchain damage jeudi 31.12 au matin",
+   "status": "Ouvert jusqu'à 16h15",
+   "message": "dernier damage le 31/12 au matin sauf beauregard fermé\n\nRisque avalanche 3/5",
    "snowMin": 35.0,
    "snowMax": 100.0,
    "snowReports": [
@@ -2473,7 +2489,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 8,
    "xcTotal": 10,
    "openTrails": [
     "2. Dottan",
@@ -2483,16 +2499,15 @@
     "6. Les Terreaux",
     "7. Les Thuiles",
     "8. Bozon",
-    "9. Carolet",
-    "10. Beauregard"
+    "9. Carolet"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/naves"
   },
   "nevache": {
    "name": "Domaine nordique de Nevache",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
-   "message": "",
+   "status": "Ouvert jusqu'à 16h30",
+   "message": "Et voilà, la magie a opéré !!\n\nIl neige et le décor de fêtes est de retour !\n\nLes pistes sont fraichement damées et promettent un plaisir absolu :)",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2500,14 +2515,14 @@
      "name": "Station",
      "alt": 1594,
      "snow": 20.0,
-     "quality": "Variable"
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Variable",
-   "lastSnowfall": "2026-12-21",
-   "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-29",
-   "publishedAt": "2026-12-29T08:04:01+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 15.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:21:28+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2571,8 +2586,8 @@
   "peisey-vallandry": {
    "name": "Domaine nordique Peisey-Vallandry",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
-   "message": "Il fait -3° C le 30/12/2026. \n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Il fait 0° C le 31/12/2026. \n\nL'équipe vous souhaite de Joyeuses Fêtes!!!",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -2584,20 +2599,21 @@
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-21",
-   "lastSnowfallCm": 15.0,
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-30",
    "publishedAt": "2026-12-30T07:50:07+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 10,
    "xcTotal": 14,
    "openTrails": [
     "Zone ludique",
     "L'eau salée",
     "Les dzirpes",
+    "Le Cassinet",
     "La Gouille",
     "Le Vigerand",
     "Le Tumelet",
@@ -2629,15 +2645,15 @@
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 10.0,
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 5.0,
    "snowUpdated": "2026-12-30",
    "publishedAt": "2026-12-30T14:08:30+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 17,
    "xcTotal": 21,
    "openTrails": [
     "LE PRAT",
@@ -2656,15 +2672,14 @@
     "LE PLANEL",
     "PANORAMIQUE",
     "GALLINE",
-    "PRAT MOLL",
-    "FINESTRE"
+    "PRAT MOLL"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-de-beille"
   },
   "plateau-des-glieres": {
    "name": "Les Glières",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 40.0,
@@ -2700,7 +2715,7 @@
   "pralognan-la-vanoise": {
    "name": "Pralognan-la-Vanoise",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h45",
+   "status": "Ouvert jusqu'à 16h45",
    "message": "",
    "snowMin": 38.0,
    "snowMax": 60.0,
@@ -2740,7 +2755,7 @@
   "prat-de-bouc": {
    "name": "Prat de Bouc",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2767,7 +2782,7 @@
   "praz-de-lys-sommand": {
    "name": "Praz de Lys Sommand",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2789,7 +2804,7 @@
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -2802,10 +2817,10 @@
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-20",
-   "lastSnowfallCm": 25.0,
-   "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-21T08:57:28+00:00",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 20.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:07:09+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2824,7 +2839,7 @@
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
    "open": true,
-   "status": "Ouvre de 09h00 à 15h00",
+   "status": "Ouvert jusqu'à 15h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2848,7 +2863,7 @@
   "ratery": {
    "name": "Ratery",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2895,35 +2910,34 @@
   "saint-paul-sur-ubaye-larche": {
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h00",
-   "message": "La glisse est excellente\nPiste ouverte de 9h à 16h\n\ndamage d'environ 13 km de piste en plan lisse \n\n + piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n\nA bientôt sur les pistes",
-   "snowMin": 10.0,
-   "snowMax": 10.0,
+   "status": "Ouvert jusqu'à 16h00",
+   "message": "Piste ouverte de 9h à 16h environ 13 km de piste\n\nDamage de ce matin 31/12 et la neige continue à tomber\n+ piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n+ la rouge en plan lisse\n\nTrop de vent et pas de visibilité pour aller dans le Lauzanier\n\nA bientôt sur les pistes",
+   "snowMin": 20.0,
+   "snowMax": 20.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1697,
-     "snow": 10.0,
+     "snow": 20.0,
      "quality": ""
     }
    ],
    "quality": "",
-   "lastSnowfall": null,
+   "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-27",
-   "publishedAt": "2026-12-27T14:27:46+00:00",
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:18:49+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 5,
    "xcTotal": 10,
    "openTrails": [
     "Maison Méane",
     "Le Pont Rouge",
     "Malboisset",
     "La Confrérie",
-    "Le Lauzanier",
     "Lacroix"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/saint-paul-sur-ubaye-larche"
@@ -2953,30 +2967,32 @@
   "savoie-grand-revard": {
    "name": "Savoie Grand Revard",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
-   "message": "Fermeture des pistes autour de la porte de St \nFrançois ainsi que de celles du plateau sud à la \nFéclaz.\nLes pistes en forêt entre Crolles et La Féclaz sont \nencore bien skiables cependant en raison d’un faible \nenneigement et du passage répété des engins de \ndamage des cailloux/terre peuvent apparaitre ici ou \nlà.",
-   "snowMin": 45.0,
-   "snowMax": 45.0,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Fermeture des pistes autour de la porte de St \nFrançois ainsi que de celles du plateau sud à la \nFéclaz.\nAvec la pluie de cette nuit et la douceur persistante les pistes se dégradent progressivement….\nUn coeur forêt entre La Féclaz et Crolles reste bien skiable mais inévitablement des zones faiblement enneigées apparaissent ici ou là avec des cailloux et/ou des zones de terre. Soyez vigilant sur les skis.",
+   "snowMin": 42.0,
+   "snowMax": 42.0,
    "snowReports": [
     {
      "name": "Piste",
      "alt": 1400,
-     "snow": 45.0,
-     "quality": "Dure"
+     "snow": 42.0,
+     "quality": "Humide"
     }
    ],
-   "quality": "Dure",
+   "quality": "Humide",
    "lastSnowfall": "2026-12-28",
    "lastSnowfallCm": 1.0,
-   "snowUpdated": "2026-12-29",
-   "publishedAt": "2026-12-29T08:40:52+00:00",
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:10:04+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 16,
+   "xcOpen": 18,
    "xcTotal": 28,
    "openTrails": [
+    "Glaise : multi-activités",
+    "Liaison La Forêt - Plateau Sud",
     "Les Trois Croix",
     "Creux Froid",
     "Plan Goÿ",
@@ -3021,7 +3037,7 @@
   "serre-chevalier": {
    "name": "Domaine nordique de Serre Chevalier",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3072,23 +3088,23 @@
   "val-des-pres": {
    "name": "Val des Prés",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "snowMin": 20.0,
+   "snowMax": 20.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1370,
-     "snow": 15.0,
-     "quality": "Damée"
+     "snow": 20.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "Damée",
-   "lastSnowfall": "2026-12-20",
-   "lastSnowfallCm": 25.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T08:34:05+00:00",
+   "quality": "Fraîche",
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 35.0,
+   "snowUpdated": "2026-12-31",
+   "publishedAt": "2026-12-31T08:12:50+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3132,8 +3148,8 @@
   "vallee-de-chamonix-mont-blanc-argentiere-chamonix-vallorcine": {
    "name": "Vallée de Chamonix Mont Blanc (Argentière, Chamonix, Vallorcine)",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
-   "message": "Attention secteur Argentière piste rouge La Moraine ouverte mais faible enneigement par endroit, damée mais non tracée",
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Le domaine nordique de la vallée de Chamonix est ouvert \nChamonix : Piste Verte ouverte \nArgentière : Piste rouge La Moraine partiellement ouverte \nVallorcine : Piste verte Le Mermy ouvert ,\n Piste bleu Les Mayens partiellement ouverte",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3181,8 +3197,8 @@
   "vallouise": {
    "name": "Domaine nordique de Vallouise",
    "open": true,
-   "status": "Ouvre de 09h00 à 16h00",
-   "message": "",
+   "status": "Ouvert jusqu'à 16h00",
+   "message": "31 décembre 2026 : Suite à la chute de neige site en cours de damage du chalet nordique au pont de Gérendoine.\nNous allons proposer les mêmes pistes que les jours précédent dés la fin du damage.",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -3195,7 +3211,7 @@
    ],
    "quality": "Dure",
    "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 5.0,
+   "lastSnowfallCm": 10.0,
    "snowUpdated": "2026-12-29",
    "publishedAt": "2026-12-29T07:42:40+00:00",
    "updated": "2026-12-31",
@@ -3215,7 +3231,7 @@
   "villar-d-arene": {
    "name": "Villar d'Arene",
    "open": true,
-   "status": "Ouvre de 09h00 à 15h30",
+   "status": "Ouvert jusqu'à 15h30",
    "message": "Le domaine est ouvert entièrement !\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
@@ -3287,5 +3303,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T07:42:26+00:00"
+ "fetchedAt": "2026-12-31T08:43:48+00:00"
 }
