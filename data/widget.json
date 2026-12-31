@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T05:55:50.075Z",
+ "generatedAt": "2026-12-31T06:00:50.769Z",
  "origin": "Ville-du-Pont",
  "summary": "Peu de neige, peu de sites ouverts.",
- "bulletinsAt": "2026-12-31T05:55:49+00:00",
+ "bulletinsAt": "2026-12-31T06:00:50+00:00",
  "stations": [
   {
    "id": "ch-vue-des-alpes-tête-de-ran",
@@ -15,7 +15,7 @@
    "verdict": "Conditions moyennes",
    "depth": 20,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 0,
    "tMax": 2,
    "kmOpen": 13,
@@ -38,12 +38,12 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 25,
+   "score": 27,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 11,
+   "depth": 12,
    "measured": false,
-   "fresh72": 4,
+   "fresh72": 5,
    "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
@@ -234,7 +234,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 13,
+   "score": 12,
    "level": "bad",
    "verdict": "Conditions médiocres",
    "depth": 5,
@@ -407,7 +407,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -443,34 +443,6 @@
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 44,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1897",
-   "name": "Plateau du Russey",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 46,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
@@ -575,7 +547,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -586,34 +558,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1878",
-   "name": "Plateau de Maîche · Combe Saint-Pierre",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 10,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 0,
-   "measured": false,
-   "fresh72": 0,
-   "tMin": 2,
-   "tMax": 4,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 13,
-   "minutes": 63,
-   "waxAm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -715,7 +659,7 @@
    "verdict": "Fermé selon le bulletin",
    "depth": 0,
    "measured": false,
-   "fresh72": 1,
+   "fresh72": 2,
    "tMin": 1,
    "tMax": 3,
    "kmOpen": null,
@@ -743,7 +687,7 @@
    "verdict": "Pas assez de neige",
    "depth": 0,
    "measured": false,
-   "fresh72": 0,
+   "fresh72": 1,
    "tMin": 1,
    "tMax": 4,
    "kmOpen": null,
@@ -975,6 +919,62 @@
    "xcOpen": 0,
    "xcTotal": 10,
    "minutes": 32,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1897",
+   "name": "Plateau du Russey",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 14,
+   "minutes": 46,
+   "waxAm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-1878",
+   "name": "Plateau de Maîche · Combe Saint-Pierre",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 9,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 0,
+   "measured": false,
+   "fresh72": 0,
+   "tMin": 2,
+   "tMax": 4,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 13,
+   "minutes": 63,
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
