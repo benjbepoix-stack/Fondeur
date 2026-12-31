@@ -74,7 +74,7 @@ UUID = re.compile(r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}
 
 
 def statuses(uuids):
-    """État temps réel {uuid: (nom, code, libellé)} ; 200-299 = ouvert, 300 = ouvre plus tard, 1xx = fermé."""
+    """État temps réel {uuid: (nom, code, libellé)} ; 200-299 = ouvert, 300 = ouvert aujourd'hui à heure fixe, 1xx = fermé."""
     body = json.dumps({"uuids": sorted(set(uuids))}).encode()
     req = urllib.request.Request(REALTIME, data=body, headers={"User-Agent": UA, "Content-Type": "application/json", "Origin": NFX})
     with urllib.request.urlopen(req, timeout=40) as r:
@@ -90,7 +90,9 @@ NOT_XC = re.compile(r"raquette|piéton|pieton|chiens|luge|fat ?bike", re.I)
 
 
 def is_open(code):
-    return 200 <= int(code) < 300
+    # 300 = « Ouvre de 09h00 à 17h00 » : piste ouverte aujourd'hui, avant son heure d'ouverture.
+    # Le compter comme fermé faisait passer tout domaine pour fermé avant 9 h (note plafonnée à 15).
+    return 200 <= int(code) < 400
 
 
 def parse_domain(page, rt):
