@@ -265,7 +265,7 @@
     {
      "name": "Secteur La Pesse - Haut (Col du Merle)",
      "alt": 1350,
-     "snow": 40.0,
+     "snow": 30.0,
      "quality": "Damée"
     },
     {
@@ -284,7 +284,7 @@
    "quality": "Damée",
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-30",
+   "snowUpdated": "2026-12-31",
    "publishedAt": "2026-12-31T08:10:58+00:00",
    "updated": "2026-12-31",
    "lastGrooming": null,
@@ -1213,5 +1213,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2026-12-31T08:20:51+00:00"
+ "fetchedAt": "2026-12-31T08:25:52+00:00"
 }

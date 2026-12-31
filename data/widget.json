@@ -1,8 +1,8 @@
 {
- "generatedAt": "2026-12-31T08:20:53.192Z",
+ "generatedAt": "2026-12-31T08:25:53.456Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2026-12-31T08:20:51+00:00",
+ "bulletinsAt": "2026-12-31T08:25:52+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -150,10 +150,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 23,
+   "score": 21,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 7,
+   "depth": 6,
    "measured": false,
    "fresh72": 6,
    "tMin": 0,
@@ -219,34 +219,6 @@
    "xcOpen": 0,
    "xcTotal": 8,
    "minutes": 171,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-la-givrine-saint-cergue",
-   "name": "La Givrine · Saint-Cergue",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1210,
-   "score": 14,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 6,
-   "measured": false,
-   "fresh72": 1,
-   "tMin": 1,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 104,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
@@ -754,6 +726,34 @@
    "waxAm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-la-givrine-saint-cergue",
+   "name": "La Givrine · Saint-Cergue",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1210,
+   "score": 10,
+   "level": "bad",
+   "verdict": "Pas assez de neige",
+   "depth": 2,
+   "measured": false,
+   "fresh72": 1,
+   "tMin": 1,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 104,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Jaune / klister",
