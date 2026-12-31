@@ -73,8 +73,8 @@
   },
   "ancelle": {
    "name": "Domaine nordique d'Ancelle",
-   "open": true,
-   "status": "Ouvert jusqu'à 16h00",
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 16h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -88,11 +88,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 1,
+   "xcOpen": 0,
    "xcTotal": 8,
-   "openTrails": [
-    "Espace Ludique"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ancelle"
   },
   "areches-beaufort-domaine-nordique-de-marcot": {
@@ -498,7 +496,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 16h00",
+   "status": "Ouvre demain de 09h00 à 12h15",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -2645,7 +2643,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 17,
+   "xcOpen": 18,
    "xcTotal": 21,
    "openTrails": [
     "LE PRAT",
@@ -2664,7 +2662,8 @@
     "LE PLANEL",
     "PANORAMIQUE",
     "GALLINE",
-    "PRAT MOLL"
+    "PRAT MOLL",
+    "FINESTRE"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-de-beille"
   },
@@ -2900,8 +2899,8 @@
   "saint-paul-sur-ubaye-larche": {
    "name": "Domaine nordique Saint-Paul-sur-Ubaye - Larche",
    "open": true,
-   "status": "Ouvert jusqu'à 16h00",
-   "message": "Piste ouverte de 9h à 16h environ 13 km de piste\n\nDamage de ce matin 31/12 et la neige continue à tomber\n+ piste verte de la croix avec les rails \n+ piste verte Malboisset avec les rails\n+ piste bleue Maison Méane avec les rails\n+ la rouge en plan lisse\n\nTrop de vent et pas de visibilité pour aller dans le Lauzanier\n\nA bientôt sur les pistes",
+   "status": "Ouvre demain de 09h00 à 16h00",
+   "message": "Piste ouverte de 9h à 16h environ 13 km de piste\n\nDamage du matin du 1er janvier \n\nA bientôt sur les pistes",
    "snowMin": 20.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -3187,7 +3186,7 @@
   "vallouise": {
    "name": "Domaine nordique de Vallouise",
    "open": true,
-   "status": "Ouvert jusqu'à 16h00",
+   "status": "Ouvre demain de 09h00 à 16h00",
    "message": "31 décembre 2026 : Domaine réduit comme les jours précédents et damé du jour suite à la chute de neige imprévue.\nDomaine en tarif réduit à 5€ damé du parking au pont de Gerendoine.",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -3221,7 +3220,7 @@
   "villar-d-arene": {
    "name": "Villar d'Arene",
    "open": true,
-   "status": "Ouvert jusqu'à 15h30",
+   "status": "Ouvre demain de 09h00 à 15h30",
    "message": "Le domaine est ouvert entièrement !\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
@@ -3293,5 +3292,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2026-12-31T14:04:27+00:00"
+ "fetchedAt": "2026-12-31T15:04:27+00:00"
 }
