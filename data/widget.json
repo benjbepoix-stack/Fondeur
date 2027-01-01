@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T09:09:11.945Z",
+ "generatedAt": "2027-01-01T09:11:25.469Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T09:05:55+00:00",
+ "bulletinsAt": "2027-01-01T09:10:58+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -30,34 +30,6 @@
    "waxPm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-2066",
-   "name": "Hautes Combes du Jura",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1200,
-   "score": 76,
-   "level": "good",
-   "verdict": "Très bonnes conditions",
-   "depth": 50,
-   "measured": true,
-   "fresh72": 9,
-   "tMin": -3,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 12,
-   "xcTotal": 30,
-   "minutes": 116,
-   "waxAm": {
-    "name": "Bleu",
-    "color": "#2f84d1"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    }
   },
   {
@@ -1118,6 +1090,34 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-2066",
+   "name": "Hautes Combes du Jura",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1200,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 28,
+   "measured": true,
+   "fresh72": 9,
+   "tMin": -3,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 30,
+   "minutes": 116,
+   "waxAm": {
+    "name": "Bleu",
+    "color": "#2f84d1"
    },
    "waxPm": {
     "name": "Jaune / klister",

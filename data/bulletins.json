@@ -208,7 +208,7 @@
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "",
+   "message": "Vendredi 1er janvier : tempête hivernale Eric\n\nFortes rafales de vent, pluies marquées et importants cumuls de neige attendus.\n\n❌ Pistes de ski : fermées\n✅ Itinéraires raquettes : ouverts\n\n⚠️ Vigilance particulière en secteur boisé : risque de chute de branches.",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -241,8 +241,8 @@
   },
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Meilleurs vœux 2027! Le domaine nordique des Hautes-Combes est fermé pour toute la journée ce vendredi 1 janvier en raison du phénomène météo annoncé avec des vents violents, de la neige en abondance et un grand risque de chute d'arbres sur l'ensemble du domaine.\nMerci pour votre compréhension, vigilance lors de vos déplacements.\nBonne journée à tous.",
    "snowMin": 5.0,
    "snowMax": 50.0,
@@ -287,22 +287,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 12,
+   "xcOpen": 0,
    "xcTotal": 30,
-   "openTrails": [
-    "Les Bisons",
-    "La Mya",
-    "La Terre Blanche",
-    "La Combe Froide",
-    "La Ramble",
-    "Malatrait",
-    "Liaison la Regarde d'en bas",
-    "Les Forêts Monts",
-    "La Combe à la Chèvre",
-    "Liaison La Regarde d'en haut",
-    "Multi-activités Lajoux",
-    "Liaison Les Mouilles - L'Anquerne"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
    "messageSource": "ENJ"
   },
@@ -861,7 +848,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Domaine fermé",
    "message": "Bonjour, nordique et raquettes : Secteurs du Massacre et du Risoux fermés lié à la tempête ERIC jusqu'au 1er janvier inclus.\nBonne journée",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -1211,5 +1198,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T09:05:55+00:00"
+ "fetchedAt": "2027-01-01T09:10:58+00:00"
 }
