@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T07:25:55.730Z",
+ "generatedAt": "2027-01-01T07:30:58.780Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T07:25:54+00:00",
+ "bulletinsAt": "2027-01-01T07:30:55+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -122,7 +122,7 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1300,
-   "score": 54,
+   "score": 55,
    "level": "mid",
    "verdict": "Conditions correctes",
    "depth": 20,
@@ -130,7 +130,7 @@
    "fresh72": 9,
    "tMin": -4,
    "tMax": 1,
-   "kmOpen": 17,
+   "kmOpen": 19,
    "kmTotal": 49,
    "xcOpen": null,
    "xcTotal": null,
