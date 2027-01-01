@@ -1040,10 +1040,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 3,
    "xcTotal": 10,
    "openTrails": [
     "Boucle d'initiation",
+    "Tovachet",
     "Libertour"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/espace-nordique-du-grand-coin"
@@ -1824,9 +1825,9 @@
   },
   "le-desert-d-entremont": {
    "name": "Le Désert d'Entremont",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Fermeture du domaine ce jeudi 31/12 en raison des mauvaises conditions des pistes et de la météo.",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Secteur cluse ouvert, damage du 01/1/01/27",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1839,9 +1840,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 3,
    "xcTotal": 12,
-   "openTrails": [],
+   "openTrails": [
+    "Éterlou",
+    "Les Prés",
+    "La Pointière"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-desert-d-entremont"
   },
   "le-fanget": {
@@ -1999,15 +2004,22 @@
    "name": "Le Valtin / Col de la Schlucht",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Ouverture du domaine dès enneigement suffisant",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "message": "Ouverture prévisionnelle du domaine samedi 2 janvier 2027!",
+   "snowMin": 15.0,
+   "snowMax": 15.0,
+   "snowReports": [
+    {
+     "name": "Station",
+     "alt": 1200,
+     "snow": 15.0,
+     "quality": "Fraîche"
+    }
+   ],
+   "quality": "Fraîche",
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2027-01-01",
+   "publishedAt": "2027-01-01T09:31:30+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2302,7 +2314,7 @@
    "name": "Megève",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Ouverture partielle tarif réduit\nTarifs pour la journée:\nAdulte: 7.50 €\nEnfant: 5 €",
+   "message": "Ouverture plein tarif\nTarifs pour la journée:\nAdulte: 9.50 €\nEnfant: 6 €",
    "snowMin": 35.0,
    "snowMax": 35.0,
    "snowReports": [
@@ -2489,7 +2501,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Commencer l'année en beauté?  OUI !\nFrais damage en cadeau et comme espéré,  ré ouverture de Bois noir. Le risque avalancheux est marqué ce jour, donc le col de l'Echelle est fermé à toutes pratique, prudence !\n\nNous vous souhaitons aventures, nature et grand bonheur, très belle année à tous !\n\nAttention si vous devez prendre la route du retour, il est conseillé de privilégier un départ dès le début de matinée ce Vendredi. Ne pas attendre demain Samedi pour partir, rendez-vous sur le site inforoute05",
+   "message": "Commencer l'année en beauté?  OUI !\nFrais damage en cadeau et comme espéré,  ré ouverture de Bois noir. Le risque avalancheux étant très marqué ce jour, le col de l'Echelle est fermé à toutes pratiques, prudence !\n\nNous vous souhaitons aventures, nature et grand bonheur, très belle année à tous !\n\nAttention si vous devez prendre la route du retour, il est conseillé de privilégier un départ dès le début de matinée ce Vendredi. Ne pas attendre demain Samedi pour partir, rendez-vous sur le site inforoute05",
    "snowMin": 25.0,
    "snowMax": 25.0,
    "snowReports": [
@@ -2502,7 +2514,7 @@
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 5.0,
+   "lastSnowfallCm": 15.0,
    "snowUpdated": "2026-12-31",
    "publishedAt": "2026-12-31T15:23:48+00:00",
    "updated": "2027-01-01",
@@ -3050,15 +3062,22 @@
    "name": "Site Nordique des Trois Fours",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Ouverture du domaine dès enneigement suffisant",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "message": "Ouverture prévisionnelle du domaine le samedi 2 janvier en cours de journée (préparation suite à tempête du 1/01, ouverture prévue secteur Schlucht à 9h)\nPrudence le 1er janvier, vents violents et tempête de neige l'après-midi et soir",
+   "snowMin": 20.0,
+   "snowMax": 20.0,
+   "snowReports": [
+    {
+     "name": "Station",
+     "alt": 1250,
+     "snow": 20.0,
+     "quality": "Fraîche"
+    }
+   ],
+   "quality": "Fraîche",
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2027-01-01",
+   "publishedAt": "2027-01-01T09:32:36+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3290,5 +3309,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T09:20:54+00:00"
+ "fetchedAt": "2027-01-01T10:34:29+00:00"
 }
