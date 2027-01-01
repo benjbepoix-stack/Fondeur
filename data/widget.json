@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T07:40:54.068Z",
+ "generatedAt": "2027-01-01T07:45:57.460Z",
  "origin": "Ville-du-Pont",
- "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T07:40:53+00:00",
+ "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
+ "bulletinsAt": "2027-01-01T07:45:56+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -10,9 +10,9 @@
    "country": "FR",
    "region": "Ain",
    "alt": 1300,
-   "score": 79,
+   "score": 81,
    "level": "good",
-   "verdict": "Très bonnes conditions",
+   "verdict": "Excellentes conditions",
    "depth": 60,
    "measured": true,
    "fresh72": 12,
@@ -20,7 +20,7 @@
    "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 4,
    "xcTotal": 20,
    "minutes": 112,
    "waxAm": {

@@ -672,11 +672,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 4,
    "xcTotal": 20,
    "openTrails": [
     "Petite Grand",
     "Puthod",
+    "Grande Grand",
     "Alain Girod (Vattay)"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine",
@@ -1206,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T07:40:53+00:00"
+ "fetchedAt": "2027-01-01T07:45:56+00:00"
 }
