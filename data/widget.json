@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T06:40:55.372Z",
+ "generatedAt": "2027-01-01T06:45:55.105Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T06:40:54+00:00",
+ "bulletinsAt": "2027-01-01T06:45:52+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -138,34 +138,6 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-sainte-croix-les-rasses",
-   "name": "Sainte-Croix · Les Rasses",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1180,
-   "score": 36,
-   "level": "mid",
-   "verdict": "Conditions moyennes",
-   "depth": 12,
-   "measured": false,
-   "fresh72": 9,
-   "tMin": -3,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 55,
-   "waxAm": {
-    "name": "Bleu",
-    "color": "#2f84d1"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -670,6 +642,34 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "ch-sainte-croix-les-rasses",
+   "name": "Sainte-Croix · Les Rasses",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1180,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 12,
+   "measured": false,
+   "fresh72": 9,
+   "tMin": -3,
+   "tMax": 1,
+   "kmOpen": 0,
+   "kmTotal": 100,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 55,
+   "waxAm": {
+    "name": "Bleu",
+    "color": "#2f84d1"
    },
    "waxPm": {
     "name": "Jaune / klister",
