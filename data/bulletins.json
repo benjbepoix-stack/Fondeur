@@ -207,8 +207,8 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
-   "message": "Vendredi 1er janvier : tempête hivernale Eric\n\nFortes rafales de vent, pluies marquées et importants cumuls de neige attendus.\n\n❌ Pistes de ski : fermées\n✅ Itinéraires raquettes : ouverts\n\n⚠️ Vigilance particulière en secteur boisé : risque de chute de branches.",
+   "status": "Domaine fermé",
+   "message": "Vendredi 1er janvier : DOMAINE FERMÉ\n\nEn raison de la tempête Eric, l'ensemble du domaine est fermé : vent trop fort, visibilité nulle, conditions dangereuses.\n\n❌ Pistes de ski : fermées\n❌ Itinéraires raquettes : fermés\n\n⚠️ Ne vous engagez pas sur le domaine, même à pied : risque de chute de branches en secteur boisé.",
    "snowMin": 10.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -1198,5 +1198,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-01T11:46:03+00:00"
+ "fetchedAt": "2027-01-01T12:01:03+00:00"
 }
