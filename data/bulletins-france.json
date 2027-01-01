@@ -490,7 +490,7 @@
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
    "open": true,
-   "status": "Ouvert jusqu'à 12h15",
+   "status": "Ouvre de 13h15 à 16h00",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -813,7 +813,7 @@
    "name": "Domaine nordique de Crévoux",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "pistes bleu et verte damées ce matin",
+   "message": "",
    "snowMin": 25.0,
    "snowMax": 28.0,
    "snowReports": [
@@ -3309,5 +3309,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T10:34:29+00:00"
+ "fetchedAt": "2027-01-01T11:34:32+00:00"
 }
