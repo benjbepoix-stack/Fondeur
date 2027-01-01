@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Avis de tempête et vents violents : le site nordique de Bellefontaine sera fermé à partir de 12h (arrêté municipal)",
+   "message": "Le site nordique de Bellefontaine est fermé ce vendredi 1er janvier 2027 par arrêté municipal. Avis de tempête et vents violents !\nNous vous retrouvons demain sur les piste, avec de la neige !\nMeilleurs vœux 2027 !",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 30.0,
    "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-31T09:14:26+00:00",
+   "publishedAt": "2027-01-01T06:50:15+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -999,15 +999,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
-  "Ovronnaz": {
-   "place": "Ovronnaz – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.0 km Classique, pas de données · 0.0/7.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
-  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -1016,6 +1007,15 @@
    "kmTotal": 3.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
+  },
+  "Ovronnaz": {
+   "place": "Ovronnaz – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.0 km Classique, pas de données · 0.0/7.5 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T06:45:52+00:00"
+ "fetchedAt": "2027-01-01T06:50:54+00:00"
 }
