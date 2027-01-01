@@ -687,7 +687,7 @@
    "name": "Morbier",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Ouverture en accès libre du secteur Glacier : Conditions limitées par le faible enneigement (10 cm), la pluie et le vent ce jour.. Soyez prudents.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.\nPiste bouée ouverte aux Gentianes, près de l'alpin. Arrivée de la neige dans l'après midi et demain... Bonne fin d'année !",
+   "message": "Bonne Année à tous ! Malgré les chutes de neige de cette nuit, (+10 cm) le site du Glacier restera fermé ce jour en raison de la Vigilance météo \"vent violent\" cet apres midi. Prudence !\nÀ demain, dans de bonnes conditions de ski !\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.",
    "snowMin": 1.0,
    "snowMax": 11.0,
    "snowReports": [
@@ -714,7 +714,7 @@
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 2.0,
    "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T08:19:29+00:00",
+   "publishedAt": "2027-01-01T07:52:34+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -972,14 +972,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
-  "Leysin": {
-   "place": "Leysin – Canton de Vaud",
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
    "noSeason": false,
-   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 5.0,
+   "kmTotal": 4.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
   "Les Mosses - La Lécherette": {
    "place": "Les Mosses – Canton de Vaud",
@@ -999,14 +999,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
+  "Leysin": {
+   "place": "Leysin – Canton de Vaud",
    "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 4.5,
+   "kmTotal": 5.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T07:50:56+00:00"
+ "fetchedAt": "2027-01-01T07:55:54+00:00"
 }
