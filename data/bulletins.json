@@ -672,11 +672,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 8,
    "xcTotal": 20,
    "openTrails": [
+    "Plateau",
+    "Louvatières",
     "Petite Grand",
     "Puthod",
+    "Girantette",
+    "Pillarde",
     "Grande Grand",
     "Alain Girod (Vattay)"
    ],
@@ -1207,5 +1211,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T08:30:51+00:00"
+ "fetchedAt": "2027-01-01T08:35:54+00:00"
 }
