@@ -1107,7 +1107,7 @@
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "0.0/35.3 km Classique, pas de données · 0.0/44.6 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "0.0/35.3 km Classique, pas de données · 3.0/44.6 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 0.0,
    "kmTotal": 35.3,
    "snow": null,
@@ -1195,5 +1195,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-01T13:31:01+00:00"
+ "fetchedAt": "2027-01-01T13:46:01+00:00"
 }
