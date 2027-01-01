@@ -393,7 +393,7 @@
    "name": "Grand Pontarlier",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour,\nLe faible manteau neigeux ne permet pas d'effectuer un essai de damage (5cm pied des pistes). Dans ces conditions, le site reste fermé non sécurisé jusqu'à nouvelle ordre, en attendant les prochaines précipitations prévues fin de semaine prochaine.\nJoyeux Noël à tous...\nLe pisteur",
+   "message": "Bonjour,\n\nEn raison de l'avis de tempête annoncé, nous sommes contraints de laisser les sites de la CCGP fermés non sécurisés, afin de vous mettre en sécurité et d'éviter tous risques de chutes d'arbres, vent violent rafales à 100 kms/h . Evitez de circuler dans des endroits boisés. Nous allons tout mettre en oeuvre en espérant une ouverture de nos sites dès demain samedi 02 janvier 2027. En attendant, bonne année à tous...",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -401,7 +401,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-24T07:12:50+00:00",
+   "publishedAt": "2027-01-01T05:22:52+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2027-01-01T05:20:54+00:00"
+ "fetchedAt": "2027-01-01T05:25:56+00:00"
 }
