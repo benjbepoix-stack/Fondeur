@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T12:01:05.891Z",
+ "generatedAt": "2027-01-01T12:16:04.021Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T12:01:03+00:00",
+ "bulletinsAt": "2027-01-01T12:16:02+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -30,34 +30,6 @@
    "waxPm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-4519",
-   "name": "Mouthe · Chez Liadet",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 70,
-   "level": "good",
-   "verdict": "Très bonnes conditions",
-   "depth": 60,
-   "measured": true,
-   "fresh72": 9,
-   "tMin": -1,
-   "tMax": 3,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 2,
-   "xcTotal": 7,
-   "minutes": 63,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
    }
   },
   {
@@ -666,6 +638,34 @@
    "kmTotal": null,
    "xcOpen": 0,
    "xcTotal": 13,
+   "minutes": 63,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
+   "id": "fr-4519",
+   "name": "Mouthe · Chez Liadet",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 15,
+   "level": "bad",
+   "verdict": "Fermé selon le bulletin",
+   "depth": 38,
+   "measured": true,
+   "fresh72": 9,
+   "tMin": -1,
+   "tMax": 3,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 0,
+   "xcTotal": 7,
    "minutes": 63,
    "waxAm": {
     "name": "Violet",

@@ -718,8 +718,8 @@
   },
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Le secteur est ouvert. 15 a 30 cm de neige cette nuit.\nLes pistes raquettes, luge , espace ludique sont ouvertes.. attention!\n\nLe site fermera a 13h en raison des forts vents et des chutes de neige annoncées dans l'après midi.\nBonne année à tous.",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -746,12 +746,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 0,
    "xcTotal": 7,
-   "openTrails": [
-    "Piste débutant",
-    "Chalet brulé"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe",
    "messageSource": "ENJ"
   },
@@ -1198,5 +1195,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-01T12:01:03+00:00"
+ "fetchedAt": "2027-01-01T12:16:02+00:00"
 }
