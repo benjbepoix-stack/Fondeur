@@ -996,15 +996,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
   "Vichères - Bavon": {
    "place": "Liddes – Valais",
    "noSeason": false,
@@ -1013,6 +1004,15 @@
    "kmTotal": 8.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -1195,5 +1195,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-01T12:16:02+00:00"
+ "fetchedAt": "2027-01-01T12:31:04+00:00"
 }
