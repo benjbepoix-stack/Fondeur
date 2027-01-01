@@ -943,8 +943,8 @@
   "Thyon - 4 Vallées": {
    "place": "Les Collons Thyon – Valais",
    "noSeason": false,
-   "summary": "5.0/20.6 km Classique, bonnes · 5.0/20.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 5.0,
+   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 10.7,
    "kmTotal": 20.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
@@ -988,8 +988,8 @@
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
    "noSeason": false,
-   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
+   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 5.7,
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
@@ -1141,7 +1141,7 @@
   "Val-de-Travers/La Robella": {
    "place": "Buttes La Robella – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "10.0/45.0 km Classique, bonnes à praticables · 10.0/45.0 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "10.0/45.0 km Classique, praticables à bonnes · 10.0/45.0 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 10.0,
    "kmTotal": 45.0,
    "snow": null,
@@ -1211,5 +1211,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T08:55:53+00:00"
+ "fetchedAt": "2027-01-01T09:00:58+00:00"
 }
