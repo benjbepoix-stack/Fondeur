@@ -730,9 +730,9 @@
   },
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Le secteur reste enneigé mais pas suffisamment pour ouvrir. Les pistes raquettes , luge , espace ludique reste praticable sous votre propre responsabilité. Pour les skieurs nous vous proposons des pistes entretenues (35km) au départ du pré-poncet. Bonne journée.",
+   "message": "Le secteur est ouvert. 15 a 30 cm de neige cette nuit.\nLes pistes raquettes, luge , espace ludique sont ouvertes.. attention!\n\nLe site fermera a 13h en raison des forts vents et des chutes de neige annoncées dans l'après midi.\nBonne année à tous.",
    "snowMin": 15.0,
    "snowMax": 60.0,
    "snowReports": [
@@ -753,14 +753,17 @@
    "lastSnowfall": "2027-01-01",
    "lastSnowfallCm": null,
    "snowUpdated": "2027-01-01",
-   "publishedAt": "2026-12-26T07:17:34+00:00",
+   "publishedAt": "2027-01-01T06:59:33+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Piste débutant",
+    "Chalet brulé"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe",
    "messageSource": "ENJ"
   },
@@ -1026,6 +1029,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+  },
   "Vichères - Bavon": {
    "place": "Liddes – Valais",
    "noSeason": false,
@@ -1043,15 +1055,6 @@
    "kmTotal": 12.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
-  },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -1074,8 +1077,8 @@
   "Sainte-Croix / Les Rasses": {
    "place": "Sainte-Croix Les Rasses – Canton de Vaud",
    "noSeason": false,
-   "summary": "0.0/100.0 km Classique, fermées · 0.0/100.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
+   "summary": "30.0/100.0 km Classique, bonnes · 30.0/100.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 30.0,
    "kmTotal": 100.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
@@ -1191,8 +1194,8 @@
   "Vue des Alpes/Tête de Ran": {
    "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "13.0/48.5 km Classique, praticables · 13.0/48.5 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 13.0,
+   "summary": "17.0/48.5 km Classique, praticables · 17.0/48.5 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 17.0,
    "kmTotal": 48.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
@@ -1207,5 +1210,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T06:55:55+00:00"
+ "fetchedAt": "2027-01-01T07:00:55+00:00"
 }
