@@ -72,7 +72,7 @@
   },
   "ancelle": {
    "name": "Domaine nordique d'Ancelle",
-   "open": false,
+   "open": true,
    "status": "Ouvre demain de 09h00 à 16h00",
    "message": "",
    "snowMin": null,
@@ -87,9 +87,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Espace Ludique"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ancelle"
   },
   "areches-beaufort-domaine-nordique-de-marcot": {
@@ -727,31 +729,31 @@
    "open": false,
    "status": "",
    "message": "",
-   "snowMin": 5.0,
-   "snowMax": 45.0,
+   "snowMin": 10.0,
+   "snowMax": 50.0,
    "snowReports": [
     {
      "name": "Sommet Col de Rousset - haut de station",
      "alt": 1550,
-     "snow": 45.0,
+     "snow": 50.0,
      "quality": ""
     },
     {
      "name": "Station Col de Rousset - Station",
      "alt": 1250,
-     "snow": 10.0,
+     "snow": 20.0,
      "quality": ""
     },
     {
      "name": "Station Espace Biathlon R. Poirée - Station",
      "alt": 1100,
-     "snow": 5.0,
+     "snow": 10.0,
      "quality": ""
     },
     {
      "name": "Sommet Espace Biathlon R. Poirée - haut de station",
      "alt": 1400,
-     "snow": 15.0,
+     "snow": 20.0,
      "quality": ""
     }
    ],
@@ -1063,9 +1065,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 13,
+   "xcOpen": 14,
    "xcTotal": 18,
    "openTrails": [
+    "La Grosse Sapine",
     "Bournette",
     "Piste partagée \"la Doline\"",
     "Doline raccourci",
@@ -1178,13 +1181,13 @@
    "open": false,
    "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
-   "snowMin": 5.0,
+   "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station Grand Echaillon - Station",
      "alt": 1200,
-     "snow": 5.0,
+     "snow": 10.0,
      "quality": "Fraîche"
     },
     {
@@ -1376,13 +1379,13 @@
    "open": true,
    "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
-   "snowMin": 25.0,
+   "snowMin": 30.0,
    "snowMax": 56.0,
    "snowReports": [
     {
      "name": "Station Herbouilly - Station",
      "alt": 1300,
-     "snow": 25.0,
+     "snow": 30.0,
      "quality": ""
     },
     {
@@ -2244,25 +2247,25 @@
    "open": false,
    "status": "Ouvert",
    "message": "",
-   "snowMin": 5.0,
-   "snowMax": 25.0,
+   "snowMin": 30.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station Lus la Jarjatte - Station",
      "alt": 1180,
-     "snow": 5.0,
+     "snow": 30.0,
      "quality": ""
     },
     {
      "name": "Sommet Lus la Jarjatte - Haut de station",
      "alt": 1521,
-     "snow": 25.0,
-     "quality": "De printemps"
+     "snow": 30.0,
+     "quality": ""
     }
    ],
-   "quality": "De printemps",
-   "lastSnowfall": "2026-12-23",
-   "lastSnowfallCm": 20.0,
+   "quality": "",
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 30.0,
    "snowUpdated": null,
    "publishedAt": null,
    "updated": "2027-01-01",
@@ -3267,5 +3270,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T16:49:01+00:00"
+ "fetchedAt": "2027-01-01T17:49:01+00:00"
 }
