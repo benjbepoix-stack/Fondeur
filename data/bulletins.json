@@ -413,7 +413,7 @@
    "name": "Haute-Joux",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour,\n\nIl n'aura pas neigé ce qui était annoncé initialement. Trop juste pour proposer une piste de qualité. On attendra la prochaine chutes.\n\nEn attendant bonnes fêtes de fin d'année à toutes et tous.",
+   "message": "Bonjour,\n\nEn raison de l'avis de tempête le domaine restera fermé aujourd'hui 1er janvier. Nous essayerons de préparer des pistes pour demain samedi.\n\nBonne année 2027 à tous.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -421,7 +421,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-23T07:04:55+00:00",
+   "publishedAt": "2027-01-01T07:13:10+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1047,8 +1047,8 @@
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
    "noSeason": false,
-   "summary": "0.8/12.0 km Classique, praticables · 0.8/12.0 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.8,
+   "summary": "3.7/12.0 km Classique, bonnes · 3.7/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 3.7,
    "kmTotal": 12.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T07:10:54+00:00"
+ "fetchedAt": "2027-01-01T07:15:54+00:00"
 }
