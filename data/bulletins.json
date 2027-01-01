@@ -207,7 +207,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 10.0,
@@ -242,7 +242,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Meilleurs vœux 2027! Le domaine nordique des Hautes-Combes est fermé pour toute la journée ce vendredi 1 janvier en raison du phénomène météo annoncé avec des vents violents, de la neige en abondance et un grand risque de chute d'arbres sur l'ensemble du domaine.\nMerci pour votre compréhension, vigilance lors de vos déplacements.\nBonne journée à tous.",
    "snowMin": 5.0,
    "snowMax": 50.0,
@@ -645,7 +645,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert !\nles pistes ouvertes sont alain girod, puthod, petite et grande grand . D'autre pistes ouvrirons dans la matinée\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -728,7 +728,7 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Le secteur est ouvert. 15 a 30 cm de neige cette nuit.\nLes pistes raquettes, luge , espace ludique sont ouvertes.. attention!\n\nLe site fermera a 13h en raison des forts vents et des chutes de neige annoncées dans l'après midi.\nBonne année à tous.",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -857,7 +857,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour, nordique et raquettes : Secteurs du Massacre et du Risoux fermés lié à la tempête ERIC jusqu'au 1er janvier inclus.\nBonne journée",
    "snowMin": 20.0,
    "snowMax": 50.0,
@@ -1119,8 +1119,8 @@
   "Vue des Alpes/Tête de Ran": {
    "place": "Vue-des-Alpes / Tête-de-Ran – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "19.0/48.5 km Classique, praticables à bonnes · 19.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 19.0,
+   "summary": "17.0/48.5 km Classique, praticables à bonnes · 17.0/48.5 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 17.0,
    "kmTotal": 48.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vue-des-alpestete-de-ran-194/"
@@ -1137,8 +1137,8 @@
   "Val-de-Travers/La Robella": {
    "place": "Buttes La Robella – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "0.0/45.0 km Classique, fermées · 0.0/45.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
+   "summary": "10.0/45.0 km Classique, bonnes à praticables · 10.0/45.0 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 10.0,
    "kmTotal": 45.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/val-de-traversla-robella-195/"
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T07:55:54+00:00"
+ "fetchedAt": "2027-01-01T08:00:53+00:00"
 }
