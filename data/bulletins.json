@@ -38,8 +38,8 @@
   },
   "bellefontaine": {
    "name": "Bellefontaine",
-   "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Le site nordique de Bellefontaine est fermé ce vendredi 1er janvier 2027 par arrêté municipal. Avis de tempête et vents violents !\nNous vous retrouvons demain sur les piste, avec de la neige !\nMeilleurs vœux 2027 !",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -52,20 +52,17 @@
     }
    ],
    "quality": "Dure",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 30.0,
+   "lastSnowfall": "2026-12-31",
+   "lastSnowfallCm": 20.0,
    "snowUpdated": "2026-12-30",
    "publishedAt": "2027-01-01T06:50:15+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 0,
    "xcTotal": 14,
-   "openTrails": [
-    "La Pierre Levée (grande)",
-    "Le Grand Remblai"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine",
    "messageSource": "ENJ"
   },
@@ -117,7 +114,7 @@
    "name": "Chapelle-des-Bois",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour,\nDomaine fermé, les conditions ne sont pas bonnes pour permettre d'ouvrir les pistes.\n\nPour les piétons nos sentiers sont balisés en violet, veuillez les emprunter et ne pas prendre les pistes de ski.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, l'accès à la Roche Bernard depuis la montée de la feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
+   "message": "Bonjour et meilleurs vœux pour cette année !\nLa neige est là et va continuer de tomber, nos équipes sont déjà sur le terrain pour préparer et enlever les arbres tombés.\nPour votre sécurité le site de Chapelle des Bois est fermé et nous demandons à chacun de ne pas emprunter nos pistes de ski ou de raquettes.\nNous faisons tout le nécessaire pour ouvrir dans les meilleures conditions le plus rapidement.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
    "snowMin": 5.0,
    "snowMax": 10.0,
    "snowReports": [
@@ -138,7 +135,7 @@
    "lastSnowfall": "2026-12-22",
    "lastSnowfallCm": 3.0,
    "snowUpdated": "2026-12-24",
-   "publishedAt": "2026-12-26T07:09:27+00:00",
+   "publishedAt": "2027-01-01T07:06:39+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1002,15 +999,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
   },
-  "Anzère": {
-   "place": "Anzère – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
-  },
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
    "noSeason": false,
@@ -1019,6 +1007,15 @@
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
+  },
+  "Anzère": {
+   "place": "Anzère – Valais",
+   "noSeason": false,
+   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 3.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
@@ -1068,8 +1065,8 @@
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
-   "summary": "10.3/10.3 km Classique, bonnes · 10.3/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 10.3,
+   "summary": "9.8/10.3 km Classique, bonnes · 9.8/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 9.8,
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
@@ -1210,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T07:05:54+00:00"
+ "fetchedAt": "2027-01-01T07:10:54+00:00"
 }
