@@ -963,15 +963,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
   },
-  "Grimentz-Zinal /Anniviers": {
-   "place": "Grimentz – Valais",
-   "noSeason": false,
-   "summary": "3.0/13.0 km Classique, bonnes à praticables · 3.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 3.0,
-   "kmTotal": 13.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
-  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -980,6 +971,15 @@
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
+  "Grimentz-Zinal /Anniviers": {
+   "place": "Grimentz – Valais",
+   "noSeason": false,
+   "summary": "3.0/13.0 km Classique, bonnes à praticables · 3.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 3.0,
+   "kmTotal": 13.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
@@ -1053,15 +1053,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
   },
-  "Rougemont - Videmanette": {
-   "place": "Rougemont – Canton de Vaud",
-   "noSeason": false,
-   "summary": "3.6/3.6 km Classique, bonnes · 3.6/3.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 3.6,
-   "kmTotal": 3.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
-  },
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
@@ -1070,6 +1061,15 @@
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
+  "Rougemont - Videmanette": {
+   "place": "Rougemont – Canton de Vaud",
+   "noSeason": false,
+   "summary": "3.6/3.6 km Classique, bonnes · 3.6/3.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 3.6,
+   "kmTotal": 3.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
   "Sainte-Croix / Les Rasses": {
    "place": "Sainte-Croix Les Rasses – Canton de Vaud",
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-01T08:15:52+00:00"
+ "fetchedAt": "2027-01-01T08:20:55+00:00"
 }
