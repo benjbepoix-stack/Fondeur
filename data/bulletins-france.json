@@ -53,7 +53,7 @@
    "name": "Domaine nordique de l'Alpe du Grand Serre",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Domaine nordique fermé, merci de votre compréhension",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1438,8 +1438,8 @@
    "name": "La Bresse-Lispach",
    "open": true,
    "status": "Ouvre de 09h00 à 16h30",
-   "message": "Le Domaine Nordique de La Bresse-Lispach est ouvert tous les jours de 9h00-16h30.\nLe domaine de ski alpin de Lispach est ouvert sur 2 pistes vertes et 2 téléskis.\nLocation et cafétéria ouvertes.",
-   "snowMin": 0.0,
+   "message": "Le Domaine Nordique de La Bresse-Lispach est ouvert tous les jours de 9h00 à 16h30.\nLe domaine de ski alpin de Lispach est ouvert sur 2 pistes vertes et 2 téléskis.\nLocation et cafétéria ouvertes.\nAttention ! En raison du passage de la tempête Eric le 1er janvier, le domaine nordique sera fermé à 15h00\nPrévision d'ouverture le 02 janvier : Tour du Lac, Super Découverte, Tour des Roches, Les Champis",
+   "snowMin": 10.0,
    "snowMax": 30.0,
    "snowReports": [
     {
@@ -1451,27 +1451,27 @@
     {
      "name": "Sommet Les Champis",
      "alt": 1150,
-     "snow": 0.0,
+     "snow": 15.0,
      "quality": ""
     },
     {
      "name": "Secteur Tour des Roches",
      "alt": 950,
-     "snow": 0.0,
+     "snow": 15.0,
      "quality": ""
     },
     {
      "name": "Secteur La Ténine",
      "alt": 870,
-     "snow": 0.0,
+     "snow": 10.0,
      "quality": ""
     }
    ],
    "quality": "Neige de culture",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-28",
-   "publishedAt": "2026-12-28T07:03:39+00:00",
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 15.0,
+   "snowUpdated": "2027-01-01",
+   "publishedAt": "2027-01-01T06:58:35+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2037,7 +2037,7 @@
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
    "open": true,
-   "status": "Ouvre de 08h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": 45.0,
    "snowMax": 45.0,
@@ -3270,5 +3270,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T06:08:51+00:00"
+ "fetchedAt": "2027-01-01T07:09:00+00:00"
 }
