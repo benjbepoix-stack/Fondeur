@@ -246,7 +246,7 @@
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Le domaine nordique des Hautes-Combes est ouvert ! De nombreuses pistes de ski pour tous les niveaux, au départ de La Pesse et Lajoux, ainsi que des pistes partagées et des pistes dédiées à la pratique du chien de traîneau. Attention en raison des conditions météos des plaques de terres sont apparues sur les pistes les plus basses, prudence. Neige dure et skiable malgré la pluie de la nuit, en attente des chutes du neige aujourd'hui et dans la nuit. Tous les parcours raquettes sont ouverts ! Attention, grande prudence en raison des rafales de vent !\nBonne glisse ou bonne randonnée, belle fin d'année à tous !",
+   "message": "Le domaine nordique des Hautes-Combes est fermé pour toute la journée ce vendredi 1 janvier en raison du phénomène météo annoncé avec des vents violents, de la neige en abondance et un grand risque de chute d'arbres sur l'ensemble du domaine.\nMerci pour votre compréhension, vigilance lors de vos déplacements.\nBonne journée à tous",
    "snowMin": 5.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -285,7 +285,7 @@
    "lastSnowfall": "2026-12-23",
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T08:10:58+00:00",
+   "publishedAt": "2027-01-01T03:43:48+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1207,5 +1207,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-brevine-198/"
   }
  },
- "fetchedAt": "2027-01-01T03:00:59+00:00"
+ "fetchedAt": "2027-01-01T04:01:01+00:00"
 }
