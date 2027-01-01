@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-01T05:55:55.353Z",
+ "generatedAt": "2027-01-01T06:00:55.356Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, neige mouillée par la pluie.",
- "bulletinsAt": "2027-01-01T05:55:54+00:00",
+ "bulletinsAt": "2027-01-01T06:00:54+00:00",
  "stations": [
   {
    "id": "fr-2066",
@@ -56,8 +56,8 @@
     "color": "#2f84d1"
    },
    "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -201,15 +201,43 @@
    }
   },
   {
+   "id": "ch-vallée-de-joux",
+   "name": "Vallée de Joux",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1050,
+   "score": 26,
+   "level": "bad",
+   "verdict": "Conditions médiocres",
+   "depth": 11,
+   "measured": false,
+   "fresh72": 12,
+   "tMin": -2,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 80,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
+   }
+  },
+  {
    "id": "ch-les-cernets-les-verrières",
    "name": "Les Cernets · Les Verrières",
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1100,
-   "score": 25,
+   "score": 24,
    "level": "bad",
    "verdict": "Conditions médiocres",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
    "fresh72": 9,
    "tMin": -2,
@@ -275,34 +303,6 @@
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 81,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "ch-vallée-de-joux",
-   "name": "Vallée de Joux",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1050,
-   "score": 19,
-   "level": "bad",
-   "verdict": "Conditions médiocres",
-   "depth": 11,
-   "measured": false,
-   "fresh72": 12,
-   "tMin": -2,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 80,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
@@ -549,7 +549,7 @@
    "measured": false,
    "fresh72": 7,
    "tMin": 0,
-   "tMax": 3,
+   "tMax": 4,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": null,
@@ -632,7 +632,7 @@
    "depth": 8,
    "measured": false,
    "fresh72": 7,
-   "tMin": -2,
+   "tMin": -3,
    "tMax": 2,
    "kmOpen": 0,
    "kmTotal": 66,
@@ -773,7 +773,7 @@
    "measured": false,
    "fresh72": 8,
    "tMin": -2,
-   "tMax": 2,
+   "tMax": 3,
    "kmOpen": null,
    "kmTotal": null,
    "xcOpen": 0,
@@ -853,7 +853,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 9,
+   "depth": 8,
    "measured": false,
    "fresh72": 7,
    "tMin": -1,
@@ -1032,8 +1032,8 @@
    "xcTotal": 29,
    "minutes": 101,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Bleu",
+    "color": "#2f84d1"
    },
    "waxPm": {
     "name": "Jaune / klister",
@@ -1192,7 +1192,7 @@
    "depth": 10,
    "measured": true,
    "fresh72": 3,
-   "tMin": -4,
+   "tMin": -3,
    "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
