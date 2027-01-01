@@ -811,41 +811,43 @@
   },
   "crevoux": {
    "name": "Domaine nordique de Crévoux",
-   "open": true,
-   "status": "Ouvert jusqu'à 16h30",
-   "message": "",
-   "snowMin": 25.0,
-   "snowMax": 28.0,
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "Le domaine nordique est exceptionnellement fermé jusqu'au dimanche 3/01 à 9h00.",
+   "snowMin": 40.0,
+   "snowMax": 40.0,
    "snowReports": [
     {
      "name": "Station La Chalp de Crévoux",
      "alt": 1650,
-     "snow": 25.0,
+     "snow": 40.0,
      "quality": "Damée"
     },
     {
      "name": "Station",
      "alt": 1700,
-     "snow": 28.0,
+     "snow": 40.0,
      "quality": "Poudreuse"
+    },
+    {
+     "name": "Station",
+     "alt": 1650,
+     "snow": 40.0,
+     "quality": ""
     }
    ],
    "quality": "Damée",
    "lastSnowfall": "2026-12-29",
    "lastSnowfallCm": 30.0,
    "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T08:35:29+00:00",
+   "publishedAt": "2027-01-01T12:53:19+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 0,
    "xcTotal": 8,
-   "openTrails": [
-    "Stade de biathlon",
-    "Le Crachet",
-    "Les Anthonys"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/crevoux"
   },
   "devoluy": {
@@ -1296,7 +1298,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Joux plane : Ce matin à 9h à Joux Plane : -7°\nvent\npneus neige obligatoires\nPas de navettes pour Joux Plane aujourd'hui",
+   "message": "Joux plane : Ce matin à 9h à Joux Plane : -7°\nvent\npneus neige obligatoires\nPAS DE NAVETTES POUR JOUX-PLANE AUJOURD'HUI LE 1er JANVIER",
    "snowMin": 120.0,
    "snowMax": 120.0,
    "snowReports": [
@@ -3251,13 +3253,12 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 5,
    "openTrails": [
     "Boucle du camping",
     "Les Lides",
     "Haut du Moulin",
-    "Rocher d'escalade",
     "Pont des Brebis"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-d-arene"
@@ -3309,5 +3310,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T12:34:27+00:00"
+ "fetchedAt": "2027-01-01T13:34:26+00:00"
 }
