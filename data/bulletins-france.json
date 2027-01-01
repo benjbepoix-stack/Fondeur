@@ -472,8 +472,8 @@
   },
   "cervieres-col-d-izoard": {
    "name": "Cervières - Col d'Izoard",
-   "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
    "snowMin": 25.0,
    "snowMax": 25.0,
@@ -487,21 +487,16 @@
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
+   "lastSnowfallCm": null,
    "snowUpdated": "2027-01-01",
    "publishedAt": "2027-01-01T07:57:23+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 0,
    "xcTotal": 9,
-   "openTrails": [
-    "Le Gibera",
-    "Le Savare",
-    "Liaison Cervières - Le Laus",
-    "Le Cancel"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/cervieres-col-d-izoard"
   },
   "champ-du-feu": {
@@ -2153,17 +2148,17 @@
   },
   "les-moises": {
    "name": "Domaine nordique des Moises",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Foyer nordique et domaine nordique fermé le 31/12 pour cause de vent fort. Réouverture prévue le vendredi 01/01 de 9h à 12h.",
+   "open": true,
+   "status": "Ouvre demain de 09h00 à 17h00",
+   "message": "Foyer nordique et domaine nordique fermé le 01/01 pour cause de vent fort. Réouverture prévue le samedi 02/01 à 11h après inspection du domaine.",
    "snowMin": 3.0,
-   "snowMax": 15.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Sommet Mont Forchat",
      "alt": 1539,
-     "snow": 15.0,
-     "quality": "Dure"
+     "snow": 30.0,
+     "quality": "Poudreuse"
     },
     {
      "name": "Station des Moises (Foyer nordique)",
@@ -2184,18 +2179,21 @@
      "quality": "Dure"
     }
    ],
-   "quality": "Dure",
-   "lastSnowfall": "2026-12-31",
+   "quality": "Poudreuse",
+   "lastSnowfall": "2027-01-01",
    "lastSnowfallCm": 3.0,
-   "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T10:37:40+00:00",
+   "snowUpdated": "2027-01-01",
+   "publishedAt": "2027-01-01T19:46:58+00:00",
    "updated": "2027-01-01",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 6,
-   "openTrails": [],
+   "openTrails": [
+    "Pas de tir Biathlon laser 10m",
+    "Les planeurs"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-moises"
   },
   "les-saisies": {
@@ -3270,5 +3268,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-01T19:04:43+00:00"
+ "fetchedAt": "2027-01-01T20:03:42+00:00"
 }
