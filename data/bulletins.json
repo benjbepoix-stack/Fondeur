@@ -632,7 +632,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Domaine fermé",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleus : Girantette, Puthod et Pillarde (retour par le passage des Dames) ; trois pistes rouges : Petite grand, Grande Grand et les Louvatieres (retour par le passage des dames)\n\nQuelques portions avec un faible enneigement !\n\nHâte de vous retrouvez sur les skis",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-01T14:16:02+00:00"
+ "fetchedAt": "2027-01-01T14:31:02+00:00"
 }
