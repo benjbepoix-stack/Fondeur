@@ -1150,14 +1150,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
   },
-  "Crans - Montana": {
-   "place": "Crans-Montana – Valais",
+  "Ovronnaz": {
+   "place": "Ovronnaz – Valais",
    "noSeason": false,
-   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 18.4,
+   "summary": "4.0/4.0 km Classique, bonnes · 7.5/7.5 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 4.0,
+   "kmTotal": 4.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
   "Charmey.ch": {
    "place": "Charmey – Région de Fribourg",
@@ -1186,24 +1186,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
-  "Ovronnaz": {
-   "place": "Ovronnaz – Valais",
-   "noSeason": false,
-   "summary": "4.0/4.0 km Classique, bonnes · 7.5/7.5 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 4.0,
-   "kmTotal": 4.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
-  },
   "Sainte-Croix / Les Rasses": {
    "place": "Sainte-Croix Les Rasses – Canton de Vaud",
    "noSeason": false,
@@ -1212,6 +1194,15 @@
    "kmTotal": 100.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
@@ -1339,6 +1330,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vallee-de-la-sagne-190/"
   },
+  "Crans - Montana": {
+   "place": "Crans-Montana – Valais",
+   "noSeason": false,
+   "summary": "0.0/18.4 km Classique, pas de données · 0.0/18.4 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 18.4,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
   "Saignelégier": {
    "place": "Saignelégier – Jura & Trois-Lacs",
    "noSeason": false,
@@ -1349,5 +1349,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T14:46:04+00:00"
+ "fetchedAt": "2027-01-02T15:01:00+00:00"
 }
