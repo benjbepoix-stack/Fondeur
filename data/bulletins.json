@@ -1035,8 +1035,8 @@
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
-   "summary": "9.8/10.3 km Classique, bonnes · 9.8/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 9.8,
+   "summary": "3.0/10.3 km Classique, bonnes · 3.0/10.3 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 3.0,
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:15:49+00:00"
+ "fetchedAt": "2027-01-02T06:20:46+00:00"
 }
