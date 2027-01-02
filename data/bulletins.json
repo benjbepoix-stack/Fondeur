@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nBon début d'année sur les skis !",
    "snowMin": 45.0,
    "snowMax": 45.0,
@@ -117,7 +117,7 @@
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour,\nle site est ouvert avec 35cm de neige fraîche au départ et 50cm sur les sommets. Damage sur Beurrière, Nondance, Loge et Jobez.\nDes arbres sont en travers sur les autres pistes, ouvertures de celles-ci plus tard en journée.\nPlus d'informations au point de vente.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
    "snowMin": 35.0,
    "snowMax": 50.0,
@@ -166,7 +166,7 @@
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous,\nLe site du Pré Poncet est ouvert et damé en totalité sauf Faivre. Du vent fort est encore prévu aujourd'hui alors prudence.\nBonne année 2027 à tous.",
    "snowMin": 6.0,
    "snowMax": 20.0,
@@ -268,55 +268,68 @@
   },
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Meilleurs vœux 2027! Le domaine nordique des Hautes-Combes est fermé pour toute la journée ce vendredi 1 janvier en raison du phénomène météo annoncé avec des vents violents, de la neige en abondance et un grand risque de chute d'arbres sur l'ensemble du domaine.\nMerci pour votre compréhension, vigilance lors de vos déplacements.\nBonne journée à tous.",
-   "snowMin": 5.0,
-   "snowMax": 50.0,
+   "snowMin": 25.0,
+   "snowMax": 70.0,
    "snowReports": [
     {
      "name": "Secteur Lajoux - Haut (Carrefour Forêt du Massacre - Pige)",
      "alt": 1375,
-     "snow": 50.0,
+     "snow": 70.0,
      "quality": "Damée"
     },
     {
      "name": "Secteur Lajoux - Bas (Village)",
      "alt": 1171,
-     "snow": 5.0,
+     "snow": 25.0,
      "quality": "Damée"
     },
     {
      "name": "Secteur La Pesse - Haut (Col du Merle)",
      "alt": 1350,
-     "snow": 30.0,
+     "snow": 60.0,
      "quality": "Damée"
     },
     {
      "name": "Secteur La Pesse - Bas (Village)",
      "alt": 1161,
-     "snow": 5.0,
+     "snow": 25.0,
      "quality": "Damée"
     },
     {
      "name": "Secteur Bellecombe (Les Trois Cheminées)",
      "alt": 1230,
-     "snow": 10.0,
+     "snow": 30.0,
      "quality": "Damée"
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-23",
+   "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-31",
+   "snowUpdated": "2027-01-02",
    "publishedAt": "2027-01-01T07:39:44+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 12,
    "xcTotal": 30,
-   "openTrails": [],
+   "openTrails": [
+    "Les Bisons",
+    "La Mya",
+    "La Terre Blanche",
+    "La Combe Froide",
+    "La Ramble",
+    "Malatrait",
+    "Liaison la Regarde d'en bas",
+    "Les Forêts Monts",
+    "La Combe à la Chèvre",
+    "Liaison La Regarde d'en haut",
+    "Multi-activités Lajoux",
+    "Liaison Les Mouilles - L'Anquerne"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
    "messageSource": "ENJ"
   },
@@ -380,7 +393,7 @@
   "giron-1000": {
    "name": "Giron 1000",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "❄️ Le domaine nordique de Giron est OUVERT ! ❄️\n\nIl neige actuellement sur le domaine et la dameuse vient tout juste de terminer le damage sur l'ensemble des pistes. Les conditions sont réunies pour profiter pleinement de la montagne aujourd'hui !\n\nOn vous attend nombreux pour venir glisser et vous amuser :\n\n●Ski de fond\n●Raquettes\n●Ski de randonnée nordique\n●Luge\n●Snowtubing\n\nBelle journée à vous et à très vite sur les pistes ! ⛷️☃️",
    "snowMin": null,
    "snowMax": null,
@@ -411,7 +424,7 @@
   "grand-pontarlier": {
    "name": "Grand Pontarlier",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour,\nOuverture partielle du site avec les pistes vertes damées en plan lisse ce matin. Les zones soufflées ont très peu de neige. Retour de la combe des chevreuils par les pistes repli le long du bois recommandé.Piste vincent defrasne junior fermée en cours de préparation. Pistes raquettes, luge et stade ludique ouverts. Bonne journée",
    "snowMin": null,
    "snowMax": null,
@@ -455,7 +468,7 @@
   "haute-joux": {
    "name": "Haute-Joux",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour,\n\nDomaine nordique ouvert aux départs de Vaux et La Bourre.\nPour l'instant trop juste en bas sue Cerniebaud à voir d'ici demain.\n\nBon ski à tous et bonne journée",
    "snowMin": null,
    "snowMax": null,
@@ -615,7 +628,7 @@
   "les-fourgs": {
    "name": "Les Fourgs - Herba",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Secteur les Fourgs ouvert, secteur la Seigne fermé. Au départ de la coupe damé du jour le vourbey, aller retour jusqu'au croisement de la begaude et des maisons de la beuffarde, la piste éclairée, la transfrontalière, accès Suisse, les prises. Secteur l'auberson départ depuis la grande borne, puis accès à la gare d'olten et aux parties boisés. Les parties champs ont été trop soufflé ... Il a neigé ces jours une préparation de piste a été faite hier, et un passage a été fait aujourd'hui. Toutes les pistes n'ont pas pu être ouvertes à cause du vent qui a soufflé et enlevé la neige, il neige aujourd'hui nous espérons ouvrir le reste du domaine demain. Une bonne partie du domaine est damé seulement en plan lisse, à noter qu'il neige un peu depuis 6h30 cela peut recouvrir un peu les traces.",
    "snowMin": 15.0,
    "snowMax": 35.0,
@@ -715,7 +728,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert avec des bonnes conditions hivernales !\n\nToutes nos pistes sont ouvertes sauf la noire de Divonne et la Germine\n\nA très vite sur les skis!\n\nL'équipe vous présente ses meilleurs voeux pour 2027 !",
    "snowMin": 60.0,
    "snowMax": 70.0,
@@ -757,7 +770,7 @@
   "morbier": {
    "name": "Morbier",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonne Année à tous ! Malgré les pluies et le vent d'hier, il a reneigé cette nuit : ouverture de tout le domaine en cours par dameuse.\nPrivilégiez le haut du secteur, moins humide.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.",
    "snowMin": 20.0,
    "snowMax": 30.0,
@@ -809,7 +822,7 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Site ouvert, nouvelle chute de neige de 15 à 20 cm de neige. Damage avec dameuse sur l'ensemble des pistes. Skate et classic. Les pistes raquette, luge et espace ludique sont ouvert aussi... Belle journée",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -873,8 +886,8 @@
   },
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
-   "open": false,
-   "status": "Ouvre de 09h00 à 17h00",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Site nordique de La Praille ouvert en ski de fond et en raquettes. Attention neige en cours.\nEquipements spéciaux indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
    "snowMin": null,
    "snowMax": null,
@@ -888,9 +901,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 13,
-   "openTrails": [],
+   "openTrails": [
+    "Liaz d'Amont",
+    "Crêtes",
+    "Débutante",
+    "La Renon",
+    "Mazières",
+    "Simon Desthieux",
+    "Le Marais"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-d-hauteville",
    "messageSource": "ENJ"
   },
@@ -978,7 +999,7 @@
   "val-de-morteau": {
    "name": "Val de Morteau",
    "open": true,
-   "status": "Ouvre de 09h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1233,7 +1254,7 @@
   "Val-de-Travers/La Robella": {
    "place": "Buttes La Robella – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "10.0/45.0 km Classique, praticables à bonnes · 10.0/45.0 km Skating, praticables à bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "10.0/45.0 km Classique, bonnes à praticables · 10.0/45.0 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 10.0,
    "kmTotal": 45.0,
    "snow": null,
@@ -1294,5 +1315,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:55:52+00:00"
+ "fetchedAt": "2027-01-02T08:00:52+00:00"
 }
