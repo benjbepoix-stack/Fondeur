@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T08:18:56.717Z",
+ "generatedAt": "2027-01-02T08:21:34.543Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T08:15:53+00:00",
+ "bulletinsAt": "2027-01-02T08:20:53+00:00",
  "stations": [
+  {
+   "id": "fr-1808",
+   "name": "Monts Jura",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1300,
+   "score": 90,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 70,
+   "measured": true,
+   "fresh72": 27,
+   "tMin": -2,
+   "tMax": -1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 13,
+   "xcTotal": 20,
+   "minutes": 112,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "fr-2066",
    "name": "Hautes Combes du Jura",
@@ -20,7 +48,7 @@
    "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 12,
+   "xcOpen": 15,
    "xcTotal": 30,
    "minutes": 116,
    "waxAm": {
@@ -51,34 +79,6 @@
    "xcOpen": 12,
    "xcTotal": 17,
    "minutes": 80,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-1808",
-   "name": "Monts Jura",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1300,
-   "score": 88,
-   "level": "good",
-   "verdict": "Excellentes conditions",
-   "depth": 70,
-   "measured": true,
-   "fresh72": 27,
-   "tMin": -2,
-   "tMax": -1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 5,
-   "xcTotal": 20,
-   "minutes": 112,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"

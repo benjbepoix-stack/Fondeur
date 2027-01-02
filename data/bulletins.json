@@ -314,7 +314,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 12,
+   "xcOpen": 15,
    "xcTotal": 30,
    "openTrails": [
     "Liaison L'Anquerne - Les Mouilles",
@@ -328,6 +328,9 @@
     "La Combe à la Chèvre",
     "Liaison La Regarde d'en haut",
     "Multi-activités Lajoux",
+    "Croaby",
+    "Les Mouilles",
+    "Les Grands Prés",
     "Liaison Les Mouilles - L'Anquerne"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/domaine-nordique-des-hautes-combes",
@@ -748,21 +751,29 @@
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 25.0,
+   "lastSnowfallCm": 35.0,
    "snowUpdated": "2027-01-02",
    "publishedAt": "2027-01-02T07:44:09+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 13,
    "xcTotal": 20,
    "openTrails": [
+    "Plateau",
+    "Louvatières",
     "Petite Grand",
+    "Sonnailleys",
     "Puthod",
+    "Girantette",
+    "Liaison Mijoux-La Vattay",
+    "Pillarde",
     "Grande Grand",
     "Alain Girod (Vattay)",
-    "Piste d'entraînement"
+    "Piste d'entraînement",
+    "La Nicode",
+    "Les Parisettes"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/monts-jura-domaine-nordique-de-la-vattay-la-valserine",
    "messageSource": "ENJ"
@@ -1077,8 +1088,8 @@
   "Les Mosses - La Lécherette": {
    "place": "Les Mosses – Canton de Vaud",
    "noSeason": false,
-   "summary": "0.0/39.0 km Classique, pas de données · 0.0/39.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
+   "summary": "6.0/39.0 km Classique, sur demande · 6.0/39.0 km Skating, sur demande · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 6.0,
    "kmTotal": 39.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
@@ -1318,5 +1329,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T08:15:53+00:00"
+ "fetchedAt": "2027-01-02T08:20:53+00:00"
 }
