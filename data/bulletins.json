@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nBon début d'année sur les skis !",
+   "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nEdouard essaie actuellement de damer à partir de la porte des lacs, mais l'enneigement est beaucoup moins important et le fond est humide.\nL'espace alpin de Bellefontaine ouvre aujourd'hui !\nBon début d'année sur les skis !",
    "snowMin": 45.0,
    "snowMax": 45.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": 35.0,
    "snowUpdated": "2027-01-02",
-   "publishedAt": "2027-01-02T06:36:20+00:00",
+   "publishedAt": "2027-01-02T09:09:20+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -473,7 +473,7 @@
    "name": "Haute-Joux",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour,\n\nDomaine nordique ouvert aux départs de Vaux et La Bourre.\nPour l'instant trop juste en bas sue Cerniebaud à voir d'ici demain.\n\nBon ski à tous et bonne journée",
+   "message": "Bonjour,\n\nDomaine nordique ouvert aux départs de Vaux et La Bourre.\nPour l'instant le mathiez reste fermé beaucoup d'arbres à enlever.\nTrop juste en bas sur Cerniebaud à voir d'ici demain.\n\nBon ski à tous et bonne journée",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -481,7 +481,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2027-01-02T07:39:21+00:00",
+   "publishedAt": "2027-01-02T09:10:00+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1330,5 +1330,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T09:05:53+00:00"
+ "fetchedAt": "2027-01-02T09:10:53+00:00"
 }
