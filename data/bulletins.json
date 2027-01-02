@@ -915,15 +915,6 @@
   }
  },
  "suisse": {
-  "Thyon - 4 Vallées": {
-   "place": "Les Collons Thyon – Valais",
-   "noSeason": false,
-   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 10.7,
-   "kmTotal": 20.6,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
-  },
   "Verbier": {
    "place": "Verbier – Valais",
    "noSeason": false,
@@ -932,6 +923,15 @@
    "kmTotal": 5.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
+  },
+  "Thyon - 4 Vallées": {
+   "place": "Les Collons Thyon – Valais",
+   "noSeason": false,
+   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 10.7,
+   "kmTotal": 20.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
   },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
@@ -1032,14 +1032,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
-  "Champex-Lac": {
-   "place": "Champex-Lac – Valais",
+  "Les Paccots - La Veveyse": {
+   "place": "Les Paccots – Région de Fribourg",
    "noSeason": false,
-   "summary": "7.3/12.0 km Classique, bonnes · 7.3/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 7.3,
-   "kmTotal": 12.0,
+   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 24.5,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
   },
   "La Fouly": {
    "place": "La Fouly – Valais",
@@ -1049,6 +1049,15 @@
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
+  "Champex-Lac": {
+   "place": "Champex-Lac – Valais",
+   "noSeason": false,
+   "summary": "7.3/12.0 km Classique, bonnes · 7.3/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 7.3,
+   "kmTotal": 12.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
   },
   "Bugnenets - Savagnières": {
    "place": "Savagnières-Bugnenets – Jura & Trois-Lacs",
@@ -1076,15 +1085,6 @@
    "kmTotal": 5.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
-  },
-  "Les Paccots - La Veveyse": {
-   "place": "Les Paccots – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 24.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
   },
   "Les Pléiades": {
    "place": "Blonay – Canton de Vaud",
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T04:00:51+00:00"
+ "fetchedAt": "2027-01-02T05:00:51+00:00"
 }
