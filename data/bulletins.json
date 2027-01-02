@@ -1154,8 +1154,8 @@
   "Charmey.ch": {
    "place": "Charmey – Région de Fribourg",
    "noSeason": false,
-   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
+   "summary": "20.0/20.0 km Classique, pas de données · 20.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 20.0,
    "kmTotal": 20.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
@@ -1332,5 +1332,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T16:46:02+00:00"
+ "fetchedAt": "2027-01-02T17:01:03+00:00"
 }

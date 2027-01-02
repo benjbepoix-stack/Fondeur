@@ -5,7 +5,7 @@
    "name": "Agy",
    "open": true,
    "status": "Ouvert",
-   "message": "Venez profiter de cette nouvelle année à Agy !",
+   "message": "",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -73,7 +73,7 @@
   },
   "ancelle": {
    "name": "Domaine nordique d'Ancelle",
-   "open": false,
+   "open": true,
    "status": "Ouvre demain de 09h00 à 16h00",
    "message": "",
    "snowMin": null,
@@ -88,9 +88,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Le Peintre",
+    "Espace Ludique",
+    "Les Auches",
+    "Mestrinquier",
+    "Chabottes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/ancelle"
   },
   "areches-beaufort-domaine-nordique-de-marcot": {
@@ -118,7 +124,7 @@
   "aussois-val-cenis-sardieres": {
    "name": "Aussois - Val Cenis Sardières",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -149,7 +155,7 @@
   "autrans-meaudre-en-vercors": {
    "name": "Autrans-Méaudre en Vercors",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -341,8 +347,8 @@
   },
   "bessans": {
    "name": "Bessans",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "open": false,
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -356,18 +362,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 8,
+   "xcOpen": 0,
    "xcTotal": 15,
-   "openTrails": [
-    "Verneys",
-    "Rois Mages",
-    "Pré de l'Huile",
-    "Marathon",
-    "Esseillon",
-    "Traribon",
-    "Arc",
-    "P'tit Diable"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bessans"
   },
   "beuil-valberg": {
@@ -395,7 +392,7 @@
   "bleymard-mont-lozere": {
    "name": "Bleymard Mont Lozère",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -461,7 +458,7 @@
   "brison-solaison": {
    "name": "Brison Solaison",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Suite à la tempête, nous rouvrons ce dimanche 3 janvier à 9h",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -543,7 +540,7 @@
   "champagny-en-vanoise": {
    "name": "Champagny en Vanoise",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 70.0,
    "snowMax": 70.0,
@@ -592,7 +589,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 13,
+   "xcOpen": 16,
    "xcTotal": 17,
    "openTrails": [
     "Lièvre",
@@ -601,9 +598,12 @@
     "Boucle École",
     "Patinette",
     "Salinière",
+    "Liaison Fond Froide",
     "Brimbelles",
     "Lièvre Patineur Haut",
     "Lièvre Patineur Bas",
+    "Boardercross Nordique",
+    "Astragale Partie Haute",
     "Accès Parking Bas",
     "Accès Parking Haut",
     "Liaison Chamrousse 1750",
@@ -636,7 +636,7 @@
   "col-d-ornon": {
    "name": "Col d'Ornon",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -661,7 +661,7 @@
   "col-de-la-llose": {
    "name": "Col de la Llose",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -688,7 +688,7 @@
   "col-de-la-loge": {
    "name": "Col de la Loge",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -869,7 +869,7 @@
   "domaine-chamechaude-col-de-porte-sarcenas": {
    "name": "Domaine Chamechaude (Col de Porte-Sarcenas)",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 30.0,
    "snowMax": 30.0,
@@ -1022,7 +1022,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 10h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1050,7 +1050,7 @@
   "font-durle": {
    "name": "Font d'Urle",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre lundi de 09h00 à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 60.0,
@@ -1195,7 +1195,7 @@
   "grand-echaillon": {
    "name": "Grand Echaillon",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 10.0,
    "snowMax": 35.0,
@@ -1300,7 +1300,7 @@
    "open": true,
    "status": "Ouvre demain de 09h00 à 16h30",
    "message": "",
-   "snowMin": 140.0,
+   "snowMin": 20.0,
    "snowMax": 140.0,
    "snowReports": [
     {
@@ -1308,13 +1308,19 @@
      "alt": 1700,
      "snow": 140.0,
      "quality": "Fraîche"
+    },
+    {
+     "name": "Secteur fer a cheval",
+     "alt": 950,
+     "snow": 20.0,
+     "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": 20.0,
    "snowUpdated": "2027-01-02",
-   "publishedAt": "2027-01-02T08:13:52+00:00",
+   "publishedAt": "2027-01-02T15:53:59+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1335,7 +1341,7 @@
   "haut-vercors-correncon-en-vercors": {
    "name": "Haut Vercors (Corrençon en Vercors)",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1364,7 +1370,7 @@
   "haut-vercors-villard-de-lans": {
    "name": "Haut Vercors (Villard de Lans)",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1394,7 +1400,7 @@
   "herbouilly": {
    "name": "Herbouilly",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 30.0,
    "snowMax": 56.0,
@@ -1460,7 +1466,7 @@
   "la-bresse-lispach": {
    "name": "La Bresse-Lispach",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le Domaine Nordique de La Bresse-Lispach est ouvert tous les jours de 9h00 à 17h00.\nLe domaine de ski alpin de Lispach est ouvert sur 3 pistes vertes et 3 téléskis.",
    "snowMin": 10.0,
    "snowMax": 40.0,
@@ -1572,7 +1578,7 @@
    ],
    "quality": "",
    "lastSnowfall": "2027-01-02",
-   "lastSnowfallCm": 3.0,
+   "lastSnowfallCm": 4.0,
    "snowUpdated": "2026-12-16",
    "publishedAt": "2026-12-16T16:08:28+00:00",
    "updated": "2027-01-02",
@@ -1631,7 +1637,7 @@
   "la-ruchere-saint-christophe-sur-guiers": {
    "name": "La Ruchère (Saint Christophe sur Guiers)",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1655,7 +1661,7 @@
   "lac-blanc": {
    "name": "Lac Blanc",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le domaine nordique ouvre ses portes le 02 Janvier 2027.",
    "snowMin": 15.0,
    "snowMax": 15.0,
@@ -1695,7 +1701,7 @@
   "laguiole": {
    "name": "Laguiole",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1717,7 +1723,7 @@
   "lans-en-vercors": {
    "name": "Lans en Vercors",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Nordique Les Allières : Ouvert",
    "snowMin": null,
    "snowMax": null,
@@ -1746,7 +1752,7 @@
   "laubert-plateau-du-roy": {
    "name": "Laubert Plateau du Roy",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1774,7 +1780,7 @@
   "le-barioz": {
    "name": "Le Barioz",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 40.0,
    "snowMax": 110.0,
@@ -1862,7 +1868,7 @@
   "le-desert-d-entremont": {
    "name": "Le Désert d'Entremont",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Secteurs Cluse et Mollard ouverts, damage du 02/01/27",
    "snowMin": null,
    "snowMax": null,
@@ -2113,7 +2119,7 @@
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 08h00 à 17h00",
    "message": "",
    "snowMin": 90.0,
    "snowMax": 90.0,
@@ -2195,7 +2201,7 @@
   "les-estables-mezenc": {
    "name": "Les Estables - Mezenc",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour et meilleurs voeux pour cette nouvelle année.\n\nEntre 15 et 20 cm de neige sont tombés cette nuit.\n\nDomaine ouvert.\n\n20 KM",
    "snowMin": null,
    "snowMax": null,
@@ -2225,7 +2231,7 @@
   "les-moises": {
    "name": "Domaine nordique des Moises",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 3.0,
    "snowMax": 30.0,
@@ -2542,7 +2548,7 @@
    "name": "Domaine nordique de Nevache",
    "open": true,
    "status": "Ouvre demain de 09h30 à 16h30",
-   "message": "La tempête nous a livré une couche de neige fraîche significative !!\n\nCela continue de tomber, nous faisons notre maximum pour vous offrir de la glisse. Le risque d'avalanche étant de 5/5, plusieurs pistes ne peuvent ouvrir ce jour. Le dameur a travaillé toute la nuit pour coller la neige sur l'ensemble des secteurs, mais le ski est difficilement praticable. Nous passerons notre rouleau de damage en cours de journée sur les Iscles et la Source pour que vous profitiez de cette belle chute !",
+   "message": "La tempête nous a livré une couche de neige fraîche significative !!\n\nOn reste en risque 4 donc pas mal de pistes seront encore fermées, lisez attentivement le tableau des ouvertures et des prévisions de damage ci-dessous",
    "snowMin": 100.0,
    "snowMax": 100.0,
    "snowReports": [
@@ -2562,13 +2568,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 6,
    "xcTotal": 13,
    "openTrails": [
     "Plampinet",
     "Champ-Bellet <> Lame",
     "Les Iscles",
     "Boucle Gratuite",
+    "Les Combes",
     "La Source"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nevache"
@@ -2620,7 +2627,7 @@
   "peisey-vallandry": {
    "name": "Domaine nordique Peisey-Vallandry",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Il fait -8° C le 01/01/2027. \n\nBonne et heureuse année !!!\n\nFaible enneigement du Pont Romane",
    "snowMin": 20.0,
    "snowMax": 20.0,
@@ -2708,7 +2715,7 @@
   "plateau-des-glieres": {
    "name": "Les Glières",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 08h00 à 17h00",
    "message": "Pistes ouvertes : les vertes, les rouges des Rennes et de Dran, les noires des Mouilles et de Québlette.\nDamage le matin.\n\nEspaces d'apprentissage autour du monument.",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -2809,7 +2816,7 @@
   "praz-de-lys-sommand": {
    "name": "Praz de Lys Sommand",
    "open": false,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2884,7 +2891,7 @@
   "ratery": {
    "name": "Ratery",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -2982,7 +2989,7 @@
   "savoie-grand-revard": {
    "name": "Savoie Grand Revard",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "111 km/150km\nTrès belle offensive hivernale depuis hier, il est tombé \n25 cm ! \nLa porte de St François de Sales est ouverte ainsi que \n2 pistes sur le Plateau Sud.\nNos équipes sont au damage ce matin néanmoins avec \nles chutes de neige en cours certaines portions \npeuvent être partiellement recouvertes.",
    "snowMin": 50.0,
    "snowMax": 50.0,
@@ -3167,7 +3174,7 @@
   "vallee-de-chamonix-mont-blanc-argentiere-chamonix-vallorcine": {
    "name": "Vallée de Chamonix Mont Blanc (Argentière, Chamonix, Vallorcine)",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le domaine nordique de la vallée de Chamonix est ouvert \n\nChamonix : Ouvert sauf\nMontée du Pépé fermée, boucle d'Ortaz fermée\n\nArgentière : Piste rouge La Moraine partiellement ouverte ,certains secteurs fermés en raison d'un risque d'avalanche \n\nVallorcine : Piste verte Le Mermy ouvert ,\n Piste bleu Les Mayens partiellement ouverte",
    "snowMin": null,
    "snowMax": null,
@@ -3279,7 +3286,7 @@
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 10h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3323,5 +3330,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T15:53:57+00:00"
+ "fetchedAt": "2027-01-02T17:04:35+00:00"
 }

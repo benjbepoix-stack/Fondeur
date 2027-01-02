@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T16:46:03.723Z",
+ "generatedAt": "2027-01-02T17:04:36.341Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, peu de regel cette nuit.",
- "bulletinsAt": "2027-01-02T16:46:02+00:00",
+ "bulletinsAt": "2027-01-02T17:01:03+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -229,6 +229,34 @@
    }
   },
   {
+   "id": "ch-le-marchairuz",
+   "name": "Le Marchairuz",
+   "country": "CH",
+   "region": "Vaud",
+   "alt": 1440,
+   "score": 70,
+   "level": "good",
+   "verdict": "Très bonnes conditions",
+   "depth": 33,
+   "measured": false,
+   "fresh72": 41,
+   "tMin": -3,
+   "tMax": -2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": null,
+   "xcTotal": null,
+   "minutes": 88,
+   "waxAm": {
+    "name": "Bleu",
+    "color": "#2f84d1"
+   },
+   "waxPm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   }
+  },
+  {
    "id": "fr-1881",
    "name": "Pontarlier · Larmont · Verrières-de-Joux",
    "country": "FR",
@@ -254,34 +282,6 @@
    "waxPm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "ch-le-marchairuz",
-   "name": "Le Marchairuz",
-   "country": "CH",
-   "region": "Vaud",
-   "alt": 1440,
-   "score": 64,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 33,
-   "measured": false,
-   "fresh72": 41,
-   "tMin": -3,
-   "tMax": -2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": null,
-   "xcTotal": null,
-   "minutes": 88,
-   "waxAm": {
-    "name": "Bleu",
-    "color": "#2f84d1"
-   },
-   "waxPm": {
-    "name": "Violet",
-    "color": "#8057b8"
    }
   },
   {
@@ -486,10 +486,10 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1210,
-   "score": 50,
+   "score": 49,
    "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 25,
+   "verdict": "Conditions moyennes",
+   "depth": 24,
    "measured": false,
    "fresh72": 39,
    "tMin": -2,
@@ -603,7 +603,7 @@
    "verdict": "Conditions médiocres",
    "depth": 12,
    "measured": false,
-   "fresh72": 8,
+   "fresh72": 9,
    "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
@@ -797,7 +797,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 12,
+   "depth": 13,
    "measured": false,
    "fresh72": 13,
    "tMin": -1,
@@ -1049,7 +1049,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 10,
+   "depth": 9,
    "measured": false,
    "fresh72": 16,
    "tMin": 0,
