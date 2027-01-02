@@ -1046,35 +1046,39 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 45.0,
-   "snowMax": 55.0,
+   "snowMin": 40.0,
+   "snowMax": 60.0,
    "snowReports": [
     {
      "name": "Station Font d Urle - bas de station",
      "alt": 1350,
-     "snow": 55.0,
-     "quality": "Fraîche"
+     "snow": 40.0,
+     "quality": ""
     },
     {
      "name": "Sommet Font d'Urle - Sommet",
      "alt": 1650,
-     "snow": 45.0,
-     "quality": "Fraîche"
+     "snow": 60.0,
+     "quality": ""
     }
    ],
-   "quality": "Fraîche",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 40.0,
+   "quality": "",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 25.0,
    "snowUpdated": null,
    "publishedAt": null,
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 14,
+   "xcOpen": 18,
    "xcTotal": 18,
    "openTrails": [
+    "La Croix de Bournillon",
+    "La Corna",
+    "Liaison Glacière Croix de Bournillon",
     "La Grosse Sapine",
+    "Caramentran",
     "Bournette",
     "Piste partagée \"la Doline\"",
     "Doline raccourci",
@@ -1309,7 +1313,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 7,
    "xcTotal": 23,
    "openTrails": [
     "La Bourgeoise",
@@ -1317,7 +1321,8 @@
     "La Chamossière",
     "Petite boucle du lac",
     "Le Col",
-    "Le lac"
+    "Le lac",
+    "Circuit du Pelly"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haut-giffre-joux-plane-fer-a-cheval-vallee-morillon-samoens-sixt"
   },
@@ -2177,9 +2182,9 @@
   },
   "les-estables-mezenc": {
    "name": "Les Estables - Mezenc",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Domaine fermé à cause de l'enneigement insuffisant.",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Bonjour et meilleurs voeux pour cette nouvelle année.\n\nEntre 15 et 20 cm de neige sont tombés cette nuit.\n\nDomaine ouvert.\n\n20 KM",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -2192,9 +2197,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 9,
-   "openTrails": [],
+   "openTrails": [
+    "Le Chier",
+    "La Source",
+    "Le Chemin de Ronde",
+    "Coste Belle",
+    "Les Airelles",
+    "Les Boutières",
+    "Pas de tir Biathlon"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-estables-mezenc"
   },
   "les-moises": {
@@ -3207,21 +3220,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h00",
    "message": "2 janvier 2027 : Damage au petit matin. Pistes ouvertes dans l'Onde jusqu'au pont des Places. \nSans les boucles au retour.\nTrès importante chute de neige encore en cours : attention neige fraiche sur les pistes.\nLes pistes noires sont fermées (BERA 4/5).\nLa Plaine est ouverte (petite boucle).\nLe secteur vers les Vigneaux reste fermé pour le moment.\n\nBon ski!",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "snowMin": 50.0,
+   "snowMax": 50.0,
    "snowReports": [
     {
      "name": "Station Domaine nordique de Vallouise",
      "alt": 1200,
-     "snow": 15.0,
+     "snow": 50.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2026-12-02",
-   "lastSnowfallCm": 30.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T07:54:22+00:00",
+   "lastSnowfallCm": 60.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T10:35:25+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3310,5 +3323,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T10:35:21+00:00"
+ "fetchedAt": "2027-01-02T11:49:23+00:00"
 }
