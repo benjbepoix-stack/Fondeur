@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T07:20:50.891Z",
+ "generatedAt": "2027-01-02T07:25:55.940Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T07:20:50+00:00",
+ "bulletinsAt": "2027-01-02T07:25:55+00:00",
  "stations": [
   {
    "id": "fr-2161",
@@ -26,6 +26,62 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
+   "id": "fr-1881",
+   "name": "Pontarlier · Larmont · Verrières-de-Joux",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1050,
+   "score": 65,
+   "level": "good",
+   "verdict": "Très bonnes conditions",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 11,
+   "tMin": -2,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 23,
+   "xcTotal": 31,
+   "minutes": 24,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
+   "id": "fr-1944",
+   "name": "Morbier",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1000,
+   "score": 64,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 30,
+   "measured": true,
+   "fresh72": 23,
+   "tMin": -1,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 2,
+   "xcTotal": 12,
+   "minutes": 89,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -418,34 +474,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-1881",
-   "name": "Pontarlier · Larmont · Verrières-de-Joux",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1050,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 11,
-   "measured": false,
-   "fresh72": 11,
-   "tMin": -2,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 31,
-   "minutes": 24,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Rouge",
@@ -926,34 +954,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1944",
-   "name": "Morbier",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1000,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 6,
-   "measured": true,
-   "fresh72": 23,
-   "tMin": -1,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 12,
-   "minutes": 89,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
