@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T11:01:02.763Z",
+ "generatedAt": "2027-01-02T11:16:01.698Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T11:01:01+00:00",
+ "bulletinsAt": "2027-01-02T11:16:00+00:00",
  "stations": [
   {
    "id": "fr-2698",
@@ -234,17 +234,17 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1000,
-   "score": 75,
+   "score": 76,
    "level": "good",
    "verdict": "Très bonnes conditions",
-   "depth": 30,
+   "depth": 34,
    "measured": true,
    "fresh72": 25,
    "tMin": -1,
    "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 4,
    "xcTotal": 12,
    "minutes": 89,
    "waxAm": {

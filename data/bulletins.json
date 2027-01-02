@@ -793,13 +793,13 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Bonne Année à tous ! Malgré les pluies et le vent d'hier, il a reneigé cette nuit : ouverture de tout le domaine en cours par dameuse.\nPrivilégiez le haut du secteur, moins humide.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.",
-   "snowMin": 20.0,
-   "snowMax": 30.0,
+   "snowMin": 16.0,
+   "snowMax": 34.0,
    "snowReports": [
     {
      "name": "Secteur Plaine des Marais",
      "alt": 925,
-     "snow": 20.0,
+     "snow": 16.0,
      "quality": "Humide"
     },
     {
@@ -811,7 +811,7 @@
     {
      "name": "Secteur Glacier",
      "alt": 1080,
-     "snow": 30.0,
+     "snow": 34.0,
      "quality": "Fraîche"
     }
    ],
@@ -824,18 +824,13 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 9,
+   "xcOpen": 4,
    "xcTotal": 12,
    "openTrails": [
     "Anaïs Bescond",
-    "La Combette - Patrice Bailly Salins",
     "La Vigne - Jean Marie Bourgeois",
-    "Le Matin du Chemin",
-    "La Chapellande - Hervé Balland",
     "Le Petit Glacier",
-    "Le Glacier",
-    "La Morberande",
-    "La Plaine"
+    "Le Glacier"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier",
    "messageSource": "ENJ"
@@ -1197,8 +1192,8 @@
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
    "noSeason": false,
-   "summary": "6.5/35.3 km Classique, bonnes à praticables · 20.5/44.6 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 6.5,
+   "summary": "24.8/35.3 km Classique, bonnes à praticables · 27.8/44.6 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 24.8,
    "kmTotal": 35.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
@@ -1348,5 +1343,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T11:01:01+00:00"
+ "fetchedAt": "2027-01-02T11:16:00+00:00"
 }
