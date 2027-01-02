@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T07:40:54.660Z",
+ "generatedAt": "2027-01-02T07:45:51.039Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T07:40:53+00:00",
+ "bulletinsAt": "2027-01-02T07:45:50+00:00",
  "stations": [
+  {
+   "id": "fr-1808",
+   "name": "Monts Jura",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1300,
+   "score": 88,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 70,
+   "measured": true,
+   "fresh72": 26,
+   "tMin": -2,
+   "tMax": -1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 5,
+   "xcTotal": 20,
+   "minutes": 112,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "fr-4774",
    "name": "Chapelle-des-Bois",
@@ -1066,34 +1094,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1808",
-   "name": "Monts Jura",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1300,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 55,
-   "measured": true,
-   "fresh72": 26,
-   "tMin": -2,
-   "tMax": -1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 20,
-   "minutes": 112,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
