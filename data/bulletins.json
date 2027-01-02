@@ -38,31 +38,34 @@
   },
   "bellefontaine": {
    "name": "Bellefontaine",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nBon début d'année sur les skis !",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "snowMin": 45.0,
+   "snowMax": 45.0,
    "snowReports": [
     {
      "name": "Secteur du Risoux",
      "alt": 1200,
-     "snow": 15.0,
+     "snow": 45.0,
      "quality": "Dure"
     }
    ],
    "quality": "Dure",
-   "lastSnowfall": "2026-12-31",
-   "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-30",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 35.0,
+   "snowUpdated": "2027-01-02",
    "publishedAt": "2027-01-02T06:36:20+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 2,
    "xcTotal": 14,
-   "openTrails": [],
+   "openTrails": [
+    "La Pierre Levée (grande)",
+    "Le Grand Remblai"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/bellefontaine",
    "messageSource": "ENJ"
   },
@@ -1195,5 +1198,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:45:50+00:00"
+ "fetchedAt": "2027-01-02T06:50:49+00:00"
 }

@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T06:45:51.034Z",
+ "generatedAt": "2027-01-02T06:50:50.486Z",
  "origin": "Ville-du-Pont",
- "summary": "Glisse correcte ce matin, regel par endroits.",
- "bulletinsAt": "2027-01-02T06:45:50+00:00",
+ "summary": "Superbe glisse ce matin, neige mouillée par la pluie.",
+ "bulletinsAt": "2027-01-02T06:50:49+00:00",
  "stations": [
+  {
+   "id": "fr-2161",
+   "name": "Bellefontaine",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1100,
+   "score": 80,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 45,
+   "measured": true,
+   "fresh72": 24,
+   "tMin": -1,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 2,
+   "xcTotal": 14,
+   "minutes": 85,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "ch-le-marchairuz",
    "name": "Le Marchairuz",
@@ -898,34 +926,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-2161",
-   "name": "Bellefontaine",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1100,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 15,
-   "measured": true,
-   "fresh72": 24,
-   "tMin": -1,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 85,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
