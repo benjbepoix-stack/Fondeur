@@ -977,7 +977,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour, nordique et raquettes : Les secteurs du Massacre et du Risoux sont fermés pour cause de tempête ERIC jusqu'au 1er janvier inclus.\nL'équipe de la station des Rousses vous souhaite une excellente année 2027!",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -996,8 +996,8 @@
     }
    ],
    "quality": "Dure",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 20.0,
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 25.0,
    "snowUpdated": "2027-01-01",
    "publishedAt": "2027-01-01T10:29:48+00:00",
    "updated": "2027-01-02",
@@ -1103,15 +1103,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
-  "Grimentz-Zinal /Anniviers": {
-   "place": "Grimentz – Valais",
-   "noSeason": false,
-   "summary": "3.0/13.0 km Classique, bonnes à praticables · 3.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
-   "kmOpen": 3.0,
-   "kmTotal": 13.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
-  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -1120,6 +1111,15 @@
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
+  "Grimentz-Zinal /Anniviers": {
+   "place": "Grimentz – Valais",
+   "noSeason": false,
+   "summary": "3.0/13.0 km Classique, bonnes à praticables · 3.0/13.0 km Skating, bonnes à praticables · Forfait de ski de fond –",
+   "kmOpen": 3.0,
+   "kmTotal": 13.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
@@ -1138,6 +1138,15 @@
    "kmTotal": 3.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/rougemont-videmanette-395/"
+  },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 20.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -1193,15 +1202,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 20.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
-  },
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
@@ -1232,8 +1232,8 @@
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
    "noSeason": false,
-   "summary": "3.8/12.0 km Classique, bonnes · 3.8/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 3.8,
+   "summary": "7.3/12.0 km Classique, bonnes · 7.3/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 7.3,
    "kmTotal": 12.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
@@ -1329,5 +1329,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T09:25:53+00:00"
+ "fetchedAt": "2027-01-02T09:30:55+00:00"
 }
