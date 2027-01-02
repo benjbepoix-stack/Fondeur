@@ -92,7 +92,7 @@
    "name": "Centre Montagnard de Lachat",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour à tous,\nEssai de damage cette nuit du 2 janvier 2027, il a trop plu ce qui n'a pas permis de damer la route goudronnée.\nNouvel essai cette nuit, le froid arrive.\nBonne année à tous et à bientôt sur nos psites",
+   "message": "Bonjour à tous,\nEssai de damage cette nuit du 2 janvier 2027, il a trop plu ce qui n'a pas permis de damer la route goudronnée.\nNouvel essai cette nuit, le froid arrive.\nBonne année à tous et à bientôt sur nos pistes",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -100,7 +100,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2027-01-02T06:39:33+00:00",
+   "publishedAt": "2027-01-02T06:45:12+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1023,6 +1023,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
+  "St-Cergue": {
+   "place": "St-Cergue – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/35.3 km Classique, pas de données · 3.0/44.6 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 35.3,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
+  },
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
    "noSeason": false,
@@ -1122,15 +1131,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-breuleux-211/"
   },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/35.3 km Classique, pas de données · 3.0/44.6 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 35.3,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
-  },
   "Vallée de La Sagne": {
    "place": "La Sagne – Jura & Trois-Lacs",
    "noSeason": false,
@@ -1195,5 +1195,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:40:51+00:00"
+ "fetchedAt": "2027-01-02T06:45:50+00:00"
 }
