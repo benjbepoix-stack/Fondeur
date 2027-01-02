@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": false,
    "status": "Domaine fermé",
-   "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées toute la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Le circuit raquettes du belvédère de la roche Bernard fermé administrativement !\nBon début d'année !",
+   "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nBon début d'année sur les skis !",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 20.0,
    "snowUpdated": "2026-12-30",
-   "publishedAt": "2027-01-02T06:31:57+00:00",
+   "publishedAt": "2027-01-02T06:36:20+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -92,7 +92,7 @@
    "name": "Centre Montagnard de Lachat",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bonjour à tous,\nEssai de damage cette nuit du 2 janvier 2027, il a trop plu ce qui n'a pas permis de damer la route goudronnée.\nNouvel essai cette nuit, le froid arrive.\nBonne année à tous et à bientôt sur nos psites",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -100,7 +100,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": null,
+   "publishedAt": "2027-01-02T06:39:33+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -108,7 +108,8 @@
    "xcOpen": 0,
    "xcTotal": 5,
    "openTrails": [],
-   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/centre-montagnard-de-lachat"
+   "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/centre-montagnard-de-lachat",
+   "messageSource": "ENJ"
   },
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
@@ -1194,5 +1195,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:35:50+00:00"
+ "fetchedAt": "2027-01-02T06:40:51+00:00"
 }
