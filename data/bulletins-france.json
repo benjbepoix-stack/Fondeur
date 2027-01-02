@@ -2562,9 +2562,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 5,
    "xcTotal": 13,
    "openTrails": [
+    "Plampinet",
     "Champ-Bellet <> Lame",
     "Les Iscles",
     "Boucle Gratuite",
@@ -3322,5 +3323,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T15:49:19+00:00"
+ "fetchedAt": "2027-01-02T15:53:57+00:00"
 }
