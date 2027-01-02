@@ -270,7 +270,7 @@
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Meilleurs vœux 2027! Le domaine nordique des Hautes-Combes est fermé pour toute la journée ce vendredi 1 janvier en raison du phénomène météo annoncé avec des vents violents, de la neige en abondance et un grand risque de chute d'arbres sur l'ensemble du domaine.\nMerci pour votre compréhension, vigilance lors de vos déplacements.\nBonne journée à tous.",
+   "message": "Le domaine nordique des Hautes-Combes est ré-ouvert !\nNous avons pu redamer une grosse partie du domaine cette nuit, attention certaines pistes sont encore en cours de préparation et ne rouvriront que demain.\nNous vous souhaitons une bonne année et meilleures vœux pour 2027 !\nEt bonne glisse ou bonne randonnée sous la neige !",
    "snowMin": 25.0,
    "snowMax": 70.0,
    "snowReports": [
@@ -309,14 +309,15 @@
    "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": null,
    "snowUpdated": "2027-01-02",
-   "publishedAt": "2027-01-01T07:39:44+00:00",
+   "publishedAt": "2027-01-02T08:02:56+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 12,
+   "xcOpen": 13,
    "xcTotal": 30,
    "openTrails": [
+    "Liaison L'Anquerne - Les Mouilles",
     "Les Bisons",
     "La Mya",
     "La Terre Blanche",
@@ -1315,5 +1316,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T08:00:52+00:00"
+ "fetchedAt": "2027-01-02T08:05:52+00:00"
 }

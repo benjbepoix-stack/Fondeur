@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T08:00:52.847Z",
+ "generatedAt": "2027-01-02T08:05:52.845Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T08:00:52+00:00",
+ "bulletinsAt": "2027-01-02T08:05:52+00:00",
  "stations": [
+  {
+   "id": "fr-2066",
+   "name": "Hautes Combes du Jura",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1200,
+   "score": 89,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 70,
+   "measured": true,
+   "fresh72": 22,
+   "tMin": -2,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 13,
+   "xcTotal": 30,
+   "minutes": 116,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "fr-4774",
    "name": "Chapelle-des-Bois",
@@ -51,34 +79,6 @@
    "xcOpen": 5,
    "xcTotal": 20,
    "minutes": 112,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-2066",
-   "name": "Hautes Combes du Jura",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1200,
-   "score": 84,
-   "level": "good",
-   "verdict": "Excellentes conditions",
-   "depth": 70,
-   "measured": true,
-   "fresh72": 22,
-   "tMin": -2,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 12,
-   "xcTotal": 30,
-   "minutes": 116,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
