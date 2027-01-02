@@ -1110,7 +1110,7 @@
   "Sainte-Croix / Les Rasses": {
    "place": "Sainte-Croix Les Rasses – Canton de Vaud",
    "noSeason": false,
-   "summary": "40.0/100.0 km Classique, praticables · 40.0/100.0 km Skating, praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "40.0/100.0 km Classique, bonnes · 40.0/100.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
    "kmOpen": 40.0,
    "kmTotal": 100.0,
    "snow": null,
@@ -1198,5 +1198,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:55:50+00:00"
+ "fetchedAt": "2027-01-02T07:00:50+00:00"
 }
