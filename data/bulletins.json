@@ -1004,7 +1004,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 8,
    "xcTotal": 29,
    "openTrails": [
     "Liaison La Combe du Vert (2)",
@@ -1012,6 +1012,8 @@
     "Les Tuffes",
     "Liaison La Combe du Vert (1)",
     "La Dolarde",
+    "La Pierre Levée (petite)",
+    "Le Crêt des Sauges",
     "Tour du lac"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses",
@@ -1336,5 +1338,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T10:15:50+00:00"
+ "fetchedAt": "2027-01-02T10:30:50+00:00"
 }

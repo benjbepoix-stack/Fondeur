@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T10:18:40.658Z",
+ "generatedAt": "2027-01-02T10:30:51.912Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse aujourd’hui, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T10:15:50+00:00",
+ "bulletinsAt": "2027-01-02T10:30:50+00:00",
  "stations": [
   {
    "id": "fr-2698",
@@ -20,7 +20,7 @@
    "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 8,
    "xcTotal": 29,
    "minutes": 101,
    "waxAm": {
