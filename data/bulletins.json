@@ -593,7 +593,7 @@
    "name": "Les Crozets - Terre d’Émeraude",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Domaine fermé jusqu'à nouvel ordre",
+   "message": "Le domaine reste fermé jusqu'à nouvel ordre. Il a neigé, le vent a soufflé mais il a aussi plu à notre altitude. Les quantités de neige attendues ne sont pas vraiment là.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -601,7 +601,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-27T09:34:48+00:00",
+   "publishedAt": "2027-01-02T07:51:55+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -874,7 +874,7 @@
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Site nordique de La Praille ouvert en ski de fond et en raquettes. Attention neige en cours.\nEquipements spéciaux indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
    "snowMin": null,
    "snowMax": null,
@@ -977,8 +977,8 @@
   },
   "val-de-morteau": {
    "name": "Val de Morteau",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -992,9 +992,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 18,
-   "openTrails": [],
+   "openTrails": [
+    "Le Meix Lagor (1)"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-de-morteau"
   },
   "val-de-vennes": {
@@ -1084,15 +1086,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
-  "Anzère": {
-   "place": "Anzère – Valais",
-   "noSeason": false,
-   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
-  },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
@@ -1111,14 +1104,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
-  "Vichères - Bavon": {
-   "place": "Liddes – Valais",
+  "Anzère": {
+   "place": "Anzère – Valais",
    "noSeason": false,
-   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
+   "summary": "0.0/3.0 km Classique, pas de données · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 8.6,
+   "kmTotal": 3.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
   },
   "St-Cergue": {
    "place": "St-Cergue – Canton de Vaud",
@@ -1164,6 +1157,15 @@
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
+  },
+  "Vichères - Bavon": {
+   "place": "Liddes – Valais",
+   "noSeason": false,
+   "summary": "0.0/8.6 km Classique, pas de données · 0.0/8.6 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 8.6,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
   "Prés-d'Orvin-Chasseral": {
    "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
@@ -1292,5 +1294,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:50:52+00:00"
+ "fetchedAt": "2027-01-02T07:55:52+00:00"
 }
