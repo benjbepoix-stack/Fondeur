@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T05:25:51.064Z",
+ "generatedAt": "2027-01-02T05:30:54.880Z",
  "origin": "Ville-du-Pont",
  "summary": "Bonne glisse ce matin, regel par endroits.",
- "bulletinsAt": "2027-01-02T05:25:50+00:00",
+ "bulletinsAt": "2027-01-02T05:30:49+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -10,7 +10,7 @@
    "country": "CH",
    "region": "Vaud",
    "alt": 1440,
-   "score": 66,
+   "score": 65,
    "level": "good",
    "verdict": "Très bonnes conditions",
    "depth": 33,
@@ -520,7 +520,7 @@
    "depth": 9,
    "measured": false,
    "fresh72": 12,
-   "tMin": 0,
+   "tMin": -1,
    "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
@@ -640,8 +640,8 @@
    "xcTotal": 7,
    "minutes": 63,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -744,7 +744,7 @@
    "depth": 9,
    "measured": false,
    "fresh72": 12,
-   "tMin": -2,
+   "tMin": -1,
    "tMax": 0,
    "kmOpen": 0,
    "kmTotal": 44,
@@ -856,7 +856,7 @@
    "depth": 10,
    "measured": false,
    "fresh72": 14,
-   "tMin": -1,
+   "tMin": 0,
    "tMax": 1,
    "kmOpen": null,
    "kmTotal": null,
@@ -884,7 +884,7 @@
    "depth": 15,
    "measured": true,
    "fresh72": 24,
-   "tMin": -2,
+   "tMin": -1,
    "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
@@ -920,8 +920,8 @@
    "xcTotal": 12,
    "minutes": 89,
    "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -1049,7 +1049,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 18,
+   "depth": 17,
    "measured": false,
    "fresh72": 24,
    "tMin": -2,
@@ -1200,8 +1200,8 @@
    "xcTotal": 5,
    "minutes": 158,
    "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
+    "name": "Violet",
+    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Rouge",
@@ -1248,7 +1248,7 @@
    "depth": 11,
    "measured": false,
    "fresh72": 10,
-   "tMin": 0,
+   "tMin": -1,
    "tMax": 2,
    "kmOpen": null,
    "kmTotal": null,
@@ -1301,7 +1301,7 @@
    "score": 10,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 3,
+   "depth": 2,
    "measured": false,
    "fresh72": 10,
    "tMin": 0,
