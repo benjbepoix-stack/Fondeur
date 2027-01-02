@@ -352,7 +352,7 @@
   },
   "giron-1000": {
    "name": "Giron 1000",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "❄️ Le domaine nordique de Giron est OUVERT ! ❄️\n\nIl neige actuellement sur le domaine et la dameuse vient tout juste de terminer le damage sur l'ensemble des pistes. Les conditions sont réunies pour profiter pleinement de la montagne aujourd'hui !\n\nOn vous attend nombreux pour venir glisser et vous amuser :\n\n●Ski de fond\n●Raquettes\n●Ski de randonnée nordique\n●Luge\n●Snowtubing\n\nBelle journée à vous et à très vite sur les pistes ! ⛷️☃️",
    "snowMin": null,
@@ -367,9 +367,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 7,
    "xcTotal": 14,
-   "openTrails": [],
+   "openTrails": [
+    "Maison Forestière",
+    "Combe à la Manche",
+    "Liaison Bichette",
+    "La Biche",
+    "Les Abrans",
+    "Le Fourmillier",
+    "Les Avalanches"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000",
    "messageSource": "ENJ"
   },
@@ -942,15 +950,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 5.7,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Crans - Montana": {
    "place": "Crans-Montana – Valais",
    "noSeason": false,
@@ -959,6 +958,15 @@
    "kmTotal": 18.4,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/crans-montana-142/"
+  },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 5.7,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
   "Leysin": {
    "place": "Leysin – Canton de Vaud",
@@ -1186,5 +1194,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:25:50+00:00"
+ "fetchedAt": "2027-01-02T06:30:52+00:00"
 }

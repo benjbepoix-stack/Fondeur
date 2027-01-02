@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T06:25:50.899Z",
+ "generatedAt": "2027-01-02T06:30:53.221Z",
  "origin": "Ville-du-Pont",
  "summary": "Glisse correcte ce matin, regel par endroits.",
- "bulletinsAt": "2027-01-02T06:25:50+00:00",
+ "bulletinsAt": "2027-01-02T06:30:52+00:00",
  "stations": [
   {
    "id": "ch-le-marchairuz",
@@ -30,6 +30,34 @@
    "waxPm": {
     "name": "Violet",
     "color": "#8057b8"
+   }
+  },
+  {
+   "id": "fr-1802",
+   "name": "Giron 1000",
+   "country": "FR",
+   "region": "Ain",
+   "alt": 1000,
+   "score": 59,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 12,
+   "tMin": 0,
+   "tMax": 2,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 7,
+   "xcTotal": 14,
+   "minutes": 146,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -1143,34 +1171,6 @@
    "xcOpen": 0,
    "xcTotal": 3,
    "minutes": 144,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-1802",
-   "name": "Giron 1000",
-   "country": "FR",
-   "region": "Ain",
-   "alt": 1000,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 13,
-   "measured": false,
-   "fresh72": 12,
-   "tMin": 0,
-   "tMax": 2,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 14,
-   "minutes": 146,
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
