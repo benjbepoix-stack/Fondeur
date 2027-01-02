@@ -875,7 +875,7 @@
    "name": "Plateau d'Hauteville",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Station fermée en alpin et en nordique.\n\nDes chutes de neige sont annoncées dans les prochains jours, l'ouverture de la station reste soumise à l'évolution des conditions météo. Nous vous tiendrons informés dès que possible. Restez connecté…",
+   "message": "Site nordique de La Praille ouvert en ski de fond et en raquettes. Attention neige en cours.\nEquipements spéciaux indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -883,7 +883,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2026-12-30T11:59:49+00:00",
+   "publishedAt": "2027-01-02T07:48:25+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1292,5 +1292,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:45:50+00:00"
+ "fetchedAt": "2027-01-02T07:50:52+00:00"
 }
