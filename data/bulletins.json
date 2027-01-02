@@ -978,7 +978,7 @@
    "name": "Station des Rousses",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Bonjour, nordique et raquettes : Les secteurs du Massacre et du Risoux sont fermés pour cause de tempête ERIC jusqu'au 1er janvier inclus.\nL'équipe de la station des Rousses vous souhaite une excellente année 2027!",
+   "message": "Bonjour, les secteurs du Massacre et du Risoux sont ouverts. Départ porte de la Frasse, Combe du Vert et Combettes.\nL'équipe de la station des Rousses vous souhaite une excellente année 2027!",
    "snowMin": 30.0,
    "snowMax": 60.0,
    "snowReports": [
@@ -999,7 +999,7 @@
    "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": 25.0,
    "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T10:29:48+00:00",
+   "publishedAt": "2027-01-02T10:35:46+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1338,5 +1338,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T10:32:01+00:00"
+ "fetchedAt": "2027-01-02T10:46:02+00:00"
 }
