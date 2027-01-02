@@ -1277,7 +1277,7 @@
   "haut-champsaur": {
    "name": "Haut Champsaur",
    "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "status": "Ouvre demain de 10h00 à 15h00",
    "message": "2026 est derrière avec ses disparitions et ses doux moments de délices ! 2027 va être épique. Gardons le cap, amour et bienveillance pour mieux vivre ensemble !\n\nHaut Champsaur : Ouvert, chichement de neige pour peaufiner le décor. 200ml de piste damée tracée ce matin et pourquoi pas se fondre sur les pistes en alternatif ! Ils l'ont fait et ce sont amusés hier.\n\nBelle journée !",
    "snowMin": null,
    "snowMax": null,
@@ -1562,7 +1562,7 @@
    "name": "La Chavade",
    "open": false,
    "status": "Domaine fermé",
-   "message": "",
+   "message": "Bonne Année 2027 à tous!\nNous espérons que les conditions météo permettent d'ouvrir le domaine le plus rapidement possible. Actuellement l'enneigement (entre 5 à 10 cm) nous contraint à rester fermé.\nA bientôt!",
    "snowMin": 0.0,
    "snowMax": 0.0,
    "snowReports": [
@@ -1574,8 +1574,8 @@
     }
    ],
    "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 3.0,
    "snowUpdated": "2026-12-16",
    "publishedAt": "2026-12-16T16:08:28+00:00",
    "updated": "2027-01-02",
@@ -2685,21 +2685,21 @@
    "open": true,
    "status": "",
    "message": "",
-   "snowMin": 40.0,
-   "snowMax": 40.0,
+   "snowMin": 30.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1800,
-     "snow": 40.0,
+     "snow": 30.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 2.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T14:08:30+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 5.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T14:26:07+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2732,21 +2732,21 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Pistes ouvertes : les vertes, les rouges des Rennes et de Dran, les noires des Mouilles et de Québlette.\nDamage le matin.\n\nEspaces d'apprentissage autour du monument.",
-   "snowMin": 45.0,
-   "snowMax": 45.0,
+   "snowMin": 50.0,
+   "snowMax": 50.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1450,
-     "snow": 45.0,
+     "snow": 50.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 20.0,
    "snowUpdated": "2027-01-02",
-   "publishedAt": "2027-01-02T06:46:25+00:00",
+   "publishedAt": "2027-01-02T14:29:03+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2882,7 +2882,7 @@
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
    "name": "Queyras (Arvieux, Ceillac, Molines-St Veran, Abriès)",
    "open": true,
-   "status": "Ouvert jusqu'à 15h00",
+   "status": "Ouvre demain de 09h00 à 15h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3276,7 +3276,7 @@
   "villar-d-arene": {
    "name": "Villar d'Arene",
    "open": true,
-   "status": "Ouvert jusqu'à 15h30",
+   "status": "Ouvre demain de 09h00 à 15h30",
    "message": "Le domaine est ouvert partiellement, suite aux chutes de neige importantes nous devons fermer les pistes : la gravière, le pont des brebis AR moulin, le rocher d'escalade ainsi que l'AR à Villar d'Arène par le moulin; pour risque aavalanche.\nSont damées et prtiquables ce jour: la piste piéton jusqu'u moulin seulement, champroutar, belvédère, haut du moulin GCU.\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
@@ -3345,5 +3345,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T13:49:26+00:00"
+ "fetchedAt": "2027-01-02T14:49:24+00:00"
 }
