@@ -2053,23 +2053,23 @@
   "les-confins-la-clusaz": {
    "name": "Les Confins - La Clusaz",
    "open": true,
-   "status": "Ouvre de 08h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 45.0,
-   "snowMax": 45.0,
+   "snowMin": 90.0,
+   "snowMax": 90.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1420,
-     "snow": 45.0,
+     "snow": 90.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T07:19:00+00:00",
+   "lastSnowfallCm": 30.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T07:13:23+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2669,23 +2669,23 @@
   "plateau-des-glieres": {
    "name": "Les Glières",
    "open": true,
-   "status": "Ouvre de 08h00 à 17h00",
-   "message": "",
-   "snowMin": 40.0,
-   "snowMax": 40.0,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Pistes ouvertes : les vertes, les rouges des Rennes et de Dran, les noires des Mouilles et de Québlette.\nDamage le matin.\n\nEspaces d'apprentissage autour du monument.",
+   "snowMin": 45.0,
+   "snowMax": 45.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1450,
-     "snow": 40.0,
+     "snow": 45.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
    "lastSnowfallCm": 10.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T07:44:23+00:00",
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T06:46:25+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3294,5 +3294,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T06:18:30+00:00"
+ "fetchedAt": "2027-01-02T07:18:37+00:00"
 }
