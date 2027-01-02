@@ -410,8 +410,8 @@
   },
   "giron-1000": {
    "name": "Giron 1000",
-   "open": true,
-   "status": "Ouvre demain de 09h00 à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "❄️ Le domaine nordique de Giron est OUVERT ! ❄️\n\nIl neige actuellement sur le domaine et la dameuse vient tout juste de terminer le damage sur l'ensemble des pistes. Les conditions sont réunies pour profiter pleinement de la montagne aujourd'hui !\n\nOn vous attend nombreux pour venir glisser et vous amuser :\n\n●Ski de fond\n●Raquettes\n●Ski de randonnée nordique\n●Luge\n●Snowtubing\n\nBelle journée à vous et à très vite sur les pistes ! ⛷️☃️",
    "snowMin": null,
    "snowMax": null,
@@ -425,17 +425,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 7,
+   "xcOpen": 0,
    "xcTotal": 14,
-   "openTrails": [
-    "Maison Forestière",
-    "Combe à la Manche",
-    "Liaison Bichette",
-    "La Biche",
-    "Les Abrans",
-    "Le Fourmillier",
-    "Les Avalanches"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/giron-1000",
    "messageSource": "ENJ"
   },
@@ -1159,6 +1151,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 20.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -1176,15 +1177,6 @@
    "kmTotal": 8.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
-  },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 20.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
   },
   "Sainte-Croix / Les Rasses": {
    "place": "Sainte-Croix Les Rasses – Canton de Vaud",
@@ -1340,5 +1332,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T16:31:05+00:00"
+ "fetchedAt": "2027-01-02T16:46:02+00:00"
 }
