@@ -1030,9 +1030,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 5,
    "xcTotal": 10,
    "openTrails": [
+    "Liasons Bonvillad - Col du Chaussy",
+    "Les Rieux",
     "Boucle d'initiation",
     "Tovachet",
     "Libertour"
@@ -2016,10 +2018,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 5,
    "xcTotal": 9,
    "openTrails": [
     "Lynx",
+    "Puma",
     "Lamas",
     "Djinn",
     "Alouettes"
@@ -2821,9 +2824,9 @@
   },
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
-   "open": true,
+   "open": false,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Importantes chutes de neige récente et toujours en cours, site difficilement praticable en ski de fond.\nMerci de respecter les pistes fermées pour votre sécurité",
+   "message": "Importantes chutes de neige récente et toujours en cours, site difficilement praticable en ski de fond.\nMerci de respecter les pistes fermées pour votre sécurité\n\nMISE A JOUR 11h30: FERMETURE DU SITE NORDIQUE / RISQUE AVALANCHE 5/5",
    "snowMin": 130.0,
    "snowMax": 130.0,
    "snowReports": [
@@ -2843,14 +2846,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 4,
+   "xcOpen": 0,
    "xcTotal": 5,
-   "openTrails": [
-    "Tour de la Pousterle",
-    "Tournoux - La Rochaille",
-    "Les Petites Têtes",
-    "Les Charbonnières"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/puy-saint-vincent"
   },
   "queyras-arvieux-ceillac-molines-st-veran-abries": {
@@ -2979,7 +2977,7 @@
    "name": "Savoie Grand Revard",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "65 km/150km\nTrès belle offensive hivernale hier soir, il est tombé 9\ncm qui en annoncent d’autres !!! Cependant il nous\nmanque un peu en quantité pour nous permettre de\nrouvrir correctement les secteurs de St François et du\nPlateau Sud. Nous espérons d’autres chutes de neige\npour rouvrir ces secteurs. Nous surveillons l’arrivée\nde la tempête Eric et nous pourrions être amené à\nfermer les pistes en forêt.",
+   "message": "111 km/150km\nTrès belle offensive hivernale depuis hier, il est tombé \n25 cm ! \nLa porte de St François de Sales est ouverte ainsi que \n2 pistes sur le Plateau Sud.\nNos équipes sont au damage ce matin néanmoins avec \nles chutes de neige en cours certaines portions \npeuvent être partiellement recouvertes.",
    "snowMin": 50.0,
    "snowMax": 50.0,
    "snowReports": [
@@ -2999,10 +2997,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 18,
+   "xcOpen": 24,
    "xcTotal": 28,
    "openTrails": [
+    "Gros Plane",
+    "Pierre Blanche",
+    "Croix des Bergers",
+    "Grande Teppe",
     "Glaise : multi-activités",
+    "La Fècle",
+    "La Croix des Chèvres",
     "Liaison La Forêt - Plateau Sud",
     "Les Trois Croix",
     "Creux Froid",
@@ -3215,7 +3219,7 @@
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2026-12-02",
-   "lastSnowfallCm": 20.0,
+   "lastSnowfallCm": 30.0,
    "snowUpdated": "2027-01-01",
    "publishedAt": "2027-01-01T07:54:22+00:00",
    "updated": "2027-01-02",
@@ -3306,5 +3310,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T10:18:39+00:00"
+ "fetchedAt": "2027-01-02T10:35:21+00:00"
 }
