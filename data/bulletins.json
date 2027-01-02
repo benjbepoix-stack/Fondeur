@@ -1056,8 +1056,8 @@
   "Ovronnaz": {
    "place": "Ovronnaz – Valais",
    "noSeason": false,
-   "summary": "0.0/4.0 km Classique, pas de données · 0.0/7.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
+   "summary": "4.0/4.0 km Classique, fermées · 5.5/7.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 4.0,
    "kmTotal": 4.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
@@ -1198,5 +1198,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:50:49+00:00"
+ "fetchedAt": "2027-01-02T06:55:50+00:00"
 }
