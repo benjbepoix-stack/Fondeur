@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T07:30:56.168Z",
+ "generatedAt": "2027-01-02T07:35:50.912Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T07:30:55+00:00",
+ "bulletinsAt": "2027-01-02T07:35:50+00:00",
  "stations": [
   {
    "id": "fr-4405",
@@ -26,6 +26,34 @@
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
+   "id": "fr-4519",
+   "name": "Mouthe · Chez Liadet",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 950,
+   "score": 81,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 60,
+   "measured": true,
+   "fresh72": 20,
+   "tMin": -1,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 6,
+   "xcTotal": 7,
+   "minutes": 63,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -198,6 +226,34 @@
    "waxPm": {
     "name": "Violet",
     "color": "#8057b8"
+   }
+  },
+  {
+   "id": "fr-4491",
+   "name": "Chaux-Neuve · Le Pré Poncet",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1000,
+   "score": 58,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 11,
+   "tMin": -1,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 9,
+   "xcTotal": 10,
+   "minutes": 73,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
    }
   },
   {
@@ -705,34 +761,6 @@
    }
   },
   {
-   "id": "fr-4519",
-   "name": "Mouthe · Chez Liadet",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 950,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 38,
-   "measured": true,
-   "fresh72": 20,
-   "tMin": -1,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 7,
-   "minutes": 63,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
    "id": "fr-1990",
    "name": "Haute Joux",
    "country": "FR",
@@ -758,34 +786,6 @@
    "waxPm": {
     "name": "Jaune / klister",
     "color": "#cf9f1e"
-   }
-  },
-  {
-   "id": "fr-4491",
-   "name": "Chaux-Neuve · Le Pré Poncet",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1000,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 15,
-   "measured": false,
-   "fresh72": 11,
-   "tMin": -1,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 10,
-   "minutes": 73,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    }
   },
   {
@@ -909,8 +909,8 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 16,
-   "measured": false,
+   "depth": 43,
+   "measured": true,
    "fresh72": 27,
    "tMin": -1,
    "tMax": 0,

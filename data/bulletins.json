@@ -117,29 +117,29 @@
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
    "open": false,
-   "status": "Domaine fermé",
-   "message": "Bonjour et meilleurs vœux pour cette année !\nLa neige est là et va continuer de tomber, nos équipes sont déjà sur le terrain pour préparer et enlever les arbres tombés.\nPour votre sécurité le site de Chapelle des Bois est fermé et nous demandons à chacun de ne pas emprunter nos pistes de ski ou de raquettes.\nNous faisons tout le nécessaire pour ouvrir dans les meilleures conditions le plus rapidement.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
-   "snowMin": 5.0,
-   "snowMax": 10.0,
+   "status": "Ouvre de 09h00 à 17h00",
+   "message": "Bonjour,\nle site est ouvert avec 35cm de neige fraîche au départ et 50cm sur les sommets. Damage sur Beurrière, Nondance, Loge et Jobez.\nDes arbres sont en travers sur les autres pistes, ouvertures de celles-ci plus tard en journée.\nPlus d'informations au point de vente.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
+   "snowMin": 35.0,
+   "snowMax": 50.0,
    "snowReports": [
     {
      "name": "Station Départ des pistes",
      "alt": 1090,
-     "snow": 5.0,
+     "snow": 35.0,
      "quality": ""
     },
     {
      "name": "Station Haut des pistes",
      "alt": 1274,
-     "snow": 10.0,
+     "snow": 50.0,
      "quality": ""
     }
    ],
    "quality": "",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 3.0,
-   "snowUpdated": "2026-12-24",
-   "publishedAt": "2027-01-01T07:06:39+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 15.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T07:34:50+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -152,9 +152,9 @@
   },
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Bonjour à tous,\nLe site du Pré Poncet est en cours de préparation.\nUne tempête est annoncée, par mesure de sécurité, il restera fermé le 31 décembre ainsi que le 1er Janvier 2027.\nBonne année 2027 à tous.",
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
+   "message": "Bonjour à tous,\nLe site du Pré Poncet est ouvert et damé en totalité sauf Faivre. Du vent fort est encore prévu aujourd'hui alors prudence.\nBonne année 2027 à tous.",
    "snowMin": 6.0,
    "snowMax": 20.0,
    "snowReports": [
@@ -175,14 +175,24 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": "2026-12-28",
-   "publishedAt": "2027-01-01T07:02:12+00:00",
+   "publishedAt": "2027-01-02T07:34:14+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 9,
    "xcTotal": 10,
-   "openTrails": [],
+   "openTrails": [
+    "Le Paradis",
+    "La Passerelle",
+    "La petite verrière",
+    "La Citadelle",
+    "La Fabrice Guy",
+    "La Sauge",
+    "Le Griffond",
+    "Le Verdet",
+    "Les Gentianes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chaux-neuve-pre-poncet",
    "messageSource": "ENJ"
   },
@@ -758,9 +768,9 @@
   },
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Le secteur est ouvert. 15 a 30 cm de neige cette nuit.\nLes pistes raquettes, luge , espace ludique sont ouvertes.. attention!\n\nLe site fermera a 13h en raison des forts vents et des chutes de neige annoncées dans l'après midi.\nBonne année à tous.",
+   "message": "Site ouvert, nouvelle chute de neige de 15 à 20 cm de neige. Damage avec dameuse sur l'ensemble des pistes. Skate et classic. Les pistes raquette, luge et espace ludique sont ouvert aussi... Belle journée",
    "snowMin": 15.0,
    "snowMax": 60.0,
    "snowReports": [
@@ -781,14 +791,21 @@
    "lastSnowfall": "2027-01-01",
    "lastSnowfallCm": null,
    "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T06:59:33+00:00",
+   "publishedAt": "2027-01-02T07:31:12+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Piste éclairée",
+    "Piste débutant",
+    "Bougaud",
+    "Les Bâties",
+    "Ravier",
+    "Chalet brulé"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/mouthe",
    "messageSource": "ENJ"
   },
@@ -1075,9 +1092,9 @@
   "Nax / Mont-Noble": {
    "place": "Nax – Valais",
    "noSeason": false,
-   "summary": "0.0/3.0 km Classique, fin de saison · 0.0/3.0 km Skating, fin de saison · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 3.0,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
   },
@@ -1235,5 +1252,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:30:55+00:00"
+ "fetchedAt": "2027-01-02T07:35:50+00:00"
 }
