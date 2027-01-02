@@ -1,0 +1,21 @@
+# Temporaire : vérifie que le bulletin d'enneigement neuchâtelois répond depuis GitHub.
+name: Sonde NE
+on:
+  push:
+    branches: [claude/project-thread-o98qq9]
+    paths: [.github/workflows/sonde-ne.yml]
+permissions:
+  contents: write
+jobs:
+  sonde:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p sonde
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15"
+          curl -sS -m 60 -L -c jar -b jar -A "$UA" -D sonde/p5.headers -o sonde/p5.html "https://bulletin-enneigement.ne.ch/app/eng1/f?p=103:5" || echo "echec $?" > sonde/p5.err
+          for p in 1 2 3 4 6 10; do curl -sS -m 60 -L -c jar -b jar -A "$UA" -o sonde/p$p.html "https://bulletin-enneigement.ne.ch/app/eng1/f?p=103:$p" || true; done
+          ls -la sonde
+          git config user.name "fondeur-bot"; git config user.email "fondeur-bot@users.noreply.github.com"
+          git add sonde; git commit -q -m "Sonde NE (temporaire)"; git push
