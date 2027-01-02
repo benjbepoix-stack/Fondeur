@@ -39,7 +39,7 @@
   "bellefontaine": {
    "name": "Bellefontaine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées au cours de la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Actuellement, le circuit raquettes du belvédère de la roche Bernard est fermé administrativement !\nEdouard essaie actuellement de damer à partir de la porte des lacs, mais l'enneigement est beaucoup moins important et le fond est humide.\nL'espace alpin de Bellefontaine ouvre aujourd'hui !\nBon début d'année sur les skis !",
    "snowMin": 45.0,
    "snowMax": 45.0,
@@ -117,7 +117,7 @@
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour,\nle site est ouvert avec 35cm de neige fraîche au départ et 50cm sur les sommets. Damage sur Beurrière, Nondance, Loge et Jobez.\nDes arbres sont en travers sur les autres pistes, ouvertures de celles-ci plus tard en journée.\nPlus d'informations au point de vente.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
    "snowMin": 35.0,
    "snowMax": 50.0,
@@ -166,7 +166,7 @@
   "chaux-neuve-pre-poncet": {
    "name": "Pré Poncet",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous,\nLe site du Pré Poncet est ouvert et damé en totalité sauf Faivre. Du vent fort est encore prévu aujourd'hui alors prudence.\nBonne année 2027 à tous.",
    "snowMin": 6.0,
    "snowMax": 20.0,
@@ -234,7 +234,7 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": 30.0,
    "snowMax": 30.0,
@@ -278,7 +278,7 @@
   "domaine-nordique-des-hautes-combes": {
    "name": "Domaine nordique des Hautes Combes",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Le domaine nordique des Hautes-Combes est ré-ouvert !\nNous avons pu redamer une grosse partie du domaine cette nuit, attention certaines pistes sont encore en cours de préparation et ne rouvriront que demain.\nNous vous souhaitons une bonne année et meilleures vœux pour 2027 !\nEt bonne glisse ou bonne randonnée sous la neige !",
    "snowMin": 25.0,
    "snowMax": 70.0,
@@ -411,7 +411,7 @@
   "giron-1000": {
    "name": "Giron 1000",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "❄️ Le domaine nordique de Giron est OUVERT ! ❄️\n\nIl neige actuellement sur le domaine et la dameuse vient tout juste de terminer le damage sur l'ensemble des pistes. Les conditions sont réunies pour profiter pleinement de la montagne aujourd'hui !\n\nOn vous attend nombreux pour venir glisser et vous amuser :\n\n●Ski de fond\n●Raquettes\n●Ski de randonnée nordique\n●Luge\n●Snowtubing\n\nBelle journée à vous et à très vite sur les pistes ! ⛷️☃️",
    "snowMin": null,
    "snowMax": null,
@@ -442,7 +442,7 @@
   "grand-pontarlier": {
    "name": "Grand Pontarlier",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour,\nOuverture partielle du site avec les pistes vertes damées en plan lisse ce matin. Les zones soufflées ont très peu de neige. Retour de la combe des chevreuils par les pistes repli le long du bois recommandé.Piste vincent defrasne junior fermée en cours de préparation. Pistes raquettes, luge et stade ludique ouverts. Bonne journée",
    "snowMin": null,
    "snowMax": null,
@@ -486,7 +486,7 @@
   "haute-joux": {
    "name": "Haute-Joux",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour,\n\nDomaine nordique ouvert aux départs de Vaux et La Bourre.\nPour l'instant le mathiez reste fermé beaucoup d'arbres à enlever.\nTrop juste en bas sur Cerniebaud à voir d'ici demain.\n\nBon ski à tous et bonne journée",
    "snowMin": null,
    "snowMax": null,
@@ -645,7 +645,7 @@
   "les-fourgs": {
    "name": "Les Fourgs - Herba",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Secteur les Fourgs ouvert, secteur la Seigne fermé. Au départ de la coupe damé du jour le vourbey, aller retour jusqu'au croisement de la begaude et des maisons de la beuffarde, la piste éclairée, la transfrontalière, accès Suisse, les prises (ouverture partielle). Secteur l'auberson départ depuis la grande borne, puis accès à la gare d'olten et aux parties boisés. Les parties champs ont été trop soufflé ... Il a neigé ces jours une préparation de piste a été faite hier, et un passage a été fait aujourd'hui. Toutes les pistes n'ont pas pu être ouvertes à cause du vent qui a soufflé et enlevé la neige, il neige aujourd'hui nous espérons ouvrir le reste du domaine demain. Une bonne partie du domaine est damé seulement en plan lisse, à noter qu'il neige un peu depuis 6h30 cela peut recouvrir un peu les traces.",
    "snowMin": 15.0,
    "snowMax": 35.0,
@@ -745,7 +745,7 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert avec des bonnes conditions hivernales !\n\nToutes nos pistes sont ouvertes sauf la Germine\n\nA très vite sur les skis!\n\nL'équipe vous présente ses meilleurs voeux pour 2027 !",
    "snowMin": 60.0,
    "snowMax": 70.0,
@@ -796,7 +796,7 @@
   "morbier": {
    "name": "Morbier",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Malgré les chutes de neige lourde de cette nuit, (+16 cm), le domaine a été préparé en totalité, conditions meilleures sur Glacier et Hte Combe, plusieurs damages en cours sauf Chapellande et Plaine. Parkings désormais déneigés. Gentianes alpin : ouvert\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert. Bon ski à Morbier !",
    "snowMin": 16.0,
    "snowMax": 34.0,
@@ -844,7 +844,7 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Site ouvert, nouvelle chute de neige de 15 à 20 cm de neige. Damage avec dameuse sur l'ensemble des pistes. Skate et classic. Les pistes raquette, luge et espace ludique sont ouvert aussi... Belle journée",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -909,7 +909,7 @@
   "plateau-d-hauteville": {
    "name": "Plateau d'Hauteville",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Site nordique de La Praille ouvert pistes nordiques vertes, bleue A/R, et rouge Valorse. Pistes raquettes ouvertes.\nAttention neige en cours, les équipements spéciaux sont indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
    "snowMin": null,
    "snowMax": null,
@@ -988,7 +988,7 @@
   "station-des-rousses": {
    "name": "Station des Rousses",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "Bonjour, les secteurs du Massacre et du Risoux sont ouverts. Départ porte de la Frasse, Combe du Vert et Combettes.\nL'équipe de la station des Rousses vous souhaite une excellente année 2027!",
    "snowMin": 30.0,
    "snowMax": 60.0,
@@ -1033,7 +1033,7 @@
   "val-de-morteau": {
    "name": "Val de Morteau",
    "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "status": "Ouvre demain de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1132,6 +1132,15 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
+  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
+   "place": "Champéry – Valais",
+   "noSeason": false,
+   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 4.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
+  },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
    "noSeason": false,
@@ -1150,15 +1159,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/ovronnaz-138/"
   },
-  "Charmey.ch": {
-   "place": "Charmey – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 20.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
-  },
   "Anzère": {
    "place": "Anzère – Valais",
    "noSeason": false,
@@ -1167,33 +1167,6 @@
    "kmTotal": 3.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/anzere-145/"
-  },
-  "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
-   "place": "Champéry – Valais",
-   "noSeason": false,
-   "summary": "0.0/4.5 km Classique, fermées · 0.0/4.5 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 4.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
-  },
-  "Nax / Mont-Noble": {
-   "place": "Nax – Valais",
-   "noSeason": false,
-   "summary": "",
-   "kmOpen": null,
-   "kmTotal": null,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
-  },
-  "Sainte-Croix / Les Rasses": {
-   "place": "Sainte-Croix Les Rasses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "40.0/100.0 km Classique, bonnes · 40.0/100.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 40.0,
-   "kmTotal": 100.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
   },
   "Vichères - Bavon": {
    "place": "Liddes – Valais",
@@ -1204,14 +1177,41 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/vicheres-bavon-257/"
   },
-  "Prés-d'Orvin-Chasseral": {
-   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
+  "Charmey.ch": {
+   "place": "Charmey – Région de Fribourg",
    "noSeason": false,
-   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "summary": "0.0/20.0 km Classique, pas de données · 0.0/20.0 km Skating, pas de données · Forfait de ski de fond –",
    "kmOpen": 0.0,
-   "kmTotal": 49.0,
+   "kmTotal": 20.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/charmeych-4/"
+  },
+  "Sainte-Croix / Les Rasses": {
+   "place": "Sainte-Croix Les Rasses – Canton de Vaud",
+   "noSeason": false,
+   "summary": "40.0/100.0 km Classique, bonnes · 40.0/100.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 40.0,
+   "kmTotal": 100.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/sainte-croix-les-rasses-146/"
+  },
+  "Nax / Mont-Noble": {
+   "place": "Nax – Valais",
+   "noSeason": false,
+   "summary": "",
+   "kmOpen": null,
+   "kmTotal": null,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nax-mont-noble-8/"
+  },
+  "St-Cergue": {
+   "place": "St-Cergue – Canton de Vaud",
+   "noSeason": false,
+   "summary": "33.4/35.3 km Classique, praticables à bonnes · 33.4/44.6 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 33.4,
+   "kmTotal": 35.3,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
   },
   "La Fouly": {
    "place": "La Fouly – Valais",
@@ -1222,14 +1222,14 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
   },
-  "St-Cergue": {
-   "place": "St-Cergue – Canton de Vaud",
+  "Prés-d'Orvin-Chasseral": {
+   "place": "Les Prés d'Orvin – Jura & Trois-Lacs",
    "noSeason": false,
-   "summary": "33.4/35.3 km Classique, praticables à bonnes · 33.4/44.6 km Skating, bonnes à praticables · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 33.4,
-   "kmTotal": 35.3,
+   "summary": "0.0/49.0 km Classique, fermées · 0.0/49.0 km Skating, fermées · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 49.0,
    "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/st-cergue-14/"
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
   "Les Paccots - La Veveyse": {
    "place": "Les Paccots – Région de Fribourg",
@@ -1349,5 +1349,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T15:50:34+00:00"
+ "fetchedAt": "2027-01-02T16:01:03+00:00"
 }
