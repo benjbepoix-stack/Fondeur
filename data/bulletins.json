@@ -314,7 +314,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 15,
+   "xcOpen": 16,
    "xcTotal": 30,
    "openTrails": [
     "Liaison L'Anquerne - Les Mouilles",
@@ -323,6 +323,7 @@
     "La Combe Froide",
     "La Ramble",
     "Malatrait",
+    "Les Closettes",
     "Liaison la Regarde d'en bas",
     "Les Forêts Monts",
     "La Combe à la Chèvre",
@@ -1112,15 +1113,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/grimentz-zinal-anniviers-140/"
   },
-  "Nendaz - 4 Vallées": {
-   "place": "Nendaz – Valais",
-   "noSeason": false,
-   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 5.7,
-   "kmTotal": 7.7,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
   "Portes du Soleil - Champéry - Les Crosets - Champoussin - Morgins": {
    "place": "Champéry – Valais",
    "noSeason": false,
@@ -1129,6 +1121,15 @@
    "kmTotal": 4.5,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/portes-du-soleil-champery-les-crosets-champoussin-morgins-13/"
+  },
+  "Nendaz - 4 Vallées": {
+   "place": "Nendaz – Valais",
+   "noSeason": false,
+   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
+   "kmOpen": 5.7,
+   "kmTotal": 7.7,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
   },
   "Rougemont - Videmanette": {
    "place": "Rougemont – Canton de Vaud",
@@ -1329,5 +1330,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T08:20:53+00:00"
+ "fetchedAt": "2027-01-02T08:25:52+00:00"
 }
