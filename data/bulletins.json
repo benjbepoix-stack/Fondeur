@@ -234,29 +234,29 @@
   "domaine-nordique-de-sur-lyand-grand-colombier": {
    "name": "Domaine Nordique de Sur-Lyand / Grand Colombier",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 10.0,
-   "snowMax": 10.0,
+   "snowMin": 30.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Piste Ski",
      "alt": 1250,
-     "snow": 10.0,
+     "snow": 30.0,
      "quality": "Verglacée"
     },
     {
      "name": "Piste Raquettes",
      "alt": 1250,
-     "snow": 10.0,
+     "snow": 30.0,
      "quality": "Verglacée"
     }
    ],
    "quality": "Verglacée",
-   "lastSnowfall": "2026-12-22",
-   "lastSnowfallCm": 15.0,
-   "snowUpdated": "2026-12-30",
-   "publishedAt": "2026-12-30T08:15:53+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 30.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T10:04:04+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -899,7 +899,7 @@
    "name": "Plateau d'Hauteville",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Site nordique de La Praille ouvert en ski de fond et en raquettes. Attention neige en cours.\nEquipements spéciaux indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
+   "message": "Site nordique de La Praille ouvert pistes nordiques vertes, bleue A/R, et rouge Valorse. Pistes raquettes ouvertes.\nAttention neige en cours, les équipements spéciaux sont indispensables pour accéder au site.\nStation fermée en alpin sur le site de Terre Ronde.\nBonne année 2027 !",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -907,7 +907,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2027-01-02T07:48:25+00:00",
+   "publishedAt": "2027-01-02T10:09:23+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -976,7 +976,7 @@
   },
   "station-des-rousses": {
    "name": "Station des Rousses",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "Bonjour, nordique et raquettes : Les secteurs du Massacre et du Risoux sont fermés pour cause de tempête ERIC jusqu'au 1er janvier inclus.\nL'équipe de la station des Rousses vous souhaite une excellente année 2027!",
    "snowMin": 30.0,
@@ -1004,9 +1004,16 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 6,
    "xcTotal": 29,
-   "openTrails": [],
+   "openTrails": [
+    "Liaison La Combe du Vert (2)",
+    "Les Logettes",
+    "Les Tuffes",
+    "Liaison La Combe du Vert (1)",
+    "La Dolarde",
+    "Tour du lac"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/station-des-rousses",
    "messageSource": "ENJ"
   },
@@ -1061,8 +1068,8 @@
   "Thyon - 4 Vallées": {
    "place": "Les Collons Thyon – Valais",
    "noSeason": false,
-   "summary": "10.7/20.6 km Classique, bonnes · 10.7/20.6 km Skating, bonnes · Forfait de ski de fond –",
-   "kmOpen": 10.7,
+   "summary": "5.0/20.6 km Classique, bonnes · 5.0/20.6 km Skating, bonnes · Forfait de ski de fond –",
+   "kmOpen": 5.0,
    "kmTotal": 20.6,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/thyon-4-vallees-143/"
@@ -1124,8 +1131,8 @@
   "Nendaz - 4 Vallées": {
    "place": "Nendaz – Valais",
    "noSeason": false,
-   "summary": "5.7/7.7 km Classique, fermées · 5.7/7.7 km Skating, fermées · Forfait de ski de fond –",
-   "kmOpen": 5.7,
+   "summary": "0.0/7.7 km Classique, pas de données · 0.0/7.7 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
@@ -1329,5 +1336,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T10:00:51+00:00"
+ "fetchedAt": "2027-01-02T10:15:50+00:00"
 }

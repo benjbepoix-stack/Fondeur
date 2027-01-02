@@ -1162,7 +1162,7 @@
    "name": "Gérardmer",
    "open": false,
    "status": "Domaine fermé",
-   "message": "En attente des prochaines chutes de neige",
+   "message": "Le domaine nordique est fermé. Il est en cours de préparation.",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1287,7 +1287,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Joux plane : Ce matin à 9h à Joux Plane : -3°\nvent / neige\npneus neige obligatoires\nfer a cheval :Ce matin à 9h 0° 15 cm neige\npiste de luge ouverte\npiste du pelly en cours de préparation",
+   "message": "Joux plane : Ce matin à 9h -3° pas de navette ce jour pour joux plane\nvent / neige\npneus neige obligatoires\n\nfer a cheval :Ce matin à 9h 0° 15 cm neige\npiste de luge ouverte ainsi qu une petite boucle de ski d fond\npiste du pelly ouverte",
    "snowMin": 140.0,
    "snowMax": 140.0,
    "snowReports": [
@@ -1757,37 +1757,40 @@
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
    "message": "",
-   "snowMin": 10.0,
-   "snowMax": 75.0,
+   "snowMin": 40.0,
+   "snowMax": 110.0,
    "snowReports": [
     {
      "name": "Station Foyer de fond",
      "alt": 1450,
-     "snow": 10.0,
-     "quality": ""
+     "snow": 40.0,
+     "quality": "Fraîche"
     },
     {
      "name": "Sommet Refuge du Cret du Poulet",
      "alt": 1700,
-     "snow": 75.0,
-     "quality": ""
+     "snow": 110.0,
+     "quality": "Fraîche"
     }
    ],
-   "quality": "",
-   "lastSnowfall": "2026-12-31",
+   "quality": "Fraîche",
+   "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": null,
-   "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T09:57:25+00:00",
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T09:39:39+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 8,
    "xcTotal": 13,
    "openTrails": [
     "Piste du refuge",
+    "Le Levant",
     "Crêt Luisard",
     "Les Crêtes",
+    "Les Ramiettes",
+    "Crève-Coeur",
     "Le Plateau",
     "Boucle du Crêt"
    ],
@@ -1817,8 +1820,8 @@
   },
   "le-chioula": {
    "name": "Domaine nordique du Chioula",
-   "open": true,
-   "status": "",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "..",
    "snowMin": null,
    "snowMax": null,
@@ -1832,18 +1835,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 8,
+   "xcOpen": 0,
    "xcTotal": 14,
-   "openTrails": [
-    "IGLOO",
-    "LA FOUNT",
-    "LE TETRAS",
-    "L'ORRY",
-    "LA CABANE",
-    "LES ABETS",
-    "L'ASSALADOU",
-    "L'ESTIVE"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-chioula"
   },
   "le-desert-d-entremont": {
@@ -2134,7 +2128,7 @@
   },
   "les-contamines-montjoie": {
    "name": "Les Contamines Montjoie",
-   "open": false,
+   "open": true,
    "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": null,
@@ -2149,9 +2143,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 7,
-   "openTrails": [],
+   "openTrails": [
+    "Les lacs"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-contamines-montjoie"
   },
   "les-coulmes": {
@@ -2202,7 +2198,7 @@
    "name": "Domaine nordique des Moises",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Foyer nordique et domaine nordique fermé le 01/01 pour cause de vent fort. Réouverture prévue le samedi 02/01 à 11h après inspection du domaine.",
+   "message": "",
    "snowMin": 3.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -2724,7 +2720,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 7,
    "xcTotal": 9,
    "openTrails": [
     "Les Rennes",
@@ -2732,6 +2728,7 @@
     "Dran",
     "Québlette",
     "Les Mouilles",
+    "Fréchet",
     "Le P'tit bois"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/plateau-des-glieres"
@@ -2994,8 +2991,8 @@
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2026-12-31",
-   "lastSnowfallCm": 9.0,
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 15.0,
    "snowUpdated": "2027-01-01",
    "publishedAt": "2027-01-01T07:55:43+00:00",
    "updated": "2027-01-02",
@@ -3101,42 +3098,31 @@
   },
   "val-des-pres": {
    "name": "Val des Prés",
-   "open": true,
-   "status": "Ouvert jusqu'à 16h30",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "",
-   "snowMin": 20.0,
-   "snowMax": 20.0,
+   "snowMin": 120.0,
+   "snowMax": 120.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1370,
-     "snow": 20.0,
+     "snow": 120.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 35.0,
-   "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T08:12:50+00:00",
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T10:14:58+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 10,
+   "xcOpen": 0,
    "xcTotal": 15,
-   "openTrails": [
-    "La Thura",
-    "Les Iscles",
-    "La Draye Haute",
-    "La Draye (Les Alberts - Le Rosier)",
-    "Le Mas du Rosier",
-    "La Petite Pinatelle",
-    "Piste gratuite",
-    "Les Amoureux",
-    "La Plaine des Alberts",
-    "La Draye (Le Rosier - Val des Prés)"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/val-des-pres"
   },
   "valgaudemar": {
@@ -3320,5 +3306,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T09:18:40+00:00"
+ "fetchedAt": "2027-01-02T10:18:39+00:00"
 }
