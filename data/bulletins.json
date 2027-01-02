@@ -116,7 +116,7 @@
   },
   "chapelle-des-bois": {
    "name": "Chapelle-des-Bois",
-   "open": false,
+   "open": true,
    "status": "Ouvre de 09h00 à 17h00",
    "message": "Bonjour,\nle site est ouvert avec 35cm de neige fraîche au départ et 50cm sur les sommets. Damage sur Beurrière, Nondance, Loge et Jobez.\nDes arbres sont en travers sur les autres pistes, ouvertures de celles-ci plus tard en journée.\nPlus d'informations au point de vente.\n\nInformation importante : la piste raquette Chalet Gaillard A/R, GTJ Raquette entre Chapelle-des-Bois et Bois d'Amont, la Roche Bernard depuis la montée de la Feuillat (Bellefontaine) sont officiellement fermées.\n\nBonne journée",
    "snowMin": 35.0,
@@ -144,9 +144,22 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 12,
    "xcTotal": 17,
-   "openTrails": [],
+   "openTrails": [
+    "La Beurrière",
+    "La loge",
+    "Nondance",
+    "Jobez",
+    "La Norbière",
+    "Combe Verte",
+    "Chaumoz",
+    "Chalet Pin",
+    "Les Mortes",
+    "Le Pré d'Haut",
+    "Piste multi-activités de la Combe des Cives",
+    "Chez Michel"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/chapelle-des-bois",
    "messageSource": "ENJ"
   },
@@ -441,9 +454,9 @@
   },
   "haute-joux": {
    "name": "Haute-Joux",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Bonjour,\n\nOn essaye d'ouvrir les pistes au plus vite mais on doit sécuriser le domaine après la tempête.\nPlus d'informations dans la matinée.\n\nBonne journée",
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
+   "message": "Bonjour,\n\nDomaine nordique ouvert aux départs de Vaux et La Bourre.\nPour l'instant trop juste en bas sue Cerniebaud à voir d'ici demain.\n\nBon ski à tous et bonne journée",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -451,14 +464,35 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2027-01-02T05:31:39+00:00",
+   "publishedAt": "2027-01-02T07:39:21+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 20,
    "xcTotal": 32,
-   "openTrails": [],
+   "openTrails": [
+    "La Patte d'Oie",
+    "Liaison La Patte d'Oie - La Bourre",
+    "Le Saint Sorlin",
+    "Le Pèlerin",
+    "La Roche Percée",
+    "Les Chamois",
+    "Les Lanciers",
+    "La Combe aux Princes",
+    "Le Chalet",
+    "Le Mathiez Sarrazin",
+    "Les Grands Boujons",
+    "Liaison La Bourre - Vaux et Chantegrue",
+    "La Combe des Abeilles",
+    "La Taillée",
+    "La Petite Bourre",
+    "La Petite Combe",
+    "Liaison Vaux - La Bourre",
+    "Le Pré de l'Eglise",
+    "La Grande Combe",
+    "Les Cornées"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/haute-joux",
    "messageSource": "ENJ"
   },
@@ -681,28 +715,28 @@
   "monts-jura-domaine-nordique-de-la-vattay-la-valserine": {
    "name": "Monts Jura – Domaine nordique de La Vattay / La Valserine",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Bonjour à tous !\n\nLe domaine de La Vattay est ouvert ! Avec deux pistes vertes : Alain Girod et Plateau; trois pistes bleus : Girantette, Puthod et Pillarde (retour par le passage des Dames) ; trois pistes rouges : Petite grand, Grande Grand et les Louvatieres (retour par le passage des dames)\n\nQuelques portions avec un faible enneigement !\n\nHâte de vous retrouvez sur les skis",
-   "snowMin": 30.0,
-   "snowMax": 60.0,
+   "snowMin": 40.0,
+   "snowMax": 70.0,
    "snowReports": [
     {
      "name": "Station La vattay",
      "alt": 1260,
-     "snow": 30.0,
+     "snow": 40.0,
      "quality": "Fraîche"
     },
     {
      "name": "Piste La Petite Grand",
      "alt": 1405,
-     "snow": 60.0,
+     "snow": 70.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
    "lastSnowfall": "2027-01-01",
    "lastSnowfallCm": 17.0,
-   "snowUpdated": "2027-01-01",
+   "snowUpdated": "2027-01-02",
    "publishedAt": "2027-01-01T08:44:03+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
@@ -718,7 +752,7 @@
    "name": "Morbier",
    "open": true,
    "status": "Ouvre de 09h00 à 17h00",
-   "message": "Bonne Année à tous ! Malgré les chutes de neige de cette nuit, (+10 cm) le site du Glacier restera fermé ce jour en raison de la Vigilance météo \"vent violent\" cet apres midi. Prudence !\nÀ demain, dans de bonnes conditions de ski !\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.",
+   "message": "Bonne Année à tous ! Malgré les pluies et le vent d'hier, il a reneigé cette nuit : ouverture de tout le domaine en cours par dameuse.\nPrivilégiez le haut du secteur, moins humide.\nSalle Hors sac et Toilettes de l'Espace Douceur des Marais : ouvertes de 9h à 17h. lorsqu'un secteur est ouvert.",
    "snowMin": 20.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -745,7 +779,7 @@
    "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": 15.0,
    "snowUpdated": "2027-01-02",
-   "publishedAt": "2027-01-01T07:52:34+00:00",
+   "publishedAt": "2027-01-02T07:36:38+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1252,5 +1286,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:35:50+00:00"
+ "fetchedAt": "2027-01-02T07:40:53+00:00"
 }

@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T07:35:50.912Z",
+ "generatedAt": "2027-01-02T07:40:54.660Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T07:35:50+00:00",
+ "bulletinsAt": "2027-01-02T07:40:53+00:00",
  "stations": [
+  {
+   "id": "fr-4774",
+   "name": "Chapelle-des-Bois",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1090,
+   "score": 87,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 50,
+   "measured": true,
+   "fresh72": 27,
+   "tMin": -1,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 12,
+   "xcTotal": 17,
+   "minutes": 80,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "fr-4405",
    "name": "Les Fourgs · L'Herba",
@@ -94,7 +122,7 @@
    "country": "FR",
    "region": "Jura",
    "alt": 1000,
-   "score": 70,
+   "score": 75,
    "level": "good",
    "verdict": "Très bonnes conditions",
    "depth": 30,
@@ -282,6 +310,34 @@
    "waxPm": {
     "name": "Violet",
     "color": "#8057b8"
+   }
+  },
+  {
+   "id": "fr-1990",
+   "name": "Haute Joux",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 900,
+   "score": 57,
+   "level": "mid",
+   "verdict": "Conditions correctes",
+   "depth": 20,
+   "measured": false,
+   "fresh72": 15,
+   "tMin": 0,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 20,
+   "xcTotal": 32,
+   "minutes": 67,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Jaune / klister",
+    "color": "#cf9f1e"
    }
   },
   {
@@ -761,34 +817,6 @@
    }
   },
   {
-   "id": "fr-1990",
-   "name": "Haute Joux",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 900,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 12,
-   "measured": false,
-   "fresh72": 15,
-   "tMin": 0,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 32,
-   "minutes": 67,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Jaune / klister",
-    "color": "#cf9f1e"
-   }
-  },
-  {
    "id": "ch-mont-soleil-mont-crosin",
    "name": "Mont-Soleil · Mont-Crosin",
    "country": "CH",
@@ -891,34 +919,6 @@
    "xcOpen": null,
    "xcTotal": null,
    "minutes": 78,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-4774",
-   "name": "Chapelle-des-Bois",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1090,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 43,
-   "measured": true,
-   "fresh72": 27,
-   "tMin": -1,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 17,
-   "minutes": 80,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
@@ -1077,7 +1077,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 45,
+   "depth": 55,
    "measured": true,
    "fresh72": 26,
    "tMin": -2,
