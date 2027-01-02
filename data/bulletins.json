@@ -400,7 +400,7 @@
    "name": "Haute-Joux",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Bonjour,\n\nEn raison de l'avis de tempête le domaine restera fermé aujourd'hui 1er janvier. Nous essayerons de préparer des pistes pour demain samedi.\n\nBonne année 2027 à tous.",
+   "message": "Bonjour,\n\nOn essaye d'ouvrir les pistes au plus vite mais on doit sécuriser le domaine après la tempête.\nPlus d'informations dans la matinée.\n\nBonne journée",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -408,7 +408,7 @@
    "lastSnowfall": null,
    "lastSnowfallCm": null,
    "snowUpdated": null,
-   "publishedAt": "2027-01-01T07:13:10+00:00",
+   "publishedAt": "2027-01-02T05:31:39+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T05:30:49+00:00"
+ "fetchedAt": "2027-01-02T05:35:50+00:00"
 }
