@@ -40,7 +40,7 @@
    "name": "Bellefontaine",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Le site nordique de Bellefontaine est fermé ce vendredi 1er janvier 2027 par arrêté municipal. Avis de tempête et vents violents !\nNous vous retrouvons demain sur les piste, avec de la neige !\nMeilleurs vœux 2027 !",
+   "message": "La piste du Grand Remblai a été damée ce matin.\nAvec 35 cm de neige fraiche et humide, les conditions de ski sont très bonnes et hivernales ce samedi 2 janvier. Des averses de neige sont annoncées toute la journée.\nLe chemin Blanc qui monte au Risoux a été déneigé ! Merci de rouler doucement.\nSi vous voulez payer votre pass par carte bancaire, arrêtez-vous au guichet nordique au village, en face du parking du téléski, ouvert de 8h45 à 16 h ou prenez-le en ligne :\nhttps://pass.espacenordiquejurassien.com/station/BELLEFONTAINE\nLes itinéraires raquettes sont accessibles au départ du village et vous pouvez profiter des beaux paysages enneigés de Bellefontaine. Le circuit raquettes du belvédère de la roche Bernard fermé administrativement !\nBon début d'année !",
    "snowMin": 15.0,
    "snowMax": 15.0,
    "snowReports": [
@@ -55,7 +55,7 @@
    "lastSnowfall": "2026-12-31",
    "lastSnowfallCm": 20.0,
    "snowUpdated": "2026-12-30",
-   "publishedAt": "2027-01-01T06:50:15+00:00",
+   "publishedAt": "2027-01-02T06:31:57+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -941,6 +941,24 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/verbier-132/"
   },
+  "Leysin": {
+   "place": "Leysin – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 5.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
+  },
+  "Les Mosses - La Lécherette": {
+   "place": "Les Mosses – Canton de Vaud",
+   "noSeason": false,
+   "summary": "0.0/39.0 km Classique, pas de données · 0.0/39.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 0.0,
+   "kmTotal": 39.0,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
+  },
   "Grimentz-Zinal /Anniviers": {
    "place": "Grimentz – Valais",
    "noSeason": false,
@@ -967,24 +985,6 @@
    "kmTotal": 7.7,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nendaz-4-vallees-139/"
-  },
-  "Leysin": {
-   "place": "Leysin – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/5.0 km Classique, pas de données · 0.0/5.0 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 5.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/leysin-330/"
-  },
-  "Les Mosses - La Lécherette": {
-   "place": "Les Mosses – Canton de Vaud",
-   "noSeason": false,
-   "summary": "0.0/39.0 km Classique, pas de données · 0.0/39.0 km Skating, pas de données · Forfait de ski de fond Passeport journalier CHF 10.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 0.0,
-   "kmTotal": 39.0,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-mosses-la-lecherette-329/"
   },
   "Anzère": {
    "place": "Anzère – Valais",
@@ -1194,5 +1194,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:30:52+00:00"
+ "fetchedAt": "2027-01-02T06:35:50+00:00"
 }
