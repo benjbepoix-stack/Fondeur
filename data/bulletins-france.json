@@ -266,10 +266,10 @@
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T07:52:44+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 30.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:24:19+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -485,21 +485,21 @@
    "open": false,
    "status": "Domaine fermé",
    "message": "Se renseigner des conditions d'ouverture et de damage sur notre site internet cervieres.fr/domaine-nordique/info-damage",
-   "snowMin": 25.0,
-   "snowMax": 25.0,
+   "snowMin": 80.0,
+   "snowMax": 80.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1640,
-     "snow": 25.0,
+     "snow": 80.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
+   "lastSnowfall": "2027-01-02",
    "lastSnowfallCm": null,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T07:57:23+00:00",
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:48:20+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -583,7 +583,7 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 17,
+   "xcOpen": 16,
    "xcTotal": 17,
    "openTrails": [
     "Lièvre",
@@ -598,7 +598,6 @@
     "Lièvre Patineur Bas",
     "Boardercross Nordique",
     "Astragale Partie Haute",
-    "Astragale Partie Basse",
     "Accès Parking Bas",
     "Accès Parking Haut",
     "Liaison Chamrousse 1750",
@@ -1017,7 +1016,7 @@
   "espace-nordique-du-grand-coin": {
    "name": "Espace Nordique du Grand Coin",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1263,7 +1262,7 @@
   "haut-champsaur": {
    "name": "Haut Champsaur",
    "open": true,
-   "status": "Ouvre de 10h00 à 15h00",
+   "status": "Ouvert jusqu'à 15h00",
    "message": "2026 est derrière avec ses disparitions et ses doux moments de délices ! 2027 va être épique. Gardons le cap, amour et bienveillance pour mieux vivre ensemble !\n\nHaut Champsaur : Ouvert, chichement de neige pour peaufiner le décor. 200ml de piste damée tracée ce matin et pourquoi pas se fondre sur les pistes en alternatif ! Ils l'ont fait et ce sont amusés hier.\n\nBelle journée !",
    "snowMin": null,
    "snowMax": null,
@@ -1288,7 +1287,7 @@
    "name": "Haut-Giffre (Joux Plane, Fer à Cheval, Vallée : Morillon Samoens Sixt)",
    "open": true,
    "status": "Ouvert jusqu'à 16h30",
-   "message": "Joux plane : Ce matin à 9h à Joux Plane : -3°\nvent / neige\npneus neige obligatoires",
+   "message": "Joux plane : Ce matin à 9h à Joux Plane : -3°\nvent / neige\npneus neige obligatoires\nfer a cheval :Ce matin à 9h 0° 15 cm neige\npiste de luge ouverte\npiste du pelly en cours de préparation",
    "snowMin": 140.0,
    "snowMax": 140.0,
    "snowReports": [
@@ -1642,24 +1641,42 @@
   },
   "lac-blanc": {
    "name": "Lac Blanc",
-   "open": false,
-   "status": "Fermé",
-   "message": "Ouverture possible de la station durant les vacances scolaires de Noël sous réserve d'enneigement. Restez connectés !",
-   "snowMin": null,
-   "snowMax": null,
-   "snowReports": [],
-   "quality": "",
-   "lastSnowfall": null,
-   "lastSnowfallCm": null,
-   "snowUpdated": null,
-   "publishedAt": null,
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
+   "message": "Le domaine nordique ouvre ses portes le 02 Janvier 2027.",
+   "snowMin": 15.0,
+   "snowMax": 15.0,
+   "snowReports": [
+    {
+     "name": "Station",
+     "alt": 1200,
+     "snow": 15.0,
+     "quality": "Fraîche"
+    }
+   ],
+   "quality": "Fraîche",
+   "lastSnowfall": "2027-01-01",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:50:20+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 10,
    "xcTotal": 14,
-   "openTrails": [],
+   "openTrails": [
+    "1 - Route des Crêtes",
+    "6 - Vue des Alpes",
+    "2 - Le Lac Blanc",
+    "12 - Baldinger",
+    "4 - La Chaume Thiriet",
+    "8 - La Broque",
+    "3 - Les Immerlins",
+    "14 - Balcon du Lac",
+    "5 - La tête des Faux (court)",
+    "7 - Ferme des Immerlins"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/lac-blanc"
   },
   "laguiole": {
@@ -1715,8 +1732,8 @@
   },
   "laubert-plateau-du-roy": {
    "name": "Laubert Plateau du Roy",
-   "open": true,
-   "status": "Ouvert jusqu'à 17h00",
+   "open": false,
+   "status": "Domaine fermé",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1730,15 +1747,9 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 0,
    "xcTotal": 5,
-   "openTrails": [
-    "Les Ayrelles",
-    "Le Charpal (variante)",
-    "Le Lac",
-    "Le Paradis",
-    "Les Combes"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/laubert-plateau-du-roy"
   },
   "le-barioz": {
@@ -1839,7 +1850,7 @@
    "name": "Le Désert d'Entremont",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Secteur cluse ouvert, damage du 01/1/01/27",
+   "message": "Secteurs Cluse et Mollard ouverts, damage du 02/01/27",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -1852,9 +1863,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 11,
    "xcTotal": 12,
    "openTrails": [
+    "Les Plaines",
+    "Pipistrelle",
+    "Outheran",
+    "La Chevêchette",
+    "La Chevêche",
+    "Les Marots",
+    "Ourson",
+    "Anneau pédagogique Cluse",
     "Éterlou",
     "Les Prés",
     "La Pointière"
@@ -2015,31 +2034,33 @@
   },
   "le-valtin-col-de-la-schlucht": {
    "name": "Le Valtin / Col de la Schlucht",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Ouverture prévisionnelle du domaine samedi 2 janvier 2027!",
-   "snowMin": 15.0,
-   "snowMax": 15.0,
+   "open": true,
+   "status": "Ouvert",
+   "message": "Premier jour de glisse de la saison ce samedi 2 janvier 2027!",
+   "snowMin": 30.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1200,
-     "snow": 15.0,
+     "snow": 30.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T09:31:30+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 25.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:19:17+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 1,
-   "openTrails": [],
+   "openTrails": [
+    "Route des Crêtes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/le-valtin-col-de-la-schlucht"
   },
   "les-brasses-plaine-joux-ski-nordique": {
@@ -2475,7 +2496,7 @@
   "naves": {
    "name": "Nâves",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h15",
+   "status": "Ouvert jusqu'à 16h15",
    "message": "tout le domaine a était damée le 02/02/27\nRisque avalanche 4/5",
    "snowMin": 100.0,
    "snowMax": 250.0,
@@ -2516,37 +2537,33 @@
   "nevache": {
    "name": "Domaine nordique de Nevache",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
-   "message": "Jamais bien dosées ces chutes de neige...voilà qu'avec cette tempête, elle ne s'arrête plus de tomber !\n\nLe dameur fera en fonction des quantités s'étant abattues sur le domaine dans la nuit, certainement très importantes.\n\nRendez-vous demain matin pour notre fraîche mise à jour de 9h30 !\n\nAttention si vous devez prendre la route du retour, il est conseillé de vous renseigner sur le site inforoute05",
-   "snowMin": 40.0,
-   "snowMax": 40.0,
+   "status": "Ouvert jusqu'à 16h30",
+   "message": "La tempête nous a livré une couche de neige fraîche significative !!\n\nCela continue de tomber, nous faisons notre maximum pour vous offrir de la glisse. Le risque d'avalanche étant de 5/5, plusieurs pistes ne peuvent ouvrir ce jour. Le dameur a travaillé toute la nuit pour coller la neige sur l'ensemble des secteurs, mais le ski est difficilement praticable. Nous passerons notre rouleau de damage en cours de journée sur les Iscles et la Source pour que vous profitiez de cette belle chute !",
+   "snowMin": 100.0,
+   "snowMax": 100.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1594,
-     "snow": 40.0,
+     "snow": 100.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 20.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T15:35:02+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 100.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T09:10:12+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 8,
+   "xcOpen": 4,
    "xcTotal": 13,
    "openTrails": [
     "Champ-Bellet <> Lame",
-    "Les Planchettes",
     "Les Iscles",
-    "Les Arras",
     "Boucle Gratuite",
-    "Les Clapières",
-    "Les Combes",
     "La Source"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/nevache"
@@ -2724,27 +2741,27 @@
    "open": true,
    "status": "Ouvert jusqu'à 16h45",
    "message": "",
-   "snowMin": 50.0,
-   "snowMax": 75.0,
+   "snowMin": 85.0,
+   "snowMax": 100.0,
    "snowReports": [
-    {
-     "name": "Station",
-     "alt": 1410,
-     "snow": 50.0,
-     "quality": "Fraîche"
-    },
     {
      "name": "Sommet",
      "alt": 1700,
-     "snow": 75.0,
+     "snow": 100.0,
+     "quality": "Fraîche"
+    },
+    {
+     "name": "Station Centre VIllage",
+     "alt": 1410,
+     "snow": 85.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T08:24:53+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 35.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T09:08:59+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -2808,34 +2825,33 @@
   "puy-saint-vincent": {
    "name": "Domaine nordique de Puy Saint Vincent",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
-   "message": "",
-   "snowMin": 50.0,
-   "snowMax": 50.0,
+   "status": "Ouvert jusqu'à 16h30",
+   "message": "Importantes chutes de neige récente et toujours en cours, site difficilement praticable en ski de fond.\nMerci de respecter les pistes fermées pour votre sécurité",
+   "snowMin": 130.0,
+   "snowMax": 130.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1800,
-     "snow": 50.0,
+     "snow": 130.0,
      "quality": "Damée"
     }
    ],
    "quality": "Damée",
-   "lastSnowfall": "2026-12-31",
-   "lastSnowfallCm": 20.0,
-   "snowUpdated": "2026-12-31",
-   "publishedAt": "2026-12-31T08:07:09+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 80.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:27:44+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 5,
+   "xcOpen": 4,
    "xcTotal": 5,
    "openTrails": [
     "Tour de la Pousterle",
     "Tournoux - La Rochaille",
     "Les Petites Têtes",
-    "Les Grandes Têtes - Belvédère",
     "Les Charbonnières"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/puy-saint-vincent"
@@ -3034,9 +3050,9 @@
   },
   "serre-chevalier": {
    "name": "Domaine nordique de Serre Chevalier",
-   "open": true,
-   "status": "Ouvert jusqu'à 16h30",
-   "message": "➤ DERNIER DAMAGE : Le 01/01/2027 matin\n\nToute l'équipe Nordique vous souhaite ses meilleurs vœux pour la nouvelle année !🥳🥳🥳\nNous vous souhaitons des Kms de glisse sans limites !\n\nCe matin la neige est froide, la glisse n'est donc pas à son maximum mais les conditions sont bonnes. Les traces de classiques quand à elles, se sont mises sur leur trente et un en se refaisant une beauté pour bien commencer 2027 !\n\n➤ PISTES OUVERTES (12.8 km) :\n💚 La Lili\n🔵 La Guisane (partielle)\n\n🔴 Le Pré des Granges\n🔴 Les Abeillers\n\n➤ PLUS DE DÉTAILS : https://nordic-live.com/domaine/serre-chevalier",
+   "open": false,
+   "status": "Domaine fermé",
+   "message": "➤ Au vue de la météo du jour, notre domaine nordique est FERME aujourd'hui, dimanche 02/01/2027. \n\nEnfin une vraie chute de neige , environ 80/90 cm ce matin devant la cabane d'accueil !!!\nNotre dameur s'est blessé, nous n'avons donc pas pu sortir de machine ce matin, nous nous en excusons. \n\nNous allons tâcher de faire au mieux pour vous proposer de quoi vous dégourdir les jambes autant en skis qu'à pieds.\n\nATTENTION Des machines de damage vont être en marche en journée, le domaine étant fermé. Merci d'être extrêmement prudents si vous vous trouvez sur/ou au abords des pistes.\n\nSoyez vigilants, le BERA est à risque ! \n\nNous vous souhaitons un bon déneigement et une bonne journée sibérienne;\nA bientôt,\nL'équipe nordique",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3049,38 +3065,31 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 6,
+   "xcOpen": 0,
    "xcTotal": 21,
-   "openTrails": [
-    "La Guisane",
-    "Le Pré des Granges",
-    "Les Abeillers",
-    "La Lili",
-    "La Verte",
-    "La Rouge"
-   ],
+   "openTrails": [],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/serre-chevalier"
   },
   "site-nordique-des-trois-fours": {
    "name": "Site Nordique des Trois Fours",
    "open": false,
    "status": "Domaine fermé",
-   "message": "Ouverture prévisionnelle du domaine le samedi 2 janvier en cours de journée (préparation suite à tempête du 1/01, ouverture prévue secteur Schlucht à 9h)\nPrudence le 1er janvier, vents violents et tempête de neige l'après-midi et soir",
-   "snowMin": 20.0,
-   "snowMax": 20.0,
+   "message": "Ouverture prévisionnelle du domaine le samedi 2 janvier en cours de journée (préparation suite à tempête du 1/01, ouverture secteur Schlucht à 9h)",
+   "snowMin": 30.0,
+   "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station",
      "alt": 1250,
-     "snow": 20.0,
+     "snow": 30.0,
      "quality": "Fraîche"
     }
    ],
    "quality": "Fraîche",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 10.0,
-   "snowUpdated": "2027-01-01",
-   "publishedAt": "2027-01-01T09:32:36+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 30.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T08:25:15+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
@@ -3093,7 +3102,7 @@
   "val-des-pres": {
    "name": "Val des Prés",
    "open": true,
-   "status": "Ouvre de 09h30 à 16h30",
+   "status": "Ouvert jusqu'à 16h30",
    "message": "",
    "snowMin": 20.0,
    "snowMax": 20.0,
@@ -3156,7 +3165,7 @@
    "name": "Vallée de Chamonix Mont Blanc (Argentière, Chamonix, Vallorcine)",
    "open": true,
    "status": "Ouvert jusqu'à 17h00",
-   "message": "Le domaine nordique de la vallée de Chamonix est ouvert \nChamonix : Piste Verte ouverte \nArgentière : Piste rouge La Moraine partiellement ouverte \nVallorcine : Piste verte Le Mermy ouvert ,\n Piste bleu Les Mayens partiellement ouverte",
+   "message": "Le domaine nordique de la vallée de Chamonix est ouvert \n\nChamonix : Ouvert sauf\nMontée du Pépé fermée, boucle d'Ortaz fermée\n\nArgentière : Piste rouge La Moraine partiellement ouverte ,certains secteurs fermés en raison d'un risque d'avalanche \n\nVallorcine : Piste verte Le Mermy ouvert ,\n Piste bleu Les Mayens partiellement ouverte",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3243,7 +3252,7 @@
    "name": "Villar d'Arene",
    "open": true,
    "status": "Ouvert jusqu'à 15h30",
-   "message": "Le domaine est ouvert partiellement, suite aux chutes de neige importantes nous devons fermer les pistes : la gravière, le pont des brebis AR moulin, le rocher d'escalade ainsi que l'AR à Villar d'Arène par le moulin; pour risque aavalanche.\nSont damées ce jour: la piste piéton, champourtar, belvédère, les lides, haut du moulin GCU.\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
+   "message": "Le domaine est ouvert partiellement, suite aux chutes de neige importantes nous devons fermer les pistes : la gravière, le pont des brebis AR moulin, le rocher d'escalade ainsi que l'AR à Villar d'Arène par le moulin; pour risque aavalanche.\nSont damées et prtiquables ce jour: la piste piéton jusqu'u moulin seulement, champroutar, belvédère, haut du moulin GCU.\n\nOuverture de 9h à 15h30\n\nInfo damage et conditions précises en temps réel : https://nordic-live.com/domaine/pays-de-la-meije",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3256,11 +3265,10 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 3,
+   "xcOpen": 2,
    "xcTotal": 5,
    "openTrails": [
     "Boucle du camping",
-    "Les Lides",
     "Haut du Moulin"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/villar-d-arene"
@@ -3268,7 +3276,7 @@
   "villar-saint-pancrace": {
    "name": "Villar Saint Pancrace",
    "open": true,
-   "status": "Ouvre de 10h00 à 17h00",
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -3312,5 +3320,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T08:18:55+00:00"
+ "fetchedAt": "2027-01-02T09:18:40+00:00"
 }
