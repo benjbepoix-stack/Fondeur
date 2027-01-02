@@ -1032,15 +1032,6 @@
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/pres-dorvin-chasseral-206/"
   },
-  "Les Paccots - La Veveyse": {
-   "place": "Les Paccots – Région de Fribourg",
-   "noSeason": false,
-   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
-   "kmOpen": 0.0,
-   "kmTotal": 24.5,
-   "snow": null,
-   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
-  },
   "La Fouly": {
    "place": "La Fouly – Valais",
    "noSeason": false,
@@ -1049,6 +1040,15 @@
    "kmTotal": 10.3,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/la-fouly-141/"
+  },
+  "Les Paccots - La Veveyse": {
+   "place": "Les Paccots – Région de Fribourg",
+   "noSeason": false,
+   "summary": "0.0/24.5 km Classique, pas de données · 0.0/24.5 km Skating, pas de données · Forfait de ski de fond –",
+   "kmOpen": 0.0,
+   "kmTotal": 24.5,
+   "snow": null,
+   "url": "https://snow.myswitzerland.com/bulletin_enneigement/les-paccots-la-veveyse-151/"
   },
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
@@ -1186,5 +1186,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/nordic-region-gibloux-216/"
   }
  },
- "fetchedAt": "2027-01-02T06:10:50+00:00"
+ "fetchedAt": "2027-01-02T06:15:49+00:00"
 }

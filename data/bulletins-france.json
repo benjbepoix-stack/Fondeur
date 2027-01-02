@@ -1691,8 +1691,8 @@
   },
   "laubert-plateau-du-roy": {
    "name": "Laubert Plateau du Roy",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1706,9 +1706,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Les Ayrelles",
+    "Le Charpal (variante)",
+    "Le Lac",
+    "Le Paradis",
+    "Les Combes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/laubert-plateau-du-roy"
   },
   "le-barioz": {
@@ -2198,7 +2204,7 @@
   },
   "les-saisies": {
    "name": "Les Saisies",
-   "open": false,
+   "open": true,
    "status": "Aucune information",
    "message": "",
    "snowMin": null,
@@ -2213,9 +2219,29 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 19,
    "xcTotal": 20,
-   "openTrails": [],
+   "openTrails": [
+    "11-ENDURANCE",
+    "15-BELLE NATURE",
+    "04-PANORAMIQUE",
+    "06-EXPLORER",
+    "12-OLYMPIQUE",
+    "03-CHEVÊCHETTE",
+    "09-GRANDE AVENTURE",
+    "17-ARLYSIENNE",
+    "13-JUSTINE BRAISAZ",
+    "19-NORDIC SKIER CROSS",
+    "STADE NORDIQUE",
+    "08-ÉVASION",
+    "14-1ER TRACÉ LACHAT",
+    "10-JULIA SIMON",
+    "07-AVENTURE",
+    "05-MONT BLANC",
+    "01-1ER TRACÉ SAISIES",
+    "02-DÉCOUVERTE",
+    "16-CHEMIN DES ÉCOLES"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-saisies"
   },
   "les-signaraux-la-motte-d-aveillan": {
@@ -3268,5 +3294,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T05:19:33+00:00"
+ "fetchedAt": "2027-01-02T06:18:30+00:00"
 }
