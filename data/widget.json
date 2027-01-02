@@ -1,8 +1,8 @@
 {
- "generatedAt": "2027-01-02T09:00:59.246Z",
+ "generatedAt": "2027-01-02T09:05:54.429Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T09:00:55+00:00",
+ "bulletinsAt": "2027-01-02T09:05:53+00:00",
  "stations": [
   {
    "id": "fr-1808",
@@ -542,10 +542,10 @@
    "country": "CH",
    "region": "Neuchâtel",
    "alt": 1100,
-   "score": 36,
+   "score": 38,
    "level": "mid",
    "verdict": "Conditions moyennes",
-   "depth": 13,
+   "depth": 14,
    "measured": false,
    "fresh72": 15,
    "tMin": -2,
@@ -909,7 +909,7 @@
    "score": 15,
    "level": "bad",
    "verdict": "Fermé selon le bulletin",
-   "depth": 16,
+   "depth": 15,
    "measured": false,
    "fresh72": 16,
    "tMin": -3,
