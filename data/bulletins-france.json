@@ -742,7 +742,7 @@
    "open": false,
    "status": "",
    "message": "",
-   "snowMin": 10.0,
+   "snowMin": 15.0,
    "snowMax": 50.0,
    "snowReports": [
     {
@@ -754,19 +754,19 @@
     {
      "name": "Station Col de Rousset - Station",
      "alt": 1250,
-     "snow": 20.0,
+     "snow": 30.0,
      "quality": ""
     },
     {
      "name": "Station Espace Biathlon R. Poirée - Station",
      "alt": 1100,
-     "snow": 10.0,
+     "snow": 15.0,
      "quality": ""
     },
     {
      "name": "Sommet Espace Biathlon R. Poirée - haut de station",
      "alt": 1400,
-     "snow": 20.0,
+     "snow": 25.0,
      "quality": ""
     }
    ],
@@ -2344,13 +2344,13 @@
    "open": false,
    "status": "Ouvert",
    "message": "",
-   "snowMin": 30.0,
+   "snowMin": 20.0,
    "snowMax": 30.0,
    "snowReports": [
     {
      "name": "Station Lus la Jarjatte - Station",
      "alt": 1180,
-     "snow": 30.0,
+     "snow": 20.0,
      "quality": ""
     },
     {
@@ -2361,8 +2361,8 @@
     }
    ],
    "quality": "",
-   "lastSnowfall": "2027-01-01",
-   "lastSnowfallCm": 30.0,
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 50.0,
    "snowUpdated": null,
    "publishedAt": null,
    "updated": "2027-01-02",
@@ -3057,9 +3057,9 @@
   },
   "schnepfenried": {
    "name": "Schnepfenried",
-   "open": false,
-   "status": "Fermé",
-   "message": "",
+   "open": true,
+   "status": "Ouvert",
+   "message": "Damage ce samedi 2 janvier suite aux chutes de neige\nParcours raquettes accessibles",
    "snowMin": null,
    "snowMax": null,
    "snowReports": [],
@@ -3072,9 +3072,11 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 1,
    "xcTotal": 1,
-   "openTrails": [],
+   "openTrails": [
+    "La Grande Boucle"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/schnepfenried"
   },
   "serre-chevalier": {
@@ -3101,9 +3103,9 @@
   },
   "site-nordique-des-trois-fours": {
    "name": "Site Nordique des Trois Fours",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Ouverture prévisionnelle du domaine le samedi 2 janvier en cours de journée (préparation suite à tempête du 1/01, ouverture secteur Schlucht à 9h)",
+   "open": true,
+   "status": "Ouvert",
+   "message": "Premières glisses de la saison ce samedi 2 janvier !",
    "snowMin": 30.0,
    "snowMax": 30.0,
    "snowReports": [
@@ -3123,9 +3125,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 4,
    "xcTotal": 4,
-   "openTrails": [],
+   "openTrails": [
+    "1 - Les Trois Fours",
+    "4 - Skating",
+    "3 - La Martinswand",
+    "2 - Le Calvaire"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/site-nordique-des-trois-fours"
   },
   "val-des-pres": {
@@ -3338,5 +3345,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T12:49:22+00:00"
+ "fetchedAt": "2027-01-02T13:49:26+00:00"
 }
