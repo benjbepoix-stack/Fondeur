@@ -119,8 +119,8 @@
   },
   "aussois-val-cenis-sardieres": {
    "name": "Aussois - Val Cenis Sardières",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -134,9 +134,18 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 8,
    "xcTotal": 8,
-   "openTrails": [],
+   "openTrails": [
+    "Le Sylvestre",
+    "Les Granges",
+    "Le Monolithe",
+    "Les Biches",
+    "La Clapperine",
+    "Le Saulet",
+    "Plan Bois",
+    "Le Crêt"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/aussois-val-cenis-sardieres"
   },
   "autrans-meaudre-en-vercors": {
@@ -1739,8 +1748,8 @@
   },
   "laubert-plateau-du-roy": {
    "name": "Laubert Plateau du Roy",
-   "open": false,
-   "status": "Domaine fermé",
+   "open": true,
+   "status": "Ouvert jusqu'à 17h00",
    "message": "",
    "snowMin": null,
    "snowMax": null,
@@ -1754,9 +1763,15 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 5,
-   "openTrails": [],
+   "openTrails": [
+    "Les Ayrelles",
+    "Le Charpal (variante)",
+    "Le Lac",
+    "Le Paradis",
+    "Les Combes"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/laubert-plateau-du-roy"
   },
   "le-barioz": {
@@ -3323,5 +3338,5 @@
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/xonrupt"
   }
  },
- "fetchedAt": "2027-01-02T11:49:23+00:00"
+ "fetchedAt": "2027-01-02T12:49:22+00:00"
 }
