@@ -1,9 +1,37 @@
 {
- "generatedAt": "2027-01-02T07:25:55.940Z",
+ "generatedAt": "2027-01-02T07:30:56.168Z",
  "origin": "Ville-du-Pont",
  "summary": "Superbe glisse ce matin, neige fraîche : attendre le damage.",
- "bulletinsAt": "2027-01-02T07:25:55+00:00",
+ "bulletinsAt": "2027-01-02T07:30:55+00:00",
  "stations": [
+  {
+   "id": "fr-4405",
+   "name": "Les Fourgs · L'Herba",
+   "country": "FR",
+   "region": "Doubs",
+   "alt": 1100,
+   "score": 82,
+   "level": "good",
+   "verdict": "Excellentes conditions",
+   "depth": 35,
+   "measured": true,
+   "fresh72": 19,
+   "tMin": -2,
+   "tMax": 0,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 5,
+   "xcTotal": 11,
+   "minutes": 42,
+   "waxAm": {
+    "name": "Violet",
+    "color": "#8057b8"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
   {
    "id": "fr-2161",
    "name": "Bellefontaine",
@@ -33,6 +61,34 @@
    }
   },
   {
+   "id": "fr-1944",
+   "name": "Morbier",
+   "country": "FR",
+   "region": "Jura",
+   "alt": 1000,
+   "score": 70,
+   "level": "good",
+   "verdict": "Très bonnes conditions",
+   "depth": 30,
+   "measured": true,
+   "fresh72": 23,
+   "tMin": -1,
+   "tMax": 1,
+   "kmOpen": null,
+   "kmTotal": null,
+   "xcOpen": 9,
+   "xcTotal": 12,
+   "minutes": 89,
+   "waxAm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   },
+   "waxPm": {
+    "name": "Rouge",
+    "color": "#c23b3b"
+   }
+  },
+  {
    "id": "fr-1881",
    "name": "Pontarlier · Larmont · Verrières-de-Joux",
    "country": "FR",
@@ -48,40 +104,12 @@
    "tMax": 0,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 23,
+   "xcOpen": 20,
    "xcTotal": 31,
    "minutes": 24,
    "waxAm": {
     "name": "Violet",
     "color": "#8057b8"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-1944",
-   "name": "Morbier",
-   "country": "FR",
-   "region": "Jura",
-   "alt": 1000,
-   "score": 64,
-   "level": "mid",
-   "verdict": "Conditions correctes",
-   "depth": 30,
-   "measured": true,
-   "fresh72": 23,
-   "tMin": -1,
-   "tMax": 1,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 2,
-   "xcTotal": 12,
-   "minutes": 89,
-   "waxAm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
    },
    "waxPm": {
     "name": "Rouge",
@@ -558,34 +586,6 @@
    "waxAm": {
     "name": "Rouge",
     "color": "#c23b3b"
-   },
-   "waxPm": {
-    "name": "Rouge",
-    "color": "#c23b3b"
-   }
-  },
-  {
-   "id": "fr-4405",
-   "name": "Les Fourgs · L'Herba",
-   "country": "FR",
-   "region": "Doubs",
-   "alt": 1100,
-   "score": 15,
-   "level": "bad",
-   "verdict": "Fermé selon le bulletin",
-   "depth": 14,
-   "measured": false,
-   "fresh72": 19,
-   "tMin": -2,
-   "tMax": 0,
-   "kmOpen": null,
-   "kmTotal": null,
-   "xcOpen": 0,
-   "xcTotal": 11,
-   "minutes": 42,
-   "waxAm": {
-    "name": "Violet",
-    "color": "#8057b8"
    },
    "waxPm": {
     "name": "Rouge",

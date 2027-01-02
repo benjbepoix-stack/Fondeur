@@ -402,17 +402,14 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 23,
+   "xcOpen": 20,
    "xcTotal": 31,
    "openTrails": [
     "Bout du monde",
     "Le petit tour des écoles",
     "La Combe Froide",
     "Combe des Chevreuils",
-    "La Vincent Defrasne Junior",
-    "La Vincent Defrasne",
     "La piste éclairée Lionel Duxin",
-    "La Ronde des Fermes",
     "Le Toit de la Malmaison",
     "Le Grange des Pauvres",
     "Le Tour des Ecoles",
@@ -573,37 +570,43 @@
   },
   "les-fourgs": {
    "name": "Les Fourgs - Herba",
-   "open": false,
-   "status": "Domaine fermé",
-   "message": "Une légère chute de neige est venue blanchir le paysage, un test au rouleau a été effectué mais hélas il ne s'est pas avéré concluant, il manque encore de neige. Les sites restent donc fermés pour le moment en attendant les prochaines chutes qui ont l'espère seront plus conséquentes. En attendant nous vous souhaitons de bonnes fêtes de Noël.",
-   "snowMin": 5.0,
-   "snowMax": 15.0,
+   "open": true,
+   "status": "Ouvre de 09h00 à 17h00",
+   "message": "Secteur les Fourgs ouvert, secteur la Seigne fermé. Au départ de la coupe damé du jour le vourbey, aller retour jusqu'au croisement de la begaude et des maisons de la beuffarde, la piste éclairée, la transfrontalière, accès Suisse, les prises. Secteur l'auberson départ depuis la grande borne, puis accès à la gare d'olten et aux parties boisés. Les parties champs ont été trop soufflé ... Il a neigé ces jours une préparation de piste a été faite hier, et un passage a été fait aujourd'hui. Toutes les pistes n'ont pas pu être ouvertes à cause du vent qui a soufflé et enlevé la neige, il neige aujourd'hui nous espérons ouvrir le reste du domaine demain. Une bonne partie du domaine est damé seulement en plan lisse, à noter qu'il neige un peu depuis 6h30 cela peut recouvrir un peu les traces.",
+   "snowMin": 15.0,
+   "snowMax": 35.0,
    "snowReports": [
     {
      "name": "Secteur La Coupe",
      "alt": 1140,
-     "snow": 5.0,
+     "snow": 15.0,
      "quality": ""
     },
     {
      "name": "Sommet Herba",
      "alt": 1303,
-     "snow": 15.0,
+     "snow": 35.0,
      "quality": ""
     }
    ],
    "quality": "",
-   "lastSnowfall": "2026-12-21",
-   "lastSnowfallCm": 5.0,
-   "snowUpdated": "2026-12-21",
-   "publishedAt": "2026-12-24T07:11:33+00:00",
+   "lastSnowfall": "2027-01-02",
+   "lastSnowfallCm": 10.0,
+   "snowUpdated": "2027-01-02",
+   "publishedAt": "2027-01-02T07:28:41+00:00",
    "updated": "2027-01-02",
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 0,
+   "xcOpen": 5,
    "xcTotal": 11,
-   "openTrails": [],
+   "openTrails": [
+    "Piste éclairée La Coupe",
+    "Le Vourbey",
+    "Les Prises",
+    "Le Tourillot",
+    "La Roche Sarrazine"
+   ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/les-fourgs",
    "messageSource": "ENJ"
   },
@@ -737,10 +740,17 @@
    "lastGrooming": null,
    "kmOpen": null,
    "kmTotal": null,
-   "xcOpen": 2,
+   "xcOpen": 9,
    "xcTotal": 12,
    "openTrails": [
+    "Anaïs Bescond",
+    "La Combette - Patrice Bailly Salins",
+    "La Vigne - Jean Marie Bourgeois",
+    "Le Matin du Chemin",
+    "La Chapellande - Hervé Balland",
     "Le Petit Glacier",
+    "Le Glacier",
+    "La Morberande",
     "La Plaine"
    ],
    "url": "https://explore.nordicfrance.fr/fr/domaines-nordiques/morbier",
@@ -749,7 +759,7 @@
   "mouthe": {
    "name": "Mouthe - Chez Liadet",
    "open": false,
-   "status": "Domaine fermé",
+   "status": "Ouvre de 09h00 à 17h00",
    "message": "Le secteur est ouvert. 15 a 30 cm de neige cette nuit.\nLes pistes raquettes, luge , espace ludique sont ouvertes.. attention!\n\nLe site fermera a 13h en raison des forts vents et des chutes de neige annoncées dans l'après midi.\nBonne année à tous.",
    "snowMin": 15.0,
    "snowMax": 60.0,
@@ -1128,8 +1138,8 @@
   "Champex-Lac": {
    "place": "Champex-Lac – Valais",
    "noSeason": false,
-   "summary": "7.3/12.0 km Classique, bonnes · 7.3/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
-   "kmOpen": 7.3,
+   "summary": "3.8/12.0 km Classique, bonnes · 3.8/12.0 km Skating, bonnes · Forfait de ski de fond Passeport journalier CHF 12.– Passeport régional pour les pistes de ski de fond CHF 100.– Passeport ski de fond Suisse CHF 160.–",
+   "kmOpen": 3.8,
    "kmTotal": 12.0,
    "snow": null,
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/champex-lac-168/"
@@ -1225,5 +1235,5 @@
    "url": "https://snow.myswitzerland.com/bulletin_enneigement/saignelegier-150/"
   }
  },
- "fetchedAt": "2027-01-02T07:25:55+00:00"
+ "fetchedAt": "2027-01-02T07:30:55+00:00"
 }
